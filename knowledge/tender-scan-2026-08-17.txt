@@ -1,0 +1,133 @@
+TENDER SCAN · 17/08/2026
+TERRITORIES: 2 enabled · 2 completed · 0 failed
+
+MADRID  scanned 105, matched 34 keyword hits → 13 en alcance · 4 para revisar · 17 excluded
+  · Transporte regular de uso especial de alumnos escolarizados en el CEIP Nuestra Señora de Navahonda (ruta 28024071-A) y en el IES Sabino Fernández Campo (ruta 28059279-D)
+    Consejería de Educación, Ciencia y Universidades · deadline 17/08/2026 (0 working days — vence HOY) · expediente A/SER-028693/2026
+    https://contratos-publicos.comunidad.madrid/contrato-publico/transporte-regular-uso-especial-alumnos-escolarizados-ceip-senora-navahonda-ruta
+    matched on: Transporte
+
+  · SG-2/2026 Servicio de asistencia técnica para el Consorcio Regional de Transportes de Madrid (CRTM), para la supervisión y seguimiento de la implantación y puesta en servicio de un sistema de Ticketing Account-Based (ABT)
+    Organismo Autónomo Consorcio Regional de Transportes Regulares de Madrid · deadline 17/08/2026 (0 working days — vence HOY) · expediente SG-2/2026
+    https://contratos-publicos.comunidad.madrid/contrato-publico/sg-22026-servicio-asistencia-tecnica-consorcio-regional-transportes-madrid-crtm
+    matched on: Plan, Asistencia Técnica, Transporte
+
+  · Servicio de transporte en autobús con conductor para traslado a los aspirantes del curso selectivo de acceso al cuerpo de bomberos en la categoría de bombero especialista
+    Agencia de Seguridad y Emergencias Madrid 112 · deadline 26/08/2026 (7 working days) · expediente A/SER-014881/2026
+    https://contratos-publicos.comunidad.madrid/contrato-publico/servicio-transporte-autobus-conductor-traslado-aspirantes-curso-selectivo-acceso
+    matched on: Transporte
+
+  · SG-5/2026 Apoyo técnico para la supervisión de la viabilidad de los itinerarios y las paradas de la red de autobuses del Consorcio Regional de Transportes de Madrid
+    Organismo Autónomo Consorcio Regional de Transportes Regulares de Madrid · deadline 01/09/2026 (11 working days) · expediente SG-5/2026
+    https://contratos-publicos.comunidad.madrid/contrato-publico/sg-52026-apoyo-tecnico-supervision-viabilidad-itinerarios-paradas-red-autobuses
+    matched on: Apoyo Técnico, Transporte
+
+  · Servicio de apoyo al mantenimiento y soporte técnico al control, medida y protección de instalaciones de energía
+    Metro de Madrid, S.A. · deadline 09/09/2026 (17 working days) · expediente 6012600188
+    https://contratos-publicos.comunidad.madrid/contrato-publico/servicio-apoyo-mantenimiento-soporte-tecnico-control-medida-proteccion-1
+    matched on: Energía
+
+  · Contrato de servicios para la redacción del estudio informativo de la variante de la carretera M-22 en Colmenar de Oreja hasta su conexión con la carretera M-311
+    Consejería de Vivienda, Transportes e Infraestructuras · deadline 10/09/2026 (18 working days) · expediente A/SER-003394/2026
+    https://contratos-publicos.comunidad.madrid/contrato-publico/contrato-servicios-redaccion-estudio-informativo-variante-carretera-m-22-colmenar
+    matched on: Estudio, Transporte
+
+  · Servicios de transporte de obras de la exposición "Instante tan claro". Sala Arte Joven Comunidad de Madrid
+    Consejería de Cultura, Turismo y Deporte · deadline 10/09/2026 (18 working days) · expediente C-333A/016-26 (A/SER-024671/2026)
+    https://contratos-publicos.comunidad.madrid/contrato-publico/servicios-transporte-obras-exposicion-instante-tan-claro-sala-arte-joven-comunidad
+    matched on: Transporte
+
+  · Servicio de recogida, transporte y entrega de documentos entre centros bibliotecarios incluidos en el servicio de préstamo intercentros de la Dirección General de Patrimonio Cultural y Oficina del Español
+    Consejería de Cultura, Turismo y Deporte · deadline 11/09/2026 (19 working days) · expediente C-332B/004-26 (A/SER-011682/2026)
+    https://contratos-publicos.comunidad.madrid/contrato-publico/servicio-recogida-transporte-entrega-documentos-centros-bibliotecarios-incluidos-4
+    matched on: Transporte
+
+  · Servicios de asistencia técnica, sustitución de relés, y suministro de relés y equipos de protección, control y medida, en las subestaciones transformadoras adscritas al área de líneas eléctricas de Canal de Isabel II, S.A., M.P.
+    Canal de Isabel II, S.A. · deadline 21/09/2026 (25 working days) · expediente 121-2026
+    https://contratos-publicos.comunidad.madrid/contrato-publico/servicios-asistencia-tecnica-sustitucion-reles-suministro-reles-equipos-proteccion
+    matched on: Asistencia Técnica
+
+  · Servicios de arrendamiento de camiones cisterna de agua potable para consumo humano con conductor y servicios de arrendamiento de transporte discrecional de pasajeros en autocar con conductor
+    Canal de Isabel II, S.A. · deadline 25/09/2026 (29 working days) · expediente 101-2026
+    https://contratos-publicos.comunidad.madrid/contrato-publico/servicios-arrendamiento-camiones-cisterna-agua-potable-consumo-humano-conductor
+    matched on: Transporte
+
+  · Servicios de Asistencia Técnica para la elaboración del Plan de Transformación de la red de distribución de energía de Canal de Isabel II, S.A., M.P.
+    Canal de Isabel II, S.A. · deadline 25/09/2026 (29 working days) · expediente 68-2026
+    https://contratos-publicos.comunidad.madrid/contrato-publico/servicios-asistencia-tecnica-elaboracion-plan-transformacion-red-distribucion
+    matched on: Plan, Asistencia Técnica, Energía
+
+  · Servicios de asistencia técnica de fomento y apoyo a la innovación de Canal de Isabel II S.A. M.P.
+    Canal de Isabel II, S.A. · deadline 25/09/2026 (29 working days) · expediente 215-2025
+    https://contratos-publicos.comunidad.madrid/contrato-publico/servicios-asistencia-tecnica-fomento-apoyo-innovacion-canal-isabel-ii-sa-mp
+    matched on: Asistencia Técnica
+
+  · Servicio de transporte en autobús para los viajeros afectados por las suspensiones de servicio no programadas en las líneas 7B, 9B y 12 de Metro de Madrid
+    Metro de Madrid, S.A. · deadline 30/09/2026 (32 working days) · expediente 6012600197
+    https://contratos-publicos.comunidad.madrid/contrato-publico/servicio-transporte-autobus-viajeros-afectados-suspensiones-servicio-no-6
+    matched on: Transporte
+
+  PARA REVISAR (4) — spurious keyword hits and entity-name coincidences, not silently dropped:
+  · Planifica Madrid, Proyectos y Obras — estand ferial (SC-AS-0025-2026-S) — "Plan"/"Proyectos" match the entity's own name, not the contract's object
+  · Limpieza de la sede de Fundación IMDEA Energía (2026/03) — "Energía" matches the entity's own name
+  · Plataforma digital de traspaso y relevo de negocios (A/SER-014219/2026) — "Plan" matched only via the substring inside "implantación"
+  · Herramientas SPAI y GBIT del CRTM (ECON/000104/2025) — "Plan" matched only via the substring inside "implantación"
+
+  Full detail: knowledge/licitaciones-madrid-2026-08-17.txt
+
+GALICIA  scanned 63, matched 13 keyword hits → 8 en alcance · 2 para revisar · 3 excluded
+  (Note: this portal does not expose a submission deadline on its results list — publication date shown instead, see A1's Notes for why)
+
+  · AB-ASV1-26-042. Servicio de transporte de personal sanitario desde los puntos de atención continuada (PACs) de A Cañiza y A Guarda
+    Consellería de Sanidade - SERGAS · publicado 11-08-2026 · expediente AB-ASV1-26-042
+    https://www.contratosdegalicia.gal/licitacion?OP=50&N=828897&lang=es
+    matched on: Transporte
+    ⚠ keyword-list gap: this is SERGAS (the Galician health service) but the exclusion list only has "Salud/Saúde", not the institutional form "Sanidad/Sanidade" — recommend adding it to skills/galicia-contract-scan/references/keywords.md
+
+  · ECE-2026-0022: Servicio de asistencia técnica para la implantación de iniciativas estratégicas en materia de atracción de talento...
+    Consellería de Emprego, Comercio e Emigración · publicado 06-08-2026 · expediente 2026_007_SXT_FCE
+    https://www.contratosdegalicia.gal/licitacion?OP=50&N=828844&lang=es
+    matched on: Asistencia Técnica (Plan matched only via "implantación", spurious)
+
+  · SAG-2026-0018: Contratación del servicio de transporte en embarcación, dotada de grúa, para el transporte de investigadores que realizarán muestreos oceanográficos...
+    Empresa Pública de Servizos Agrarios Galegos, S.A. (SEAGA) · publicado 31-07-2026 · expediente PAS/005/26
+    https://www.contratosdegalicia.gal/licitacion?OP=50&N=828809&lang=es
+    matched on: Transporte
+
+  · SAG-2026-0016: Contratación del servicio de embarcación para transporte de moluscos
+    Empresa Pública de Servizos Agrarios Galegos, S.A. (SEAGA) · publicado 31-07-2026 · expediente PAC/002/26
+    https://www.contratosdegalicia.gal/licitacion?OP=50&N=828807&lang=es
+    matched on: Transporte
+
+  · Servicio de Recogida y Transporte de Residuos Sólidos Urbanos de los Términos Municipales de Begonte, Castro de Rei, Cospeito, Friol, Guntín, Mondoñedo, Outeiro de Rei y Rábade
+    Concello de Begonte · publicado 17-07-2026
+    https://www.contratosdegalicia.gal/licitacion?OP=50&N=828658&lang=es
+    matched on: Transporte
+
+  · DXM-ORD-2026-006 Servicio de asistencia técnica para el asesoramiento a la Junta Arbitral de Transportes de Galicia
+    Consellería de Presidencia, Xustiza e Deportes · publicado 15-07-2026 · expediente DXM-ORD-2026-006
+    https://www.contratosdegalicia.gal/licitacion?OP=50&N=828645&lang=es
+    matched on: Asistencia Técnica, Transporte
+
+  · PRG-2026-0089: Servicio para la redacción de estudios ambientales y redacción de proyectos de dragado
+    Puertos de Galicia · publicado 13-07-2026 · expediente PRG-2026-0089
+    https://www.contratosdegalicia.gal/licitacion?OP=50&N=828579&lang=es
+    matched on: Estudio, Proyectos
+
+  · Contratación por lotes del servicio de redacción del proyecto de urbanización y dirección de obras...
+    Instituto Galego de Vivenda e Solo (IGVS) · publicado 01-07-2026
+    https://www.contratosdegalicia.gal/licitacion?OP=50&N=828527&lang=es
+    matched on: Proyectos
+    ⚠ borderline: includes "dirección de obras" (construction supervision) — not caught by the configured exclusion list since it doesn't literally say "Ejecución"; flagging rather than dropping unilaterally
+
+  PARA REVISAR (2):
+  · Auditoría de cuentas anuales de la S.A. de Xestión do Plan Xacobeo (XPX-2027-0001) — "Plan"/"Xestión" match the entity's own name, not the contract's object
+  · Asistencia técnica, plan de medios del Blue Atlantic Forum 2026, Concello de Ribeira — "Ejecución" matched "ejecución del plan de medios" (carrying out a media plan), not construction
+
+  Full detail: knowledge/licitaciones-galicia-2026-08-17.txt
+
+DUPLICATES SUSPECTED
+  · None — Madrid and Galicia are separate, non-syndicated portals; no overlap mechanism like Valencia/Andalucía→PCSP applies here.
+
+FAILED
+  · None

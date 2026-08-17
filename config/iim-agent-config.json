@@ -11,6 +11,14 @@
       "on": true
     },
     {
+      "id": "galicia",
+      "name": "Xunta de Galicia",
+      "portal": "contratosdegalicia.gal",
+      "method": "Browser scrape",
+      "verified": true,
+      "on": true
+    },
+    {
       "id": "pcsp",
       "name": "Plataforma de Contratación del Sector Público (national)",
       "portal": "contrataciondelestado.es",
