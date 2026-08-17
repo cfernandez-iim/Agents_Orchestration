@@ -16,6 +16,12 @@
 
 ---
 
+## Setup
+
+`madrid-contract-scan` drives the Madrid portal directly and needs a live browser, not just fetches. Before scanning Madrid, connect Claude in Chrome with `@browser:new_tab`, then load the Chrome tool set via `ToolSearch` as the skill's own "Before you start" section describes. Skip this step for any territory that runs off an open-data feed or API instead of browser automation.
+
+---
+
 ## Directive
 
 Scan every enabled contracting portal for live service tenders matching the keyword list, and report what it finds. A1 gathers. It does not score, rank, filter on judgement, or recommend.
@@ -90,4 +96,5 @@ Currently depends on browser automation for the Madrid portal, which makes unatt
 
 | Date | Change | By |
 |---|---|---|
+| 2026-08-17 | Added Setup step: connect Claude in Chrome (`@browser:new_tab`) before a Madrid scan | — |
 | 2026-08-17 | Initial directive | — |
