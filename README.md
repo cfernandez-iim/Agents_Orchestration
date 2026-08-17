@@ -66,5 +66,5 @@ Then add it to the table in the root `CLAUDE.md` and to the console config.
 - Agent folders: `<ID>-<kebab-name>` — `A2-bid-no-bid`
 - One directive change per commit, with a note in that agent's change log
 - `Must never` is stronger than `Must` — when they conflict, `never` wins
-- Skills are lowercase kebab-case, matching the name published to Claude
+- Skills are lowercase kebab-case, matching the name published to Claude.
 # Agents_Orchestration
