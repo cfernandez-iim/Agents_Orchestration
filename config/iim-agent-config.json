@@ -1,0 +1,295 @@
+{
+  "schema": 1,
+  "updated": "2026-08-17",
+  "territories": [
+    {
+      "id": "madrid",
+      "name": "Comunidad de Madrid",
+      "portal": "contratos-publicos.comunidad.madrid",
+      "method": "Browser scrape",
+      "verified": true,
+      "on": true
+    },
+    {
+      "id": "pcsp",
+      "name": "Plataforma de Contratación del Sector Público (national)",
+      "portal": "contrataciondelestado.es",
+      "method": "Open data feed",
+      "verified": true,
+      "on": false
+    },
+    {
+      "id": "valencia",
+      "name": "Generalitat Valenciana",
+      "portal": "contratacion.gva.es",
+      "method": "Portal / PCSP syndication",
+      "verified": true,
+      "on": false
+    },
+    {
+      "id": "andalucia",
+      "name": "Junta de Andalucía",
+      "portal": "juntadeandalucia.es — PDC front público",
+      "method": "Portal / PCSP syndication",
+      "verified": true,
+      "on": false
+    },
+    {
+      "id": "chile",
+      "name": "ChileCompra / Mercado Público",
+      "portal": "chilecompra.cl/api",
+      "method": "Public API",
+      "verified": true,
+      "on": false
+    },
+    {
+      "id": "colombia",
+      "name": "SECOP II",
+      "portal": "colombiacompra.gov.co",
+      "method": "Portal / open data",
+      "verified": true,
+      "on": false
+    },
+    {
+      "id": "ted",
+      "name": "TED — European Union",
+      "portal": "ted.europa.eu",
+      "method": "Public API",
+      "verified": true,
+      "on": false
+    },
+    {
+      "id": "worldbank",
+      "name": "World Bank — consultancy notices",
+      "portal": "endpoint to confirm",
+      "method": "Portal / PCSP syndication",
+      "verified": false,
+      "on": false
+    },
+    {
+      "id": "idb",
+      "name": "IDB — consultancy notices",
+      "portal": "endpoint to confirm",
+      "method": "Portal / PCSP syndication",
+      "verified": false,
+      "on": false
+    }
+  ],
+  "keywords": {
+    "Spanish": [
+      "estudio de tráfico",
+      "tráfico y demanda",
+      "peaje",
+      "concesión de autopista",
+      "aforo",
+      "modelización de tráfico",
+      "estudio de demanda",
+      "asistencia técnica tráfico",
+      "estudio de viabilidad",
+      "movilidad"
+    ],
+    "English": [
+      "traffic and revenue",
+      "tolling",
+      "managed lanes",
+      "express lanes",
+      "demand forecast",
+      "feasibility study",
+      "lenders technical adviser",
+      "concession"
+    ]
+  },
+  "accounts": [
+    {
+      "id": "a1",
+      "name": "VINCI Highways",
+      "seg": "Concessionaire / operator",
+      "on": true
+    },
+    {
+      "id": "a2",
+      "name": "CPPIB",
+      "seg": "Fund / sponsor",
+      "on": true
+    },
+    {
+      "id": "a3",
+      "name": "Georgia DOT",
+      "seg": "Public authority",
+      "on": true
+    },
+    {
+      "id": "a4",
+      "name": "Tennessee DOT",
+      "seg": "Public authority",
+      "on": true
+    }
+  ],
+  "weights": [
+    {
+      "k": "Service-line fit",
+      "v": 25
+    },
+    {
+      "k": "Geography",
+      "v": 15
+    },
+    {
+      "k": "Contract value",
+      "v": 15
+    },
+    {
+      "k": "Evidenceable solvencia",
+      "v": 20
+    },
+    {
+      "k": "Incumbent / competitive risk",
+      "v": 10
+    },
+    {
+      "k": "Deadline feasibility",
+      "v": 10
+    },
+    {
+      "k": "Strategic value beyond fee",
+      "v": 5
+    }
+  ],
+  "agents": [
+    {
+      "id": "R1",
+      "nm": "Monday Brief",
+      "d": "R",
+      "t": "router",
+      "own": "",
+      "sch": "Mon 07:30 CET",
+      "on": true
+    },
+    {
+      "id": "A1",
+      "nm": "Tender Scout",
+      "d": "A",
+      "t": "sensor",
+      "own": "",
+      "sch": "Mon & Thu 07:00",
+      "on": true
+    },
+    {
+      "id": "A2",
+      "nm": "Bid / No-Bid",
+      "d": "A",
+      "t": "router",
+      "own": "",
+      "sch": "On A1 output",
+      "on": true
+    },
+    {
+      "id": "A3",
+      "nm": "Dossier Builder",
+      "d": "A",
+      "t": "worker",
+      "own": "",
+      "sch": "On demand",
+      "on": false
+    },
+    {
+      "id": "A4",
+      "nm": "Proposal Drafter",
+      "d": "A",
+      "t": "worker",
+      "own": "",
+      "sch": "On demand",
+      "on": false
+    },
+    {
+      "id": "B1",
+      "nm": "Prospect Researcher",
+      "d": "B",
+      "t": "sensor",
+      "own": "",
+      "sch": "Weekly",
+      "on": false
+    },
+    {
+      "id": "B2",
+      "nm": "Account Watcher",
+      "d": "B",
+      "t": "sensor",
+      "own": "",
+      "sch": "Weekly",
+      "on": false
+    },
+    {
+      "id": "B3",
+      "nm": "Outreach Writer",
+      "d": "B",
+      "t": "worker",
+      "own": "",
+      "sch": "On demand",
+      "on": false
+    },
+    {
+      "id": "C1",
+      "nm": "Report QA Reviewer",
+      "d": "C",
+      "t": "reviewer",
+      "own": "",
+      "sch": "Every deliverable",
+      "on": true
+    },
+    {
+      "id": "C2",
+      "nm": "Brand Formatter",
+      "d": "C",
+      "t": "reviewer",
+      "own": "",
+      "sch": "Every deck",
+      "on": true
+    },
+    {
+      "id": "C3",
+      "nm": "Model QA",
+      "d": "C",
+      "t": "reviewer",
+      "own": "",
+      "sch": "Every model run",
+      "on": true
+    },
+    {
+      "id": "C4",
+      "nm": "Deliverable Packager",
+      "d": "C",
+      "t": "worker",
+      "own": "",
+      "sch": "On demand",
+      "on": false
+    },
+    {
+      "id": "D1",
+      "nm": "Content Planner",
+      "d": "D",
+      "t": "router",
+      "own": "",
+      "sch": "Monthly",
+      "on": false
+    },
+    {
+      "id": "D2",
+      "nm": "Post Writer",
+      "d": "D",
+      "t": "worker",
+      "own": "",
+      "sch": "Per calendar slot",
+      "on": false
+    },
+    {
+      "id": "D3",
+      "nm": "Confidentiality Gate",
+      "d": "D",
+      "t": "reviewer",
+      "own": "",
+      "sch": "Every draft",
+      "on": false
+    }
+  ]
+}
