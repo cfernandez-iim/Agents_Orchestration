@@ -87,7 +87,7 @@ Spanish is always a full rewrite, never a machine translation.
 | `R1` | [Monday Brief](agents/R1-monday-brief/CLAUDE.md) | Router | Cross-cutting | to build |
 | `A1` | [Tender Scout](agents/A1-tender-scout/CLAUDE.md) | Sensor | A | live |
 | `A2` | [Bid / No-Bid Analyst](agents/A2-bid-no-bid/CLAUDE.md) | Router | A | to build |
-| `A3` | [Dossier Builder](agents/A3-dossier-builder/CLAUDE.md) | Worker | A | to build |
+| `A3` | [Dossier Builder](agents/A3-dossier-builder/CLAUDE.md) | Sensor | A | to build |
 | `A4` | [Proposal Drafter](agents/A4-proposal-drafter/CLAUDE.md) | Worker | A | blocked |
 | `B1` | [Prospect Researcher](agents/B1-prospect-researcher/CLAUDE.md) | Sensor | B | to build |
 | `B2` | [Account Watcher](agents/B2-account-watcher/CLAUDE.md) | Sensor | B | to build |
