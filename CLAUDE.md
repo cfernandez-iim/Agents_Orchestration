@@ -113,6 +113,10 @@ Spanish is always a full rewrite, never a machine translation.
 `knowledge/` in this repo holds **reference copies only**. SharePoint is the
 source of truth — see `knowledge/README.md`.
 
+See `docs/architecture.md` for why agents are built in dependency waves
+(e.g. `A4` is blocked on six tagged proposals and three win-loss entries, not
+on anything technical) and for the full publish-loop diagram.
+
 ---
 
 ## Repository mechanics
@@ -138,6 +142,19 @@ valid JSON. A missing owner, or a directive referencing a skill absent from
 `skills/`, is a warning, not a failure — `docx`, `pptx`, `pdf`, `xlsx`,
 `skill-creator` and `dataviz` are Anthropic-bundled skills the script already
 knows to exempt from that warning.
+
+### Skill anatomy
+
+Every `skills/<name>/` folder has a `SKILL.md` with YAML frontmatter — `name:`
+must equal the folder name, and `description:` is what triggers the skill in
+Claude, so write it to include the phrases a user would actually type (portal
+names, "licitaciones", file formats), not just a category label. Beyond that,
+a skill carries whatever supporting files its instructions reference:
+`references/` for lookup tables the skill reads at run time (e.g. keyword
+lists, portal DOM notes — kept out of the model's memory so a user edit takes
+effect immediately), `scripts/` for helper code, `assets/` for templates.
+`./scripts/build.sh` zips the whole folder as-is, so anything a skill needs at
+run time has to live inside it.
 
 ### Publishing a skill
 

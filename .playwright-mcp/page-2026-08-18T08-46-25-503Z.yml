@@ -1,0 +1,402 @@
+- generic [active] [ref=f9e1]:
+  - generic [ref=f9e2]:
+    - banner [ref=f9e3]:
+      - generic [ref=f9e4]:
+        - generic [ref=f9e5]:
+          - generic [ref=f9e8]:
+            - link "Galego" [ref=f9e9] [cursor=pointer]:
+              - /url: "?lang=gl&cambioIdioma=true"
+            - text: "| Castellano"
+          - heading [level=1] [ref=f9e13]:
+            - link [ref=f9e14] [cursor=pointer]:
+              - /url: portada.jsp?lang=es
+              - img "Contratos Públicos de Galicia" [ref=f9e15]
+        - navigation [ref=f9e19]:
+          - list [ref=f9e20]:
+            - listitem [ref=f9e21]:
+              - link "Presentación" [ref=f9e22] [cursor=pointer]:
+                - /url: inicio.jsp?lang=es
+            - listitem [ref=f9e23]:
+              - link "Publicaciones" [ref=f9e24] [cursor=pointer]:
+                - /url: portada.jsp?lang=es
+            - listitem [ref=f9e25]:
+              - link "Perfil del contratante" [ref=f9e26] [cursor=pointer]:
+                - /url: consultaPerfil.jsp?lang=gl
+            - listitem [ref=f9e27]:
+              - button "Documentación" [ref=f9e28] [cursor=pointer]
+            - listitem [ref=f9e29]:
+              - button "Acceder" [ref=f9e30] [cursor=pointer]
+    - generic [ref=f9e31]:
+      - link [ref=f9e32] [cursor=pointer]:
+        - /url: "#superaviso"
+        - emphasis [ref=f9e33]: 
+        - text: "AVISO IMPORTANTE: SUPLANTACIÓN DE PERSONALIDAD EN LA GESTIÓN DE LAS GARANTÍAS DEFINITIVAS"
+      - text: 
+    - main [ref=f9e34]:
+      - generic [ref=f9e36]:
+        - list [ref=f9e38]:
+          - listitem [ref=f9e39]:
+            - link "Inicio" [ref=f9e40] [cursor=pointer]:
+              - /url: https://www.contratosdegalicia.gal/portada.jsp?lang=es
+          - listitem [ref=f9e41]: / Resultado licitaciones
+        - button " Volver" [ref=f9e44] [cursor=pointer]:
+          - generic [ref=f9e45]: 
+          - text: Volver
+      - generic [ref=f9e47]:
+        - heading "Resultados de la búsqueda de licitaciones" [level=2] [ref=f9e50]
+        - tablist [ref=f9e53]:
+          - generic [ref=f9e54]:
+            - tab [ref=f9e55]:
+              - button [expanded] [ref=f9e57] [cursor=pointer]:
+                - strong [ref=f9e58]: Filtros y refinamiento de la búsqueda
+                - emphasis [ref=f9e60]: +
+            - tabpanel "Filtros y refinamiento de la búsqueda +" [ref=f9e61]:
+              - generic [ref=f9e62]:
+                - generic [ref=f9e63]:
+                  - generic [ref=f9e64]:
+                    - generic [ref=f9e65]:
+                      - button " Enlace" [ref=f9e66] [cursor=pointer]:
+                        - generic [ref=f9e67]: 
+                        - text: Enlace
+                      - text: 
+                    - text:  
+                  - generic [ref=f9e68]: Filtros
+                  - generic [ref=f9e70]:
+                    - generic [ref=f9e71]: "Tipos de contrato(por razón do seu obxeto):"
+                    - button "Servicios" [ref=f9e73] [cursor=pointer]:
+                      - generic [ref=f9e74]: 
+                      - text: Servicios
+                  - generic [ref=f9e75]:
+                    - generic [ref=f9e76]: "Año de publicación:"
+                    - button "2026" [ref=f9e78] [cursor=pointer]:
+                      - generic [ref=f9e79]: 
+                      - text: "2026"
+                - generic [ref=f9e80]:
+                  - generic [ref=f9e81]: Refinamiento
+                  - generic [ref=f9e84]:
+                    - generic [ref=f9e85]:
+                      - generic [ref=f9e86]: "Tipo de procedimiento:"
+                      - generic [ref=f9e87]:
+                        - list:
+                          - listitem [ref=f9e88]:
+                            - link "Abiertos simplificado ordinario" [ref=f9e89] [cursor=pointer]:
+                              - /url: "#"
+                          - listitem [ref=f9e90]:
+                            - link "Abiertos simplificado abreviado" [ref=f9e91] [cursor=pointer]:
+                              - /url: "#"
+                          - listitem [ref=f9e92]:
+                            - link "Abiertos" [ref=f9e93] [cursor=pointer]:
+                              - /url: "#"
+                          - listitem [ref=f9e94]:
+                            - link "Asociación para la innovación" [ref=f9e95] [cursor=pointer]:
+                              - /url: "#"
+                          - listitem [ref=f9e96]:
+                            - link "Licitación con negociación" [ref=f9e97] [cursor=pointer]:
+                              - /url: "#"
+                          - listitem [ref=f9e98]:
+                            - link "Negociado sin publicidad" [ref=f9e99] [cursor=pointer]:
+                              - /url: "#"
+                          - listitem [ref=f9e100]:
+                            - link "Concurso de proyectos" [ref=f9e101] [cursor=pointer]:
+                              - /url: "#"
+                          - listitem [ref=f9e102]:
+                            - link "Diálogo competitivo" [ref=f9e103] [cursor=pointer]:
+                              - /url: "#"
+                          - listitem [ref=f9e104]:
+                            - link "Restringidos" [ref=f9e105] [cursor=pointer]:
+                              - /url: "#"
+                          - listitem [ref=f9e106]:
+                            - link "Procedimiento de emergencia" [ref=f9e107] [cursor=pointer]:
+                              - /url: "#"
+                    - generic [ref=f9e108]:
+                      - generic [ref=f9e109]: "Estado de tramitación:"
+                      - generic [ref=f9e110]:
+                        - list:
+                          - listitem [ref=f9e111]:
+                            - link "En plazo de presentación de ofertas" [ref=f9e112] [cursor=pointer]:
+                              - /url: "#"
+                          - listitem [ref=f9e113]:
+                            - link "Pendiente de adjudicar" [ref=f9e114] [cursor=pointer]:
+                              - /url: "#"
+                          - listitem [ref=f9e115]:
+                            - link "Resueltos" [ref=f9e116] [cursor=pointer]:
+                              - /url: "#"
+                          - listitem [ref=f9e117]:
+                            - link "Suspendidos por recurso" [ref=f9e118] [cursor=pointer]:
+                              - /url: "#"
+        - generic [ref=f9e121]:
+          - generic [ref=f9e122]:
+            - generic [ref=f9e125]:
+              - text: Mostrar
+              - combobox "Mostrar resultados" [ref=f9e126]:
+                - option "10" [selected]
+                - option "25"
+                - option "50"
+                - option "100"
+                - option "Todos"
+              - text: resultados
+            - generic [ref=f9e129]:
+              - text: Busqueda textual sobre los resultados
+              - searchbox "Busqueda textual sobre los resultados" [ref=f9e130]
+          - grid [ref=f9e133]:
+            - rowgroup [ref=f9e134]:
+              - row [ref=f9e135]:
+                - 'columnheader "ID: activate to sort column ascending" [ref=f9e136] [cursor=pointer]':
+                  - link "ID" [ref=f9e137]:
+                    - /url: "#"
+                  - text: 
+                - 'columnheader "Fecha CPG: activate to sort column ascending" [ref=f9e138] [cursor=pointer]':
+                  - link "Fecha CPG" [ref=f9e139]:
+                    - /url: "#"
+                  - text: 
+                - 'columnheader "Objeto: activate to sort column ascending" [ref=f9e140] [cursor=pointer]':
+                  - link "Objeto" [ref=f9e141]:
+                    - /url: "#"
+                  - text: 
+                - 'columnheader "Importe: activate to sort column ascending" [ref=f9e142] [cursor=pointer]':
+                  - link "Importe" [ref=f9e143]:
+                    - /url: "#"
+                  - text: 
+                - 'columnheader "Estado: activate to sort column ascending" [ref=f9e144] [cursor=pointer]':
+                  - link "Estado" [ref=f9e145]:
+                    - /url: "#"
+                  - text: 
+                - 'columnheader "Organismo: activate to sort column ascending" [ref=f9e146] [cursor=pointer]':
+                  - link "Organismo" [ref=f9e147]:
+                    - /url: "#"
+                  - text: 
+            - rowgroup [ref=f9e148]:
+              - row [ref=f9e149]:
+                - gridcell [ref=f9e150]:
+                  - link "828940" [ref=f9e151] [cursor=pointer]:
+                    - /url: licitacion?OP=50&N=828940&lang=es
+                - gridcell "18-08-2026" [ref=f9e152]
+                - gridcell [ref=f9e153]:
+                  - link "AB-SER1-26-062. Contratación de los servicios de gestión de proyecto, soporte de tercer nivel y desarrollo evolutivo del sistema de información LOGAS. Cofinanciado en un 60% con fondos FEDER Galicia 2..." [ref=f9e154] [cursor=pointer]:
+                    - /url: licitacion?OP=50&N=828940&lang=es
+                - gridcell "1.734.656,00€" [ref=f9e155]
+                - gridcell "En curso" [ref=f9e156]
+                - gridcell [ref=f9e157]:
+                  - link "Consellería de Sanidade - SERGAS" [ref=f9e158] [cursor=pointer]:
+                    - /url: consultaOrganismo.jsp?OR=11&N=11&lang=es
+              - row [ref=f9e159]:
+                - gridcell [ref=f9e160]:
+                  - link "828931" [ref=f9e161] [cursor=pointer]:
+                    - /url: licitacion?OP=50&N=828931&lang=es
+                - gridcell "17-08-2026" [ref=f9e162]
+                - gridcell [ref=f9e163]:
+                  - 'link "CUL-2026-0129: 2da licitación do servizo de atención e información pública no edificio do Arquivo e Biblioteca de Galicia os fins de semana e festivos" [ref=f9e164] [cursor=pointer]':
+                    - /url: licitacion?OP=50&N=828931&lang=es
+                - gridcell "48.222,71€" [ref=f9e165]
+                - gridcell "En curso" [ref=f9e166]
+                - gridcell [ref=f9e167]:
+                  - link "Consellería de Cultura, Lingua e Xuventude" [ref=f9e168] [cursor=pointer]:
+                    - /url: consultaOrganismo.jsp?OR=516&N=516&lang=es
+              - row [ref=f9e169]:
+                - gridcell [ref=f9e170]:
+                  - link "828532" [ref=f9e171] [cursor=pointer]:
+                    - /url: licitacion?OP=50&N=828532&lang=es
+                - gridcell "17-08-2026" [ref=f9e172]
+                - gridcell [ref=f9e173]:
+                  - link "621A-25-CB35 Servizo de auditoría externa para a xustificación do proxecto ChaoTROPIC Antimicrobial Hybrids for Bacterial Penetration - Investigación en Salud - La Caixa 2023 . Actividade 2023_HEALTHR..." [ref=f9e174] [cursor=pointer]:
+                    - /url: licitacion?OP=50&N=828532&lang=es
+                - gridcell "363,00€" [ref=f9e175]
+                - gridcell "Adxudicado" [ref=f9e176]
+                - gridcell [ref=f9e177]:
+                  - link "Universidade de Santiago de Compostela" [ref=f9e178] [cursor=pointer]:
+                    - /url: consultaOrganismo.jsp?OR=208&N=208&lang=es
+              - row [ref=f9e179]:
+                - gridcell [ref=f9e180]:
+                  - link "828935" [ref=f9e181] [cursor=pointer]:
+                    - /url: licitacion?OP=50&N=828935&lang=es
+                - gridcell "14-08-2026" [ref=f9e182]
+                - gridcell [ref=f9e183]:
+                  - 'link "ATG-2026-0085: Patrocinio publicitario para a promoción do Turismo de Galicia a través do IV edicion do Vendaval Fest" [ref=f9e184] [cursor=pointer]':
+                    - /url: licitacion?OP=50&N=828935&lang=es
+                - gridcell "28.000,00€" [ref=f9e185]
+                - gridcell "Formalizado" [ref=f9e186]
+                - gridcell [ref=f9e187]:
+                  - link "Axencia Turismo de Galicia" [ref=f9e188] [cursor=pointer]:
+                    - /url: consultaOrganismo.jsp?OR=242&N=242&lang=es
+              - row [ref=f9e189]:
+                - gridcell [ref=f9e190]:
+                  - link "828929" [ref=f9e191] [cursor=pointer]:
+                    - /url: licitacion?OP=50&N=828929&lang=es
+                - gridcell "14-08-2026" [ref=f9e192]
+                - gridcell [ref=f9e193]:
+                  - link "Servicio de póliza de seguro de asistencia y accidentes en viajes." [ref=f9e194] [cursor=pointer]:
+                    - /url: licitacion?OP=50&N=828929&lang=es
+                - gridcell "20.000,00€" [ref=f9e195]
+                - gridcell "En curso" [ref=f9e196]
+                - gridcell [ref=f9e197]:
+                  - link "Fundación Pública Galega Instituto de Investigación Sanitaria de Santiago de Compostela (FIDIS)" [ref=f9e198] [cursor=pointer]:
+                    - /url: consultaOrganismo.jsp?OR=405&N=405&lang=es
+              - row [ref=f9e199]:
+                - gridcell [ref=f9e200]:
+                  - link "828531" [ref=f9e201] [cursor=pointer]:
+                    - /url: licitacion?OP=50&N=828531&lang=es
+                - gridcell "14-08-2026" [ref=f9e202]
+                - gridcell [ref=f9e203]:
+                  - link "621A-25-CB34 Servizo de auditoría externa para a xustificación de 1 axuda ás entidades colaboradoras da Rede Eusumo para realizar actividades de promoción e impulso do cooperativismo e a economía soci..." [ref=f9e204] [cursor=pointer]:
+                    - /url: licitacion?OP=50&N=828531&lang=es
+                - gridcell "363,00€" [ref=f9e205]
+                - gridcell "Adxudicado" [ref=f9e206]
+                - gridcell [ref=f9e207]:
+                  - link "Universidade de Santiago de Compostela" [ref=f9e208] [cursor=pointer]:
+                    - /url: consultaOrganismo.jsp?OR=208&N=208&lang=es
+              - row [ref=f9e209]:
+                - gridcell [ref=f9e210]:
+                  - link "828918" [ref=f9e211] [cursor=pointer]:
+                    - /url: licitacion?OP=50&N=828918&lang=es
+                - gridcell "13-08-2026" [ref=f9e212]
+                - gridcell [ref=f9e213]:
+                  - 'link "ATG-2026-0080: Patrocinio publicitario para a promoción do turismo de Galicia a través do festival NACHIÑOS FEST. Expediente 2026/113" [ref=f9e214] [cursor=pointer]':
+                    - /url: licitacion?OP=50&N=828918&lang=es
+                - gridcell "50.000,00€" [ref=f9e215]
+                - gridcell "Formalizado" [ref=f9e216]
+                - gridcell [ref=f9e217]:
+                  - link "Axencia Turismo de Galicia" [ref=f9e218] [cursor=pointer]:
+                    - /url: consultaOrganismo.jsp?OR=242&N=242&lang=es
+              - row [ref=f9e219]:
+                - gridcell [ref=f9e220]:
+                  - link "828914" [ref=f9e221] [cursor=pointer]:
+                    - /url: licitacion?OP=50&N=828914&lang=es
+                - gridcell "13-08-2026" [ref=f9e222]
+                - gridcell [ref=f9e223]:
+                  - 'link "XPX-2027-0001: Servizo de auditoría das Contas Anuais da S.A. de Xestión do Plan Xacobeo para os exercicios 2026, 2027 e 2028" [ref=f9e224] [cursor=pointer]':
+                    - /url: licitacion?OP=50&N=828914&lang=es
+                - gridcell "43.426,49€" [ref=f9e225]
+                - gridcell "En curso" [ref=f9e226]
+                - gridcell [ref=f9e227]:
+                  - link "Sociedade Anónima de Xestión do Plan Xacobeo" [ref=f9e228] [cursor=pointer]:
+                    - /url: consultaOrganismo.jsp?OR=97&N=97&lang=es
+              - row [ref=f9e229]:
+                - gridcell [ref=f9e230]:
+                  - link "828867" [ref=f9e231] [cursor=pointer]:
+                    - /url: licitacion?OP=50&N=828867&lang=es
+                - gridcell "13-08-2026" [ref=f9e232]
+                - gridcell [ref=f9e233]:
+                  - 'link "SER-2026-0010: Contratación, polo Servizo Galego de Saúde de servizos de logopedia, atención temperá e rehabilitación infantil na área sanitaria de Vigo" [ref=f9e234] [cursor=pointer]':
+                    - /url: licitacion?OP=50&N=828867&lang=es
+                - gridcell "1.046.676,00€" [ref=f9e235]
+                - gridcell "En curso" [ref=f9e236]
+                - gridcell [ref=f9e237]:
+                  - link "Consellería de Sanidade - SERGAS" [ref=f9e238] [cursor=pointer]:
+                    - /url: consultaOrganismo.jsp?OR=11&N=11&lang=es
+              - row [ref=f9e239]:
+                - gridcell [ref=f9e240]:
+                  - link "828910" [ref=f9e241] [cursor=pointer]:
+                    - /url: licitacion?OP=50&N=828910&lang=es
+                - gridcell "12-08-2026" [ref=f9e242]
+                - gridcell [ref=f9e243]:
+                  - link "621A-25-CB36 Prestación do servizo de auditoría externa para a xustificación do proxecto Yoctosecond imaging of QCD collectivity using jet observables (YoctoLHC) , polo programa Horizon 2020 da Unión..." [ref=f9e244] [cursor=pointer]:
+                    - /url: licitacion?OP=50&N=828910&lang=es
+                - gridcell "1.331,00€" [ref=f9e245]
+                - gridcell "Formalizado" [ref=f9e246]
+                - gridcell [ref=f9e247]:
+                  - link "Universidade de Santiago de Compostela" [ref=f9e248] [cursor=pointer]:
+                    - /url: consultaOrganismo.jsp?OR=208&N=208&lang=es
+          - generic [ref=f9e249]:
+            - status [ref=f9e251]: Mostrar 1 de 10 hasta 689 resultados
+            - list [ref=f9e254]:
+              - listitem:
+                - link "Página anterior" [ref=f9e255]:
+                  - /url: "#"
+              - listitem:
+                - link "1" [ref=f9e256]:
+                  - /url: "#"
+              - listitem:
+                - link "2" [ref=f9e257] [cursor=pointer]:
+                  - /url: "#"
+              - listitem:
+                - link "3" [ref=f9e258] [cursor=pointer]:
+                  - /url: "#"
+              - listitem:
+                - link "4" [ref=f9e259] [cursor=pointer]:
+                  - /url: "#"
+              - listitem:
+                - link "5" [ref=f9e260] [cursor=pointer]:
+                  - /url: "#"
+              - listitem:
+                - link "…" [ref=f9e261]:
+                  - /url: "#"
+              - listitem:
+                - link "69" [ref=f9e262] [cursor=pointer]:
+                  - /url: "#"
+              - listitem:
+                - link "Siguiente" [ref=f9e263] [cursor=pointer]:
+                  - /url: "#"
+    - complementary [ref=f9e264]:
+      - generic [ref=f9e267]:
+        - generic [ref=f9e269]:
+          - generic [ref=f9e270]:
+            - heading "Atención a los licitadores" [level=3] [ref=f9e271]
+            - navigation "Atención a los licitadores" [ref=f9e273]:
+              - list [ref=f9e274]:
+                - listitem [ref=f9e275]:
+                  - link "Preguntas frecuentes" [ref=f9e276] [cursor=pointer]:
+                    - /url: preguntas.jsp?lang=es
+                - listitem [ref=f9e277]:
+                  - link "Dúdas sobre un procedimiento" [ref=f9e278] [cursor=pointer]:
+                    - /url: preguntas.jsp?lang=es&wizard=5
+          - generic [ref=f9e279]:
+            - heading "Trámites y servicios" [level=3] [ref=f9e280]
+            - navigation "Trámites y servicios" [ref=f9e282]:
+              - list [ref=f9e283]:
+                - listitem [ref=f9e284]:
+                  - link "Sede electrónica" [ref=f9e285] [cursor=pointer]:
+                    - /url: https://sede.xunta.gal/portada
+                - listitem [ref=f9e286]:
+                  - link "Facturación y licitación electrónica" [ref=f9e287] [cursor=pointer]:
+                    - /url: http://www.conselleriadefacenda.es/sicon/
+                - listitem [ref=f9e288]:
+                  - link "Registro General de Contratistas de Galicia" [ref=f9e289] [cursor=pointer]:
+                    - /url: http://www.conselleriadefacenda.es/areas-tematicas/patrimonio/rexistro-xeral-de-contratistas/servizos-telematicos
+          - generic [ref=f9e290]:
+            - heading "Directo a" [level=3] [ref=f9e291]
+            - navigation "Directo a" [ref=f9e293]:
+              - list [ref=f9e294]:
+                - listitem [ref=f9e295]:
+                  - link "Diario Oficial de Galicia" [ref=f9e296] [cursor=pointer]:
+                    - /url: https://www.xunta.gal/diario-oficial-galicia/
+                - listitem [ref=f9e297]:
+                  - link "Plataforma de contración del Estado" [ref=f9e298] [cursor=pointer]:
+                    - /url: http://contrataciondelestado.es/wps/portal/plataforma
+        - list [ref=f9e300]:
+          - listitem [ref=f9e301]:
+            - link "RSS" [ref=f9e302] [cursor=pointer]:
+              - /url: subscricionRSS.jsp?lang=es
+          - listitem [ref=f9e305]:
+            - link [ref=f9e306] [cursor=pointer]:
+              - /url: http://ec.europa.eu/dgs/regional_policy/index_es.htm
+              - img "FEDER" [ref=f9e307]
+        - link [ref=f9e309] [cursor=pointer]:
+          - /url: https://gobernanza.ccn-cert.cni.es/amparo/API/public/certificaciones/8051/download/7014
+          - img "ENS" [ref=f9e310]
+    - contentinfo [ref=f9e311]:
+      - generic [ref=f9e313]:
+        - link [ref=f9e315] [cursor=pointer]:
+          - /url: http://www.xunta.gal/
+          - img "Xunta de Galicia" [ref=f9e316]
+        - generic [ref=f9e318]:
+          - text: Xunta de Galicia. Información mantenida y publicada en internet por la Xunta de Galicia
+          - paragraph
+          - paragraph [ref=f9e321]:
+            - link "Atención a la ciudadanía" [ref=f9e322] [cursor=pointer]:
+              - /url: https://012.xunta.gal/
+            - text: "-"
+            - link "Accesibilidad" [ref=f9e323] [cursor=pointer]:
+              - /url: accesibilidad.jsp?lang=es
+            - text: "-"
+            - link "Aviso legal" [ref=f9e324] [cursor=pointer]:
+              - /url: avisoLegal.jsp?lang=es
+            - text: "-"
+            - link "Mapa del portal" [ref=f9e325] [cursor=pointer]:
+              - /url: https://www.contratosdegalicia.gal/mapa.jsp?lang=es
+        - link [ref=f9e327] [cursor=pointer]:
+          - /url: https://www.caminodesantiago.gal/es/inicio
+          - img "Xunta de Galicia" [ref=f9e328]
+  - iframe [ref=f9e331]:
+    - generic [ref=f10e6]:
+      - text: protección de
+      - strong [ref=f10e7]: reCAPTCHA

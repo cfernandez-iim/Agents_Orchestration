@@ -1,0 +1,147 @@
+- generic [ref=f2e2]:
+  - banner [ref=f2e3]:
+    - generic [ref=f2e4]:
+      - generic [ref=f2e5]:
+        - generic [ref=f2e8]:
+          - text: Galego |
+          - link "Castellano" [ref=f2e9] [cursor=pointer]:
+            - /url: "?lang=es&cambioIdioma=true"
+        - heading [level=1] [ref=f2e13]:
+          - link [ref=f2e14] [cursor=pointer]:
+            - /url: portada.jsp?lang=gl
+            - img "Contratos Públicos de Galicia" [ref=f2e15]
+      - navigation [ref=f2e19]:
+        - list [ref=f2e20]:
+          - listitem [ref=f2e21]:
+            - link "Presentación" [ref=f2e22] [cursor=pointer]:
+              - /url: inicio.jsp?lang=gl
+          - listitem [ref=f2e23]:
+            - link "Publicacións" [ref=f2e24] [cursor=pointer]:
+              - /url: portada.jsp?lang=gl
+          - listitem [ref=f2e25]:
+            - link "Perfil do contratante" [ref=f2e26] [cursor=pointer]:
+              - /url: consultaPerfil.jsp?lang=gl
+          - listitem [ref=f2e27]:
+            - button "Documentación" [ref=f2e28] [cursor=pointer]
+          - listitem [ref=f2e29]:
+            - button "Acceder" [ref=f2e30] [cursor=pointer]
+  - generic [ref=f2e31]:
+    - link [ref=f2e32] [cursor=pointer]:
+      - /url: "#superaviso"
+      - emphasis [ref=f2e33]: 
+      - text: "AVISO IMPORTANTE: SUPLANTACIÓN DE PERSONALIDADE NA XESTIÓN DAS GARANTÍAS DEFINITIVAS"
+    - text: 
+  - main [ref=f2e34]:
+    - list [ref=f2e38]:
+      - listitem [ref=f2e39]:
+        - link "Inicio" [ref=f2e40] [cursor=pointer]:
+          - /url: https://www.contratosdegalicia.gal/portada.jsp?lang=gl
+      - listitem [ref=f2e41]: / Busca avanzada de licitacións
+    - generic [ref=f2e43]:
+      - heading "Busca avanzada" [level=2] [ref=f2e47]
+      - generic [ref=f2e48]:
+        - textbox "Palabra ou frase a buscar" [ref=f2e51]
+        - generic [ref=f2e52]:
+          - generic [ref=f2e53]:
+            - checkbox "Buscar só no obxecto" [checked] [ref=f2e54]
+            - generic [ref=f2e55]: Buscar só no obxecto
+          - generic [ref=f2e56]:
+            - checkbox "Buscar por frase exacta" [checked] [ref=f2e57]
+            - generic [ref=f2e58]: Buscar por frase exacta
+        - generic [ref=f2e61]:
+          - generic [ref=f2e62]:
+            - link [ref=f2e65] [cursor=pointer]:
+              - /url: "#collapse1L"
+              - text: Órgano de contratación
+              - emphasis [ref=f2e67]: +
+            - text: 
+          - link [ref=f2e71] [cursor=pointer]:
+            - /url: "#collapse2L"
+            - text: Materia de tramitación (Información xeral)
+            - emphasis [ref=f2e73]: +
+          - link [ref=f2e77] [cursor=pointer]:
+            - /url: "#collapse3L"
+            - text: Tipo de tramitación
+            - emphasis [ref=f2e79]: +
+          - link [ref=f2e83] [cursor=pointer]:
+            - /url: "#collapse4L"
+            - text: Estado da tramitación
+            - emphasis [ref=f2e85]: +
+          - link [ref=f2e89] [cursor=pointer]:
+            - /url: "#collapse5L"
+            - text: Execución
+            - emphasis [ref=f2e91]: +
+        - generic [ref=f2e93]:
+          - button "Limpar" [ref=f2e94] [cursor=pointer]
+          - button "Consultar" [ref=f2e95] [cursor=pointer]
+    - text: 
+  - complementary [ref=f2e96]:
+    - generic [ref=f2e99]:
+      - generic [ref=f2e101]:
+        - generic [ref=f2e102]:
+          - heading "Atención aos licitadores" [level=3] [ref=f2e103]
+          - navigation "Atención aos licitadores" [ref=f2e105]:
+            - list [ref=f2e106]:
+              - listitem [ref=f2e107]:
+                - link "Preguntas frecuentes" [ref=f2e108] [cursor=pointer]:
+                  - /url: preguntas.jsp?lang=gl
+              - listitem [ref=f2e109]:
+                - link "Dúbidas sobre un procedemento" [ref=f2e110] [cursor=pointer]:
+                  - /url: preguntas.jsp?lang=gl&wizard=5
+        - generic [ref=f2e111]:
+          - heading "Trámites e servizos" [level=3] [ref=f2e112]
+          - navigation "Trámites e servizos" [ref=f2e114]:
+            - list [ref=f2e115]:
+              - listitem [ref=f2e116]:
+                - link "Sede electrónica" [ref=f2e117] [cursor=pointer]:
+                  - /url: https://sede.xunta.gal/portada
+              - listitem [ref=f2e118]:
+                - link "Facturación e licitación electrónica" [ref=f2e119] [cursor=pointer]:
+                  - /url: http://www.conselleriadefacenda.es/sicon/
+              - listitem [ref=f2e120]:
+                - link "Rexistro Xeral de Contratistas de Galicia" [ref=f2e121] [cursor=pointer]:
+                  - /url: http://www.conselleriadefacenda.es/areas-tematicas/patrimonio/rexistro-xeral-de-contratistas/servizos-telematicos
+        - generic [ref=f2e122]:
+          - heading "Directo a" [level=3] [ref=f2e123]
+          - navigation "Directo a" [ref=f2e125]:
+            - list [ref=f2e126]:
+              - listitem [ref=f2e127]:
+                - link "Diario Oficial de Galicia" [ref=f2e128] [cursor=pointer]:
+                  - /url: https://www.xunta.gal/diario-oficial-galicia/
+              - listitem [ref=f2e129]:
+                - link "Plataforma de contración do Estado" [ref=f2e130] [cursor=pointer]:
+                  - /url: http://contrataciondelestado.es/wps/portal/plataforma
+      - list [ref=f2e132]:
+        - listitem [ref=f2e133]:
+          - link "RSS" [ref=f2e134] [cursor=pointer]:
+            - /url: subscricionRSS.jsp?lang=gl
+        - listitem [ref=f2e137]:
+          - link [ref=f2e138] [cursor=pointer]:
+            - /url: http://ec.europa.eu/dgs/regional_policy/index_es.htm
+            - img "FEDER" [ref=f2e139]
+      - link [ref=f2e141] [cursor=pointer]:
+        - /url: https://gobernanza.ccn-cert.cni.es/amparo/API/public/certificaciones/8051/download/7014
+        - img "ENS" [ref=f2e142]
+  - contentinfo [ref=f2e143]:
+    - generic [ref=f2e145]:
+      - link [ref=f2e147] [cursor=pointer]:
+        - /url: http://www.xunta.gal/
+        - img "Xunta de Galicia" [ref=f2e148]
+      - generic [ref=f2e150]:
+        - text: Xunta de Galicia. Información mantida e publicada na internet pola Xunta de Galicia
+        - paragraph
+        - paragraph [ref=f2e153]:
+          - link "Atención á cidadanía" [ref=f2e154] [cursor=pointer]:
+            - /url: https://012.xunta.gal/
+          - text: "-"
+          - link "Accesibilidade" [ref=f2e155] [cursor=pointer]:
+            - /url: accesibilidad.jsp?lang=gl
+          - text: "-"
+          - link "Aviso legal" [ref=f2e156] [cursor=pointer]:
+            - /url: avisoLegal.jsp?lang=gl
+          - text: "-"
+          - link "Mapa do portal" [ref=f2e157] [cursor=pointer]:
+            - /url: https://www.contratosdegalicia.gal/mapa.jsp?lang=gl
+      - link [ref=f2e159] [cursor=pointer]:
+        - /url: https://www.caminodesantiago.gal/es/inicio
+        - img "Xunta de Galicia" [ref=f2e160]

@@ -1,0 +1,1022 @@
+- generic [active] [ref=f14e1]:
+  - generic [ref=f14e2]:
+    - banner [ref=f14e3]:
+      - generic [ref=f14e4]:
+        - generic [ref=f14e5]:
+          - generic [ref=f14e8]:
+            - link "Galego" [ref=f14e9] [cursor=pointer]:
+              - /url: "?lang=gl&cambioIdioma=true"
+            - text: "| Castellano"
+          - heading [level=1] [ref=f14e13]:
+            - link [ref=f14e14] [cursor=pointer]:
+              - /url: portada.jsp?lang=es
+              - img "Contratos Públicos de Galicia" [ref=f14e15]
+        - navigation [ref=f14e19]:
+          - list [ref=f14e20]:
+            - listitem [ref=f14e21]:
+              - link "Presentación" [ref=f14e22] [cursor=pointer]:
+                - /url: inicio.jsp?lang=es
+            - listitem [ref=f14e23]:
+              - link "Publicaciones" [ref=f14e24] [cursor=pointer]:
+                - /url: portada.jsp?lang=es
+            - listitem [ref=f14e25]:
+              - link "Perfil del contratante" [ref=f14e26] [cursor=pointer]:
+                - /url: consultaPerfil.jsp?lang=gl
+            - listitem [ref=f14e27]:
+              - button "Documentación" [ref=f14e28] [cursor=pointer]
+            - listitem [ref=f14e29]:
+              - button "Acceder" [ref=f14e30] [cursor=pointer]
+    - generic [ref=f14e31]:
+      - link [ref=f14e32] [cursor=pointer]:
+        - /url: "#superaviso"
+        - emphasis [ref=f14e33]: 
+        - text: "AVISO IMPORTANTE: SUPLANTACIÓN DE PERSONALIDAD EN LA GESTIÓN DE LAS GARANTÍAS DEFINITIVAS"
+      - text: 
+    - main [ref=f14e34]:
+      - generic [ref=f14e36]:
+        - list [ref=f14e38]:
+          - listitem [ref=f14e39]:
+            - link "Inicio" [ref=f14e40] [cursor=pointer]:
+              - /url: https://www.contratosdegalicia.gal/portada.jsp?lang=es
+          - listitem [ref=f14e41]: / Resultado licitaciones
+        - button " Volver" [ref=f14e44] [cursor=pointer]:
+          - generic [ref=f14e45]: 
+          - text: Volver
+      - generic [ref=f14e47]:
+        - heading "Resultados de la búsqueda de licitaciones" [level=2] [ref=f14e50]
+        - tablist [ref=f14e53]:
+          - generic [ref=f14e54]:
+            - tab [ref=f14e55]:
+              - button [expanded] [ref=f14e57] [cursor=pointer]:
+                - strong [ref=f14e58]: Filtros y refinamiento de la búsqueda
+                - emphasis [ref=f14e60]: +
+            - tabpanel "Filtros y refinamiento de la búsqueda +" [ref=f14e61]:
+              - generic [ref=f14e62]:
+                - generic [ref=f14e63]:
+                  - generic [ref=f14e64]:
+                    - generic [ref=f14e65]:
+                      - button " Enlace" [ref=f14e66] [cursor=pointer]:
+                        - generic [ref=f14e67]: 
+                        - text: Enlace
+                      - text: 
+                    - text:  
+                  - generic [ref=f14e68]: Filtros
+                  - generic [ref=f14e70]:
+                    - generic [ref=f14e71]: "Tipos de contrato(por razón do seu obxeto):"
+                    - button "Servicios" [ref=f14e73] [cursor=pointer]:
+                      - generic [ref=f14e74]: 
+                      - text: Servicios
+                  - generic [ref=f14e75]:
+                    - generic [ref=f14e76]: "Estado:"
+                    - button "En plazo de presentación de ofertas" [ref=f14e78] [cursor=pointer]:
+                      - generic [ref=f14e79]: 
+                      - text: En plazo de presentación de ofertas
+                  - generic [ref=f14e80]:
+                    - generic [ref=f14e81]: "Año de publicación:"
+                    - button "2026" [ref=f14e83] [cursor=pointer]:
+                      - generic [ref=f14e84]: 
+                      - text: "2026"
+                - generic [ref=f14e85]:
+                  - generic [ref=f14e86]: Refinamiento
+                  - generic [ref=f14e90]:
+                    - generic [ref=f14e91]: "Tipo de procedimiento:"
+                    - generic [ref=f14e92]:
+                      - list:
+                        - listitem [ref=f14e93]:
+                          - link "Abiertos simplificado ordinario" [ref=f14e94] [cursor=pointer]:
+                            - /url: "#"
+                        - listitem [ref=f14e95]:
+                          - link "Abiertos simplificado abreviado" [ref=f14e96] [cursor=pointer]:
+                            - /url: "#"
+                        - listitem [ref=f14e97]:
+                          - link "Abiertos" [ref=f14e98] [cursor=pointer]:
+                            - /url: "#"
+                        - listitem [ref=f14e99]:
+                          - link "Asociación para la innovación" [ref=f14e100] [cursor=pointer]:
+                            - /url: "#"
+                        - listitem [ref=f14e101]:
+                          - link "Licitación con negociación" [ref=f14e102] [cursor=pointer]:
+                            - /url: "#"
+                        - listitem [ref=f14e103]:
+                          - link "Negociado sin publicidad" [ref=f14e104] [cursor=pointer]:
+                            - /url: "#"
+                        - listitem [ref=f14e105]:
+                          - link "Concurso de proyectos" [ref=f14e106] [cursor=pointer]:
+                            - /url: "#"
+                        - listitem [ref=f14e107]:
+                          - link "Diálogo competitivo" [ref=f14e108] [cursor=pointer]:
+                            - /url: "#"
+                        - listitem [ref=f14e109]:
+                          - link "Restringidos" [ref=f14e110] [cursor=pointer]:
+                            - /url: "#"
+                        - listitem [ref=f14e111]:
+                          - link "Procedimiento de emergencia" [ref=f14e112] [cursor=pointer]:
+                            - /url: "#"
+        - generic [ref=f14e115]:
+          - generic [ref=f14e116]:
+            - generic [ref=f14e119]:
+              - text: Mostrar
+              - combobox "Mostrar resultados" [ref=f14e120]:
+                - option "10"
+                - option "25"
+                - option "50"
+                - option "100"
+                - option "Todos" [selected]
+              - text: resultados
+            - generic [ref=f14e123]:
+              - text: Busqueda textual sobre los resultados
+              - searchbox "Busqueda textual sobre los resultados" [ref=f14e124]
+          - grid [ref=f14e127]:
+            - rowgroup [ref=f14e128]:
+              - row [ref=f14e129]:
+                - 'columnheader "ID: activate to sort column ascending" [ref=f14e130] [cursor=pointer]':
+                  - link "ID" [ref=f14e131]:
+                    - /url: "#"
+                  - text: 
+                - 'columnheader "Fecha CPG: activate to sort column ascending" [ref=f14e132] [cursor=pointer]':
+                  - link "Fecha CPG" [ref=f14e133]:
+                    - /url: "#"
+                  - text: 
+                - 'columnheader "Objeto: activate to sort column ascending" [ref=f14e134] [cursor=pointer]':
+                  - link "Objeto" [ref=f14e135]:
+                    - /url: "#"
+                  - text: 
+                - 'columnheader "Importe: activate to sort column ascending" [ref=f14e136] [cursor=pointer]':
+                  - link "Importe" [ref=f14e137]:
+                    - /url: "#"
+                  - text: 
+                - 'columnheader "Estado: activate to sort column ascending" [ref=f14e138] [cursor=pointer]':
+                  - link "Estado" [ref=f14e139]:
+                    - /url: "#"
+                  - text: 
+                - 'columnheader "Organismo: activate to sort column ascending" [ref=f14e140] [cursor=pointer]':
+                  - link "Organismo" [ref=f14e141]:
+                    - /url: "#"
+                  - text: 
+            - rowgroup [ref=f14e142]:
+              - row [ref=f14e143]:
+                - gridcell [ref=f14e144]:
+                  - link "828940" [ref=f14e145] [cursor=pointer]:
+                    - /url: licitacion?OP=50&N=828940&lang=es
+                - gridcell "18-08-2026" [ref=f14e146]
+                - gridcell [ref=f14e147]:
+                  - link "AB-SER1-26-062. Contratación de los servicios de gestión de proyecto, soporte de tercer nivel y desarrollo evolutivo del sistema de información LOGAS. Cofinanciado en un 60% con fondos FEDER Galicia 2..." [ref=f14e148] [cursor=pointer]:
+                    - /url: licitacion?OP=50&N=828940&lang=es
+                - gridcell "1.734.656,00€" [ref=f14e149]
+                - gridcell "En curso" [ref=f14e150]
+                - gridcell [ref=f14e151]:
+                  - link "Consellería de Sanidade - SERGAS" [ref=f14e152] [cursor=pointer]:
+                    - /url: consultaOrganismo.jsp?OR=11&N=11&lang=es
+              - row [ref=f14e153]:
+                - gridcell [ref=f14e154]:
+                  - link "828931" [ref=f14e155] [cursor=pointer]:
+                    - /url: licitacion?OP=50&N=828931&lang=es
+                - gridcell "17-08-2026" [ref=f14e156]
+                - gridcell [ref=f14e157]:
+                  - 'link "CUL-2026-0129: 2da licitación do servizo de atención e información pública no edificio do Arquivo e Biblioteca de Galicia os fins de semana e festivos" [ref=f14e158] [cursor=pointer]':
+                    - /url: licitacion?OP=50&N=828931&lang=es
+                - gridcell "48.222,71€" [ref=f14e159]
+                - gridcell "En curso" [ref=f14e160]
+                - gridcell [ref=f14e161]:
+                  - link "Consellería de Cultura, Lingua e Xuventude" [ref=f14e162] [cursor=pointer]:
+                    - /url: consultaOrganismo.jsp?OR=516&N=516&lang=es
+              - row [ref=f14e163]:
+                - gridcell [ref=f14e164]:
+                  - link "828929" [ref=f14e165] [cursor=pointer]:
+                    - /url: licitacion?OP=50&N=828929&lang=es
+                - gridcell "14-08-2026" [ref=f14e166]
+                - gridcell [ref=f14e167]:
+                  - link "Servicio de póliza de seguro de asistencia y accidentes en viajes." [ref=f14e168] [cursor=pointer]:
+                    - /url: licitacion?OP=50&N=828929&lang=es
+                - gridcell "20.000,00€" [ref=f14e169]
+                - gridcell "En curso" [ref=f14e170]
+                - gridcell [ref=f14e171]:
+                  - link "Fundación Pública Galega Instituto de Investigación Sanitaria de Santiago de Compostela (FIDIS)" [ref=f14e172] [cursor=pointer]:
+                    - /url: consultaOrganismo.jsp?OR=405&N=405&lang=es
+              - row [ref=f14e173]:
+                - gridcell [ref=f14e174]:
+                  - link "828914" [ref=f14e175] [cursor=pointer]:
+                    - /url: licitacion?OP=50&N=828914&lang=es
+                - gridcell "13-08-2026" [ref=f14e176]
+                - gridcell [ref=f14e177]:
+                  - 'link "XPX-2027-0001: Servizo de auditoría das Contas Anuais da S.A. de Xestión do Plan Xacobeo para os exercicios 2026, 2027 e 2028" [ref=f14e178] [cursor=pointer]':
+                    - /url: licitacion?OP=50&N=828914&lang=es
+                - gridcell "43.426,49€" [ref=f14e179]
+                - gridcell "En curso" [ref=f14e180]
+                - gridcell [ref=f14e181]:
+                  - link "Sociedade Anónima de Xestión do Plan Xacobeo" [ref=f14e182] [cursor=pointer]:
+                    - /url: consultaOrganismo.jsp?OR=97&N=97&lang=es
+              - row [ref=f14e183]:
+                - gridcell [ref=f14e184]:
+                  - link "828867" [ref=f14e185] [cursor=pointer]:
+                    - /url: licitacion?OP=50&N=828867&lang=es
+                - gridcell "13-08-2026" [ref=f14e186]
+                - gridcell [ref=f14e187]:
+                  - 'link "SER-2026-0010: Contratación, polo Servizo Galego de Saúde de servizos de logopedia, atención temperá e rehabilitación infantil na área sanitaria de Vigo" [ref=f14e188] [cursor=pointer]':
+                    - /url: licitacion?OP=50&N=828867&lang=es
+                - gridcell "1.046.676,00€" [ref=f14e189]
+                - gridcell "En curso" [ref=f14e190]
+                - gridcell [ref=f14e191]:
+                  - link "Consellería de Sanidade - SERGAS" [ref=f14e192] [cursor=pointer]:
+                    - /url: consultaOrganismo.jsp?OR=11&N=11&lang=es
+              - row [ref=f14e193]:
+                - gridcell [ref=f14e194]:
+                  - link "828906" [ref=f14e195] [cursor=pointer]:
+                    - /url: licitacion?OP=50&N=828906&lang=es
+                - gridcell "11-08-2026" [ref=f14e196]
+                - gridcell [ref=f14e197]:
+                  - 'link "AMT-2026-0118: servizo de desenvolvemento de novas funcionalidades, soporte e mantemento do sistema de intermediación e orientación laboral" [ref=f14e198] [cursor=pointer]':
+                    - /url: licitacion?OP=50&N=828906&lang=es
+                - gridcell "1.590.066,45€" [ref=f14e199]
+                - gridcell "En curso" [ref=f14e200]
+                - gridcell [ref=f14e201]:
+                  - link "Axencia para a Modernización Tecnolóxica de Galicia (AMTEGA)" [ref=f14e202] [cursor=pointer]:
+                    - /url: consultaOrganismo.jsp?OR=215&N=215&lang=es
+              - row [ref=f14e203]:
+                - gridcell [ref=f14e204]:
+                  - link "828897" [ref=f14e205] [cursor=pointer]:
+                    - /url: licitacion?OP=50&N=828897&lang=es
+                - gridcell "11-08-2026" [ref=f14e206]
+                - gridcell [ref=f14e207]:
+                  - link "AB-ASV1-26-042. Servicio de transporte de personal sanitario desde los puntos de atención continuada PACs de A Cañiza y A Guarda" [ref=f14e208] [cursor=pointer]:
+                    - /url: licitacion?OP=50&N=828897&lang=es
+                - gridcell "58.656,05€" [ref=f14e209]
+                - gridcell "En curso" [ref=f14e210]
+                - gridcell [ref=f14e211]:
+                  - link "Consellería de Sanidade - SERGAS" [ref=f14e212] [cursor=pointer]:
+                    - /url: consultaOrganismo.jsp?OR=11&N=11&lang=es
+              - row [ref=f14e213]:
+                - gridcell [ref=f14e214]:
+                  - link "828896" [ref=f14e215] [cursor=pointer]:
+                    - /url: licitacion?OP=50&N=828896&lang=es
+                - gridcell "11-08-2026" [ref=f14e216]
+                - gridcell [ref=f14e217]:
+                  - 'link "CTS-2026-0063: Axencia de viaxes para o CESGA" [ref=f14e218] [cursor=pointer]':
+                    - /url: licitacion?OP=50&N=828896&lang=es
+                - gridcell "71.995,00€" [ref=f14e219]
+                - gridcell "En curso" [ref=f14e220]
+                - gridcell [ref=f14e221]:
+                  - link "Fundación Pública Galega Centro Tecnolóxico de Supercomputación de Galicia (CESGA)" [ref=f14e222] [cursor=pointer]:
+                    - /url: consultaOrganismo.jsp?OR=124&N=124&lang=es
+              - row [ref=f14e223]:
+                - gridcell [ref=f14e224]:
+                  - link "828869" [ref=f14e225] [cursor=pointer]:
+                    - /url: licitacion?OP=50&N=828869&lang=es
+                - gridcell "11-08-2026" [ref=f14e226]
+                - gridcell [ref=f14e227]:
+                  - 'link "CMR-2026-0168: Servizos técnicos de colaboración en traballos preparatorios necesarios para cada fase do proceso de reestruturación parcelaria (Lei 4/2015), cofinanciado con cargo ao Fondo Europeo Agr..." [ref=f14e228] [cursor=pointer]':
+                    - /url: licitacion?OP=50&N=828869&lang=es
+                - gridcell "1.032.073,92€" [ref=f14e229]
+                - gridcell "En curso" [ref=f14e230]
+                - gridcell [ref=f14e231]:
+                  - link "Consellería do Medio Rural" [ref=f14e232] [cursor=pointer]:
+                    - /url: consultaOrganismo.jsp?OR=284&N=284&lang=es
+              - row [ref=f14e233]:
+                - gridcell [ref=f14e234]:
+                  - link "828892" [ref=f14e235] [cursor=pointer]:
+                    - /url: licitacion?OP=50&N=828892&lang=es
+                - gridcell "10-08-2026" [ref=f14e236]
+                - gridcell [ref=f14e237]:
+                  - 'link "AMT-2026-0101: Servizo de atención as persoas usuarias dos sistemas e medios TIC da Xunta de Galicia e ámbitos dependentes (CAU Periférico)" [ref=f14e238] [cursor=pointer]':
+                    - /url: licitacion?OP=50&N=828892&lang=es
+                - gridcell "1.550.736,00€" [ref=f14e239]
+                - gridcell "En curso" [ref=f14e240]
+                - gridcell [ref=f14e241]:
+                  - link "Axencia para a Modernización Tecnolóxica de Galicia (AMTEGA)" [ref=f14e242] [cursor=pointer]:
+                    - /url: consultaOrganismo.jsp?OR=215&N=215&lang=es
+              - row [ref=f14e325]:
+                - gridcell [ref=f14e326]:
+                  - link "828885" [ref=f14e327] [cursor=pointer]:
+                    - /url: licitacion?OP=50&N=828885&lang=es
+                - gridcell "10-08-2026" [ref=f14e328]
+                - gridcell [ref=f14e329]:
+                  - 'link "VPG-2026-0055: Dirección de execución e coordinación de seguridade e saúde das obras para a construción dun edificio de 65 vivendas de promoción pública na parcela 10 do sector PP-1-R do Bertón, Conce..." [ref=f14e330] [cursor=pointer]':
+                    - /url: licitacion?OP=50&N=828885&lang=es
+                - gridcell "192.255,57€" [ref=f14e331]
+                - gridcell "En curso" [ref=f14e332]
+                - gridcell [ref=f14e333]:
+                  - link "Sociedade de Vivenda Pública de Galicia, S.A." [ref=f14e334] [cursor=pointer]:
+                    - /url: consultaOrganismo.jsp?OR=526&N=526&lang=es
+              - row [ref=f14e335]:
+                - gridcell [ref=f14e336]:
+                  - link "828883" [ref=f14e337] [cursor=pointer]:
+                    - /url: licitacion?OP=50&N=828883&lang=es
+                - gridcell "10-08-2026" [ref=f14e338]
+                - gridcell [ref=f14e339]:
+                  - 'link "VPG-2026-0056: Control de calidade das obras para a construción dun edificio de 65 vivendas de promoción pública (VPP), na Parcela 10 do Sector PP-1-R de O Bertón, Concello de Ferrol (A Coruña)." [ref=f14e340] [cursor=pointer]':
+                    - /url: licitacion?OP=50&N=828883&lang=es
+                - gridcell "103.442,90€" [ref=f14e341]
+                - gridcell "En curso" [ref=f14e342]
+                - gridcell [ref=f14e343]:
+                  - link "Sociedade de Vivenda Pública de Galicia, S.A." [ref=f14e344] [cursor=pointer]:
+                    - /url: consultaOrganismo.jsp?OR=526&N=526&lang=es
+              - row [ref=f14e345]:
+                - gridcell [ref=f14e346]:
+                  - link "828882" [ref=f14e347] [cursor=pointer]:
+                    - /url: licitacion?OP=50&N=828882&lang=es
+                - gridcell "10-08-2026" [ref=f14e348]
+                - gridcell [ref=f14e349]:
+                  - link "Servizo de Secretaría Técnica da entidade Costa da Morte Asociación Turística" [ref=f14e350] [cursor=pointer]:
+                    - /url: licitacion?OP=50&N=828882&lang=es
+                - gridcell "55.000,00€" [ref=f14e351]
+                - gridcell "En curso" [ref=f14e352]
+                - gridcell [ref=f14e353]:
+                  - link "COSTA DA MORTE ASOCIACIÓN TURÍSTICA" [ref=f14e354] [cursor=pointer]:
+                    - /url: consultaOrganismo.jsp?OR=536&N=536&lang=es
+              - row [ref=f14e355]:
+                - gridcell [ref=f14e356]:
+                  - link "828881" [ref=f14e357] [cursor=pointer]:
+                    - /url: licitacion?OP=50&N=828881&lang=es
+                - gridcell "10-08-2026" [ref=f14e358]
+                - gridcell [ref=f14e359]:
+                  - link "AI-SER1-26-052. La contratación del servicio de atención, basado en Help Desk, a usuarios de sistemas de información de los hospitales del Servizo Galego de Saúde" [ref=f14e360] [cursor=pointer]:
+                    - /url: licitacion?OP=50&N=828881&lang=es
+                - gridcell "2.762.439,68€" [ref=f14e361]
+                - gridcell "En curso" [ref=f14e362]
+                - gridcell [ref=f14e363]:
+                  - link "Consellería de Sanidade - SERGAS" [ref=f14e364] [cursor=pointer]:
+                    - /url: consultaOrganismo.jsp?OR=11&N=11&lang=es
+              - row [ref=f14e365]:
+                - gridcell [ref=f14e366]:
+                  - link "828879" [ref=f14e367] [cursor=pointer]:
+                    - /url: licitacion?OP=50&N=828879&lang=es
+                - gridcell "10-08-2026" [ref=f14e368]
+                - gridcell [ref=f14e369]:
+                  - 'link "PXD-2026-0069: Contratación por prezos unitarios do servizo de vixilancia e seguridade nos edificios da Administración de Xustiza en Galicia" [ref=f14e370] [cursor=pointer]':
+                    - /url: licitacion?OP=50&N=828879&lang=es
+                - gridcell "91.606,68€" [ref=f14e371]
+                - gridcell "En curso" [ref=f14e372]
+                - gridcell [ref=f14e373]:
+                  - link "Consellería de Presidencia, Xustiza e Deportes" [ref=f14e374] [cursor=pointer]:
+                    - /url: consultaOrganismo.jsp?OR=517&N=517&lang=es
+              - row [ref=f14e375]:
+                - gridcell [ref=f14e376]:
+                  - link "828876" [ref=f14e377] [cursor=pointer]:
+                    - /url: licitacion?OP=50&N=828876&lang=es
+                - gridcell "07-08-2026" [ref=f14e378]
+                - gridcell [ref=f14e379]:
+                  - 'link "AMT-2026-0109: Servizo de desenvolvemento de novas funcionalidades, soporte, resolución das incidencias e explotación de datos no sistema de información de xestión de incendios forestais de Galicia." [ref=f14e380] [cursor=pointer]':
+                    - /url: licitacion?OP=50&N=828876&lang=es
+                - gridcell "1.097.109,15€" [ref=f14e381]
+                - gridcell "En curso" [ref=f14e382]
+                - gridcell [ref=f14e383]:
+                  - link "Axencia para a Modernización Tecnolóxica de Galicia (AMTEGA)" [ref=f14e384] [cursor=pointer]:
+                    - /url: consultaOrganismo.jsp?OR=215&N=215&lang=es
+              - row [ref=f14e385]:
+                - gridcell [ref=f14e386]:
+                  - link "828875" [ref=f14e387] [cursor=pointer]:
+                    - /url: licitacion?OP=50&N=828875&lang=es
+                - gridcell "07-08-2026" [ref=f14e388]
+                - gridcell [ref=f14e389]:
+                  - 'link "AMT-2026-0129: Servizo para o desenvolvemento de novas funcionalidades, soporte e mantemento en sistemas de Información no ámbito do proxecto Abalar/Edixgal da Xunta de Galicia" [ref=f14e390] [cursor=pointer]':
+                    - /url: licitacion?OP=50&N=828875&lang=es
+                - gridcell "884.268,00€" [ref=f14e391]
+                - gridcell "En curso" [ref=f14e392]
+                - gridcell [ref=f14e393]:
+                  - link "Axencia para a Modernización Tecnolóxica de Galicia (AMTEGA)" [ref=f14e394] [cursor=pointer]:
+                    - /url: consultaOrganismo.jsp?OR=215&N=215&lang=es
+              - row [ref=f14e395]:
+                - gridcell [ref=f14e396]:
+                  - link "828868" [ref=f14e397] [cursor=pointer]:
+                    - /url: licitacion?OP=50&N=828868&lang=es
+                - gridcell "07-08-2026" [ref=f14e398]
+                - gridcell [ref=f14e399]:
+                  - 'link "USC-2026-0018: 610A-26 Servizos de apoio para a Universidade de Santiago de Compostela (USC) para a realización de accións coordinación, xestión técnica, administrativa e documental, así como de acció..." [ref=f14e400] [cursor=pointer]':
+                    - /url: licitacion?OP=50&N=828868&lang=es
+                - gridcell "73.000,00€" [ref=f14e401]
+                - gridcell "En curso" [ref=f14e402]
+                - gridcell [ref=f14e403]:
+                  - link "Universidade de Santiago de Compostela" [ref=f14e404] [cursor=pointer]:
+                    - /url: consultaOrganismo.jsp?OR=208&N=208&lang=es
+              - row [ref=f14e405]:
+                - gridcell [ref=f14e406]:
+                  - link "828860" [ref=f14e407] [cursor=pointer]:
+                    - /url: licitacion?OP=50&N=828860&lang=es
+                - gridcell "07-08-2026" [ref=f14e408]
+                - gridcell [ref=f14e409]:
+                  - 'link "CTC-2026-0080: Contratación do servizo de auditoría externa en calidade de controlador de primeiro nivel para o proxecto europeo con código 0618_GEXPOCTEP_1_E, cofinanciado polo FEDER ao 75 % no marco..." [ref=f14e410] [cursor=pointer]':
+                    - /url: licitacion?OP=50&N=828860&lang=es
+                - gridcell "2.541,00€" [ref=f14e411]
+                - gridcell "En curso" [ref=f14e412]
+                - gridcell [ref=f14e413]:
+                  - link "Fundación Centro Tecnolóxico da Carne" [ref=f14e414] [cursor=pointer]:
+                    - /url: consultaOrganismo.jsp?OR=166&N=166&lang=es
+              - row [ref=f14e415]:
+                - gridcell [ref=f14e416]:
+                  - link "828854" [ref=f14e417] [cursor=pointer]:
+                    - /url: licitacion?OP=50&N=828854&lang=es
+                - gridcell "07-08-2026" [ref=f14e418]
+                - gridcell [ref=f14e419]:
+                  - 'link "CUL-2026-0119: Limpeza nas dependencias e instalacións dos espazos xoves de Betanzos, Carballo, Curtis e Pontedeume e do Albergue Xuvenil de Gandarío, dependentes do Departamento Territorial da Coruña..." [ref=f14e420] [cursor=pointer]':
+                    - /url: licitacion?OP=50&N=828854&lang=es
+                - gridcell "94.966,08€" [ref=f14e421]
+                - gridcell "En curso" [ref=f14e422]
+                - gridcell [ref=f14e423]:
+                  - link "Consellería de Cultura, Lingua e Xuventude" [ref=f14e424] [cursor=pointer]:
+                    - /url: consultaOrganismo.jsp?OR=516&N=516&lang=es
+              - row [ref=f14e425]:
+                - gridcell [ref=f14e426]:
+                  - link "828849" [ref=f14e427] [cursor=pointer]:
+                    - /url: licitacion?OP=50&N=828849&lang=es
+                - gridcell "07-08-2026" [ref=f14e428]
+                - gridcell [ref=f14e429]:
+                  - 'link "VPG-2026-0059: Control de calidade das obras para a construción dun edificio de 79 vivendas de promoción pública (VPP), na parcela 1 (S-15) na Rúa Agriños, Concello de Ames (A Coruña)" [ref=f14e430] [cursor=pointer]':
+                    - /url: licitacion?OP=50&N=828849&lang=es
+                - gridcell "107.927,16€" [ref=f14e431]
+                - gridcell "En curso" [ref=f14e432]
+                - gridcell [ref=f14e433]:
+                  - link "Sociedade de Vivenda Pública de Galicia, S.A." [ref=f14e434] [cursor=pointer]:
+                    - /url: consultaOrganismo.jsp?OR=526&N=526&lang=es
+              - row [ref=f14e435]:
+                - gridcell [ref=f14e436]:
+                  - link "828848" [ref=f14e437] [cursor=pointer]:
+                    - /url: licitacion?OP=50&N=828848&lang=es
+                - gridcell "07-08-2026" [ref=f14e438]
+                - gridcell [ref=f14e439]:
+                  - 'link "VPG-2026-0058: Dirección de execución e coordinación de seguridade e saúde das obras para a construción dun edificio de 79 VPP, garaxes, rochos e local comercial na Parcela 1 (S-15) na Rúa Agriños, Co..." [ref=f14e440] [cursor=pointer]':
+                    - /url: licitacion?OP=50&N=828848&lang=es
+                - gridcell "254.005,00€" [ref=f14e441]
+                - gridcell "En curso" [ref=f14e442]
+                - gridcell [ref=f14e443]:
+                  - link "Sociedade de Vivenda Pública de Galicia, S.A." [ref=f14e444] [cursor=pointer]:
+                    - /url: consultaOrganismo.jsp?OR=526&N=526&lang=es
+              - row [ref=f14e445]:
+                - gridcell [ref=f14e446]:
+                  - link "828859" [ref=f14e447] [cursor=pointer]:
+                    - /url: licitacion?OP=50&N=828859&lang=es
+                - gridcell "06-08-2026" [ref=f14e448]
+                - gridcell [ref=f14e449]:
+                  - 'link "AMT-2026-0113: Servizo de evolución, mantemento e soporte técnico especializado do portal de autoservizo AxudoT e doutras ferramentas complementarias ao HelpDesk da Xunta de Galicia" [ref=f14e450] [cursor=pointer]':
+                    - /url: licitacion?OP=50&N=828859&lang=es
+                - gridcell "236.313,00€" [ref=f14e451]
+                - gridcell "En curso" [ref=f14e452]
+                - gridcell [ref=f14e453]:
+                  - link "Axencia para a Modernización Tecnolóxica de Galicia (AMTEGA)" [ref=f14e454] [cursor=pointer]:
+                    - /url: consultaOrganismo.jsp?OR=215&N=215&lang=es
+              - row [ref=f14e455]:
+                - gridcell [ref=f14e456]:
+                  - link "828856" [ref=f14e457] [cursor=pointer]:
+                    - /url: licitacion?OP=50&N=828856&lang=es
+                - gridcell "06-08-2026" [ref=f14e458]
+                - gridcell [ref=f14e459]:
+                  - 'link "AMT-2026-0121: Servizo de apoio á coordinación técnica especializada de iniciativas no contexto da memoria dixital de Galicia" [ref=f14e460] [cursor=pointer]':
+                    - /url: licitacion?OP=50&N=828856&lang=es
+                - gridcell "264.218,63€" [ref=f14e461]
+                - gridcell "En curso" [ref=f14e462]
+                - gridcell [ref=f14e463]:
+                  - link "Axencia para a Modernización Tecnolóxica de Galicia (AMTEGA)" [ref=f14e464] [cursor=pointer]:
+                    - /url: consultaOrganismo.jsp?OR=215&N=215&lang=es
+              - row [ref=f14e465]:
+                - gridcell [ref=f14e466]:
+                  - link "828845" [ref=f14e467] [cursor=pointer]:
+                    - /url: licitacion?OP=50&N=828845&lang=es
+                - gridcell "06-08-2026" [ref=f14e468]
+                - gridcell [ref=f14e469]:
+                  - 'link "CSN-2026-0012: Contratación del servicio de recogida, gestión y tratamiento de los residuos generados por el Laboratorio de Salud Pública de Galicia" [ref=f14e470] [cursor=pointer]':
+                    - /url: licitacion?OP=50&N=828845&lang=es
+                - gridcell "37.449,51€" [ref=f14e471]
+                - gridcell "En curso" [ref=f14e472]
+                - gridcell [ref=f14e473]:
+                  - link "Consellería de Sanidade - SERGAS" [ref=f14e474] [cursor=pointer]:
+                    - /url: consultaOrganismo.jsp?OR=11&N=11&lang=es
+              - row [ref=f14e475]:
+                - gridcell [ref=f14e476]:
+                  - link "828844" [ref=f14e477] [cursor=pointer]:
+                    - /url: licitacion?OP=50&N=828844&lang=es
+                - gridcell "06-08-2026" [ref=f14e478]
+                - gridcell [ref=f14e479]:
+                  - 'link "ECE-2026-0022: Expediente 2026_007_SXT_FCE. Servizo de asistencia técnica para a implantación de iniciativas estratéxicas en materia de atracción de talento e de capacidades para o emprego e para o ap..." [ref=f14e480] [cursor=pointer]':
+                    - /url: licitacion?OP=50&N=828844&lang=es
+                - gridcell "1.862.277,12€" [ref=f14e481]
+                - gridcell "En curso" [ref=f14e482]
+                - gridcell [ref=f14e483]:
+                  - link "Consellería de Emprego, Comercio e Emigración" [ref=f14e484] [cursor=pointer]:
+                    - /url: consultaOrganismo.jsp?OR=518&N=518&lang=es
+              - row [ref=f14e485]:
+                - gridcell [ref=f14e486]:
+                  - link "828842" [ref=f14e487] [cursor=pointer]:
+                    - /url: licitacion?OP=50&N=828842&lang=es
+                - gridcell "05-08-2026" [ref=f14e488]
+                - gridcell [ref=f14e489]:
+                  - 'link "AMT-2026-0111: Servizo de desenvolvemento de novas funcionalidades, soporte e mantemento do sistema de información galego de atención á dependencia e de outros sistemas do eido de Política Social" [ref=f14e490] [cursor=pointer]':
+                    - /url: licitacion?OP=50&N=828842&lang=es
+                - gridcell "2.752.750,00€" [ref=f14e491]
+                - gridcell "En curso" [ref=f14e492]
+                - gridcell [ref=f14e493]:
+                  - link "Axencia para a Modernización Tecnolóxica de Galicia (AMTEGA)" [ref=f14e494] [cursor=pointer]:
+                    - /url: consultaOrganismo.jsp?OR=215&N=215&lang=es
+              - row [ref=f14e495]:
+                - gridcell [ref=f14e496]:
+                  - link "828837" [ref=f14e497] [cursor=pointer]:
+                    - /url: licitacion?OP=50&N=828837&lang=es
+                - gridcell "05-08-2026" [ref=f14e498]
+                - gridcell [ref=f14e499]:
+                  - 'link "AB-GLR1-26-039. Servicio de Prevención Ajeno en las especialidades de: Seguridad en el Trabajo, Higiene Industrial, Ergonomía y Psicosociología Aplicada y Medicina del Trabajo (Vigilancia de la Salud)..." [ref=f14e500] [cursor=pointer]':
+                    - /url: licitacion?OP=50&N=828837&lang=es
+                - gridcell "48.487,48€" [ref=f14e501]
+                - gridcell "En curso" [ref=f14e502]
+                - gridcell [ref=f14e503]:
+                  - link "Consellería de Sanidade - SERGAS" [ref=f14e504] [cursor=pointer]:
+                    - /url: consultaOrganismo.jsp?OR=11&N=11&lang=es
+              - row [ref=f14e505]:
+                - gridcell [ref=f14e506]:
+                  - link "828832" [ref=f14e507] [cursor=pointer]:
+                    - /url: licitacion?OP=50&N=828832&lang=es
+                - gridcell "05-08-2026" [ref=f14e508]
+                - gridcell [ref=f14e509]:
+                  - 'link "SER-2026-0011: Contratación dos servizos de dirección de obra (Lote 1: DO), dirección de execución de obra (Lote 2: DEO) e coordinación de seguridade e saúde (Lote 3: CSS) da obra de reforma e ampliac..." [ref=f14e510] [cursor=pointer]':
+                    - /url: licitacion?OP=50&N=828832&lang=es
+                - gridcell "1.015.194,15€" [ref=f14e511]
+                - gridcell "En curso" [ref=f14e512]
+                - gridcell [ref=f14e513]:
+                  - link "Consellería de Sanidade - SERGAS" [ref=f14e514] [cursor=pointer]:
+                    - /url: consultaOrganismo.jsp?OR=11&N=11&lang=es
+              - row [ref=f14e515]:
+                - gridcell [ref=f14e516]:
+                  - link "828825" [ref=f14e517] [cursor=pointer]:
+                    - /url: licitacion?OP=50&N=828825&lang=es
+                - gridcell "04-08-2026" [ref=f14e518]
+                - gridcell [ref=f14e519]:
+                  - link "AB-SER1-26-061. La contratación de evolución de las aplicaciones y módulos que conforman el sistema de información de Historia Clínica Electrónica del Servizo Galego de Saúde y su plataforma base. Cof..." [ref=f14e520] [cursor=pointer]:
+                    - /url: licitacion?OP=50&N=828825&lang=es
+                - gridcell "8.570.575,20€" [ref=f14e521]
+                - gridcell "En curso" [ref=f14e522]
+                - gridcell [ref=f14e523]:
+                  - link "Consellería de Sanidade - SERGAS" [ref=f14e524] [cursor=pointer]:
+                    - /url: consultaOrganismo.jsp?OR=11&N=11&lang=es
+              - row [ref=f14e525]:
+                - gridcell [ref=f14e526]:
+                  - link "828814" [ref=f14e527] [cursor=pointer]:
+                    - /url: licitacion?OP=50&N=828814&lang=es
+                - gridcell "04-08-2026" [ref=f14e528]
+                - gridcell [ref=f14e529]:
+                  - link "Asistencia técnica para a organización, deseño de contidos e execución do plan de medios do foro de economía azul, Blue Atlantic Forum 2026, do Concello de Ribeira, financiado ó 100% polo Fondo Europe..." [ref=f14e530] [cursor=pointer]:
+                    - /url: licitacion?OP=50&N=828814&lang=es
+                - gridcell "67.553,50€" [ref=f14e531]
+                - gridcell "En curso" [ref=f14e532]
+                - gridcell [ref=f14e533]:
+                  - link "Concello de Ribeira" [ref=f14e534] [cursor=pointer]:
+                    - /url: consultaOrganismo.jsp?OR=265&N=265&lang=es
+              - row [ref=f14e535]:
+                - gridcell [ref=f14e536]:
+                  - link "828816" [ref=f14e537] [cursor=pointer]:
+                    - /url: licitacion?OP=50&N=828816&lang=es
+                - gridcell "03-08-2026" [ref=f14e538]
+                - gridcell [ref=f14e539]:
+                  - 'link "ECE-2026-0036: Expdte: 2026_018_SXT_DXCC. Servizo por lotes, para o apoio á execución de actividades do proxecto 0447_DIGITAL_EXPO_1_ e cofinanciado polo Fondo Europeo de Desenvolvemento Rexional nun..." [ref=f14e540] [cursor=pointer]':
+                    - /url: licitacion?OP=50&N=828816&lang=es
+                - gridcell "91.820,27€" [ref=f14e541]
+                - gridcell "En curso" [ref=f14e542]
+                - gridcell [ref=f14e543]:
+                  - link "Consellería de Emprego, Comercio e Emigración" [ref=f14e544] [cursor=pointer]:
+                    - /url: consultaOrganismo.jsp?OR=518&N=518&lang=es
+              - row [ref=f14e545]:
+                - gridcell [ref=f14e546]:
+                  - link "828792" [ref=f14e547] [cursor=pointer]:
+                    - /url: licitacion?OP=50&N=828792&lang=es
+                - gridcell "30-07-2026" [ref=f14e548]
+                - gridcell [ref=f14e549]:
+                  - 'link "PXD-2026-0065: Servizo de vixilancia e seguridade nos edificios da adminisitración de Xustiza en Galicia (4 lotes)" [ref=f14e550] [cursor=pointer]':
+                    - /url: licitacion?OP=50&N=828792&lang=es
+                - gridcell "3.396.875,36€" [ref=f14e551]
+                - gridcell "En curso" [ref=f14e552]
+                - gridcell [ref=f14e553]:
+                  - link "Consellería de Presidencia, Xustiza e Deportes" [ref=f14e554] [cursor=pointer]:
+                    - /url: consultaOrganismo.jsp?OR=517&N=517&lang=es
+              - row [ref=f14e555]:
+                - gridcell [ref=f14e556]:
+                  - link "828765" [ref=f14e557] [cursor=pointer]:
+                    - /url: licitacion?OP=50&N=828765&lang=es
+                - gridcell "29-07-2026" [ref=f14e558]
+                - gridcell [ref=f14e559]:
+                  - 'link "AXI-2026-0028: Contrato de servizo para a realización de labores de seguridade e saúde na conservación e vialidade invernal na RAEGA (2026) (GA/26/049.02-AT/014/2026)" [ref=f14e560] [cursor=pointer]':
+                    - /url: licitacion?OP=50&N=828765&lang=es
+                - gridcell "2.364.210,48€" [ref=f14e561]
+                - gridcell "En curso" [ref=f14e562]
+                - gridcell [ref=f14e563]:
+                  - link "Axencia Galega de Infraestructuras" [ref=f14e564] [cursor=pointer]:
+                    - /url: consultaOrganismo.jsp?OR=221&N=221&lang=es
+              - row [ref=f14e565]:
+                - gridcell [ref=f14e566]:
+                  - link "828698" [ref=f14e567] [cursor=pointer]:
+                    - /url: licitacion?OP=50&N=828698&lang=es
+                - gridcell "28-07-2026" [ref=f14e568]
+                - gridcell [ref=f14e569]:
+                  - 'link "AXI-2026-0029: Contrato de servizo para a redacción do proxecto de trazado e construción: VAC Tui-A Guarda. Treito: enlace PO-350 - enlace Ponte Carregal (PO/17/161.01.2.1-AT/016/2026)" [ref=f14e570] [cursor=pointer]':
+                    - /url: licitacion?OP=50&N=828698&lang=es
+                - gridcell "260.339,79€" [ref=f14e571]
+                - gridcell "En curso" [ref=f14e572]
+                - gridcell [ref=f14e573]:
+                  - link "Axencia Galega de Infraestructuras" [ref=f14e574] [cursor=pointer]:
+                    - /url: consultaOrganismo.jsp?OR=221&N=221&lang=es
+              - row [ref=f14e575]:
+                - gridcell [ref=f14e576]:
+                  - link "828750" [ref=f14e577] [cursor=pointer]:
+                    - /url: licitacion?OP=50&N=828750&lang=es
+                - gridcell "23-07-2026" [ref=f14e578]
+                - gridcell [ref=f14e579]:
+                  - 'link "EDU-2026-0051: Servizo de limpeza integral das instalacións educativas do centro público integrado (CPI) Castro Baxoi no Concello de Miño" [ref=f14e580] [cursor=pointer]':
+                    - /url: licitacion?OP=50&N=828750&lang=es
+                - gridcell "133.648,44€" [ref=f14e581]
+                - gridcell "En curso" [ref=f14e582]
+                - gridcell [ref=f14e583]:
+                  - link "Consellería de Educación, Ciencia, Universidades e Formación Profesional" [ref=f14e584] [cursor=pointer]:
+                    - /url: consultaOrganismo.jsp?OR=511&N=511&lang=es
+              - row [ref=f14e585]:
+                - gridcell [ref=f14e586]:
+                  - link "828743" [ref=f14e587] [cursor=pointer]:
+                    - /url: licitacion?OP=50&N=828743&lang=es
+                - gridcell "23-07-2026" [ref=f14e588]
+                - gridcell [ref=f14e589]:
+                  - 'link "PXD-2026-0057: Servizo de asistencia técnica para o seguimento e xestión do transporte regular de uso especial, escolar, en Galicia e do transporte do Servizo Galego de Apoio á Mobilidade Persoal" [ref=f14e590] [cursor=pointer]':
+                    - /url: licitacion?OP=50&N=828743&lang=es
+                - gridcell "863.086,73€" [ref=f14e591]
+                - gridcell "En curso" [ref=f14e592]
+                - gridcell [ref=f14e593]:
+                  - link "Consellería de Presidencia, Xustiza e Deportes" [ref=f14e594] [cursor=pointer]:
+                    - /url: consultaOrganismo.jsp?OR=517&N=517&lang=es
+              - row [ref=f14e595]:
+                - gridcell [ref=f14e596]:
+                  - link "828730" [ref=f14e597] [cursor=pointer]:
+                    - /url: licitacion?OP=50&N=828730&lang=es
+                - gridcell "22-07-2026" [ref=f14e598]
+                - gridcell [ref=f14e599]:
+                  - 'link "ECE-2026-0035: Limpeza dos centros de formación dependentes do Departamento Territorial de Pontevedra da Conselleria de Emprego, Comercio e Emigración." [ref=f14e600] [cursor=pointer]':
+                    - /url: licitacion?OP=50&N=828730&lang=es
+                - gridcell "315.841,96€" [ref=f14e601]
+                - gridcell "En curso" [ref=f14e602]
+                - gridcell [ref=f14e603]:
+                  - link "Consellería de Emprego, Comercio e Emigración" [ref=f14e604] [cursor=pointer]:
+                    - /url: consultaOrganismo.jsp?OR=518&N=518&lang=es
+              - row [ref=f14e605]:
+                - gridcell [ref=f14e606]:
+                  - link "828725" [ref=f14e607] [cursor=pointer]:
+                    - /url: licitacion?OP=50&N=828725&lang=es
+                - gridcell "22-07-2026" [ref=f14e608]
+                - gridcell [ref=f14e609]:
+                  - 'link "SER-2026-0007: AB-SER3-26-018 Servizos de redacción do proxecto básico e de execución e dirección de obra de construción do novo Centro de Saúde de Ponteareas (Pontevedra)" [ref=f14e610] [cursor=pointer]':
+                    - /url: licitacion?OP=50&N=828725&lang=es
+                - gridcell "641.587,26€" [ref=f14e611]
+                - gridcell "En curso" [ref=f14e612]
+                - gridcell [ref=f14e613]:
+                  - link "Consellería de Sanidade - SERGAS" [ref=f14e614] [cursor=pointer]:
+                    - /url: consultaOrganismo.jsp?OR=11&N=11&lang=es
+              - row [ref=f14e615]:
+                - gridcell [ref=f14e616]:
+                  - link "828724" [ref=f14e617] [cursor=pointer]:
+                    - /url: licitacion?OP=50&N=828724&lang=es
+                - gridcell "22-07-2026" [ref=f14e618]
+                - gridcell [ref=f14e619]:
+                  - 'link "EEI-2026-0049: Procedemento de selección de socio/s estratéxico/s para a formalización de acordos de asociación para o desenvolvemento precomercial de tecnoloxías duais a través de equipos, sistemas e..." [ref=f14e620] [cursor=pointer]':
+                    - /url: licitacion?OP=50&N=828724&lang=es
+                - gridcell "40.000.000,00€" [ref=f14e621]
+                - gridcell "En curso" [ref=f14e622]
+                - gridcell [ref=f14e623]:
+                  - link "Consellería de Economía e Industria" [ref=f14e624] [cursor=pointer]:
+                    - /url: consultaOrganismo.jsp?OR=514&N=514&lang=es
+              - row [ref=f14e625]:
+                - gridcell [ref=f14e626]:
+                  - link "828712" [ref=f14e627] [cursor=pointer]:
+                    - /url: licitacion?OP=50&N=828712&lang=es
+                - gridcell "22-07-2026" [ref=f14e628]
+                - gridcell [ref=f14e629]:
+                  - 'link "IGE-2026-0002: Contratación por prezos unitarios do traballo de campo en varias enquisas para o deseño, seguimento e avaliación de políticas públicas." [ref=f14e630] [cursor=pointer]':
+                    - /url: licitacion?OP=50&N=828712&lang=es
+                - gridcell "871.200,00€" [ref=f14e631]
+                - gridcell "En curso" [ref=f14e632]
+                - gridcell [ref=f14e633]:
+                  - link "Instituto Gallego de Estatística" [ref=f14e634] [cursor=pointer]:
+                    - /url: consultaOrganismo.jsp?OR=23&N=23&lang=es
+              - row [ref=f14e635]:
+                - gridcell [ref=f14e636]:
+                  - link "828710" [ref=f14e637] [cursor=pointer]:
+                    - /url: licitacion?OP=50&N=828710&lang=es
+                - gridcell "21-07-2026" [ref=f14e638]
+                - gridcell [ref=f14e639]:
+                  - 'link "PXD-2026-0061: Servizo de mantemento dos edificios administrativos da Administración Xeral da Comunidade Autónoma de Galicia" [ref=f14e640] [cursor=pointer]':
+                    - /url: licitacion?OP=50&N=828710&lang=es
+                - gridcell "15.566.788,74€" [ref=f14e641]
+                - gridcell "En curso" [ref=f14e642]
+                - gridcell [ref=f14e643]:
+                  - link "Consellería de Presidencia, Xustiza e Deportes" [ref=f14e644] [cursor=pointer]:
+                    - /url: consultaOrganismo.jsp?OR=517&N=517&lang=es
+              - row [ref=f14e645]:
+                - gridcell [ref=f14e646]:
+                  - link "828708" [ref=f14e647] [cursor=pointer]:
+                    - /url: licitacion?OP=50&N=828708&lang=es
+                - gridcell "21-07-2026" [ref=f14e648]
+                - gridcell [ref=f14e649]:
+                  - 'link "CDC-2026-0017: Contratación do servizo de produción e subministración de elementos para a organización de espectáculos a celebrar na Cidade de Cultura de Galicia" [ref=f14e650] [cursor=pointer]':
+                    - /url: licitacion?OP=50&N=828708&lang=es
+                - gridcell "317.732,56€" [ref=f14e651]
+                - gridcell "En curso" [ref=f14e652]
+                - gridcell [ref=f14e653]:
+                  - link "Fundación Cidade da Cultura Galicia" [ref=f14e654] [cursor=pointer]:
+                    - /url: consultaOrganismo.jsp?OR=169&N=169&lang=es
+              - row [ref=f14e655]:
+                - gridcell [ref=f14e656]:
+                  - link "828707" [ref=f14e657] [cursor=pointer]:
+                    - /url: licitacion?OP=50&N=828707&lang=es
+                - gridcell "21-07-2026" [ref=f14e658]
+                - gridcell [ref=f14e659]:
+                  - link "AB-SER1-26-023. La contratación de los servicios de organización, planificación e ingeniería de los procesos necesarios para el traslado al Hospital Nuevo Montecelo" [ref=f14e660] [cursor=pointer]:
+                    - /url: licitacion?OP=50&N=828707&lang=es
+                - gridcell "688.933,04€" [ref=f14e661]
+                - gridcell "En curso" [ref=f14e662]
+                - gridcell [ref=f14e663]:
+                  - link "Consellería de Sanidade - SERGAS" [ref=f14e664] [cursor=pointer]:
+                    - /url: consultaOrganismo.jsp?OR=11&N=11&lang=es
+              - row [ref=f14e665]:
+                - gridcell [ref=f14e666]:
+                  - link "828706" [ref=f14e667] [cursor=pointer]:
+                    - /url: licitacion?OP=50&N=828706&lang=es
+                - gridcell "21-07-2026" [ref=f14e668]
+                - gridcell [ref=f14e669]:
+                  - link "AB-ASF1-26-015. Servicio de transporte intercentros de carros de comida y ropa del Servicio de Hostelería entre el Hospital Naval y el Hospital Arquitecto Marcide del Área Sanitaria de Ferrol" [ref=f14e670] [cursor=pointer]:
+                    - /url: licitacion?OP=50&N=828706&lang=es
+                - gridcell "670.008,33€" [ref=f14e671]
+                - gridcell "En curso" [ref=f14e672]
+                - gridcell [ref=f14e673]:
+                  - link "Consellería de Sanidade - SERGAS" [ref=f14e674] [cursor=pointer]:
+                    - /url: consultaOrganismo.jsp?OR=11&N=11&lang=es
+              - row [ref=f14e675]:
+                - gridcell [ref=f14e676]:
+                  - link "828371" [ref=f14e677] [cursor=pointer]:
+                    - /url: licitacion?OP=50&N=828371&lang=es
+                - gridcell "21-07-2026" [ref=f14e678]
+                - gridcell [ref=f14e679]:
+                  - 'link "1484/2026 Licitación para contratar o servizo de mantemento das áreas verdes do Concello [2 lotes: o lote 1, contrato reservado]" [ref=f14e680] [cursor=pointer]':
+                    - /url: licitacion?OP=50&N=828371&lang=es
+                - gridcell "763.967,38€" [ref=f14e681]
+                - gridcell "En curso" [ref=f14e682]
+                - gridcell [ref=f14e683]:
+                  - link "Concello de O Porriño" [ref=f14e684] [cursor=pointer]:
+                    - /url: consultaOrganismo.jsp?OR=113&N=113&lang=es
+              - row [ref=f14e685]:
+                - gridcell [ref=f14e686]:
+                  - link "828682" [ref=f14e687] [cursor=pointer]:
+                    - /url: licitacion?OP=50&N=828682&lang=es
+                - gridcell "17-07-2026" [ref=f14e688]
+                - gridcell [ref=f14e689]:
+                  - 'link "USC-2026-0017: 605A-26 Póliza de seguro de responsabilidade civil xeral para a Universidade de Santiago de Compostela." [ref=f14e690] [cursor=pointer]':
+                    - /url: licitacion?OP=50&N=828682&lang=es
+                - gridcell "27.000,00€" [ref=f14e691]
+                - gridcell "En curso" [ref=f14e692]
+                - gridcell [ref=f14e693]:
+                  - link "Universidade de Santiago de Compostela" [ref=f14e694] [cursor=pointer]:
+                    - /url: consultaOrganismo.jsp?OR=208&N=208&lang=es
+              - row [ref=f14e695]:
+                - gridcell [ref=f14e696]:
+                  - link "828678" [ref=f14e697] [cursor=pointer]:
+                    - /url: licitacion?OP=50&N=828678&lang=es
+                - gridcell "17-07-2026" [ref=f14e698]
+                - gridcell [ref=f14e699]:
+                  - 'link "CSN-2026-0015: Servicios de gestión de proyecto, gestión de contenidos, gestión de incidencias, mantenimiento correctivo y evolutivos del Observatorio de Salud Pública de Galicia mediante una platafo..." [ref=f14e700] [cursor=pointer]':
+                    - /url: licitacion?OP=50&N=828678&lang=es
+                - gridcell "201.120,15€" [ref=f14e701]
+                - gridcell "En curso" [ref=f14e702]
+                - gridcell [ref=f14e703]:
+                  - link "Consellería de Sanidade - SERGAS" [ref=f14e704] [cursor=pointer]:
+                    - /url: consultaOrganismo.jsp?OR=11&N=11&lang=es
+              - row [ref=f14e705]:
+                - gridcell [ref=f14e706]:
+                  - link "828658" [ref=f14e707] [cursor=pointer]:
+                    - /url: licitacion?OP=50&N=828658&lang=es
+                - gridcell "17-07-2026" [ref=f14e708]
+                - gridcell [ref=f14e709]:
+                  - link "Servicio de Recogida y Transporte de Residuos Sólidos Urbanos de los Términos Municipales de Begonte, Castro de Rei, Cospeito, Friol, Guntín, Mondoñedo, Outeiro de Rei y Rábade." [ref=f14e710] [cursor=pointer]:
+                    - /url: licitacion?OP=50&N=828658&lang=es
+                - gridcell "33.599.965,10€" [ref=f14e711]
+                - gridcell "En curso" [ref=f14e712]
+                - gridcell [ref=f14e713]:
+                  - link "Concello de Begonte" [ref=f14e714] [cursor=pointer]:
+                    - /url: consultaOrganismo.jsp?OR=318&N=318&lang=es
+              - row [ref=f14e715]:
+                - gridcell [ref=f14e716]:
+                  - link "828663" [ref=f14e717] [cursor=pointer]:
+                    - /url: licitacion?OP=50&N=828663&lang=es
+                - gridcell "16-07-2026" [ref=f14e718]
+                - gridcell [ref=f14e719]:
+                  - 'link "ATG-2026-0027: Servizo para a definición da estrutura, organización e contidos da nova web de Turismo de Galicia. Expediente 2026/011" [ref=f14e720] [cursor=pointer]':
+                    - /url: licitacion?OP=50&N=828663&lang=es
+                - gridcell "394.320,85€" [ref=f14e721]
+                - gridcell "En curso" [ref=f14e722]
+                - gridcell [ref=f14e723]:
+                  - link "Axencia Turismo de Galicia" [ref=f14e724] [cursor=pointer]:
+                    - /url: consultaOrganismo.jsp?OR=242&N=242&lang=es
+              - row [ref=f14e725]:
+                - gridcell [ref=f14e726]:
+                  - link "828652" [ref=f14e727] [cursor=pointer]:
+                    - /url: licitacion?OP=50&N=828652&lang=es
+                - gridcell "16-07-2026" [ref=f14e728]
+                - gridcell [ref=f14e729]:
+                  - 'link "AUG-2026-0065: Contratación de servizo de execución de actuacións de conservación fluvial, incluídas actividades de mellora non infraestrutural, no Dominio Público Hidráulico das bacías de Demarcación..." [ref=f14e730] [cursor=pointer]':
+                    - /url: licitacion?OP=50&N=828652&lang=es
+                - gridcell "6.186.716,19€" [ref=f14e731]
+                - gridcell "En curso" [ref=f14e732]
+                - gridcell [ref=f14e733]:
+                  - link "Ente Público Empresarial Augas de Galicia" [ref=f14e734] [cursor=pointer]:
+                    - /url: consultaOrganismo.jsp?OR=216&N=216&lang=es
+              - row [ref=f14e735]:
+                - gridcell [ref=f14e736]:
+                  - link "828645" [ref=f14e737] [cursor=pointer]:
+                    - /url: licitacion?OP=50&N=828645&lang=es
+                - gridcell "15-07-2026" [ref=f14e738]
+                - gridcell [ref=f14e739]:
+                  - link "DXM-ORD-2026-006 Servizo de asistencia técnica para o asesoramento á Xunta Arbitral de Transportes de Galicia" [ref=f14e740] [cursor=pointer]:
+                    - /url: licitacion?OP=50&N=828645&lang=es
+                - gridcell "120.865,27€" [ref=f14e741]
+                - gridcell "En curso" [ref=f14e742]
+                - gridcell [ref=f14e743]:
+                  - link "Consellería de Presidencia, Xustiza e Deportes" [ref=f14e744] [cursor=pointer]:
+                    - /url: consultaOrganismo.jsp?OR=517&N=517&lang=es
+              - row [ref=f14e745]:
+                - gridcell [ref=f14e746]:
+                  - link "828579" [ref=f14e747] [cursor=pointer]:
+                    - /url: licitacion?OP=50&N=828579&lang=es
+                - gridcell "13-07-2026" [ref=f14e748]
+                - gridcell [ref=f14e749]:
+                  - 'link "PRG-2026-0089: Servizo para a redacción de estudos ambientais e redacción de proxectos de dragaxe da entidade pública empresarial Portos de Galicia. 2026" [ref=f14e750] [cursor=pointer]':
+                    - /url: licitacion?OP=50&N=828579&lang=es
+                - gridcell "2.570.769,92€" [ref=f14e751]
+                - gridcell "En curso" [ref=f14e752]
+                - gridcell [ref=f14e753]:
+                  - link "Portos de Galicia" [ref=f14e754] [cursor=pointer]:
+                    - /url: consultaOrganismo.jsp?OR=34&N=34&lang=es
+              - row [ref=f14e755]:
+                - gridcell [ref=f14e756]:
+                  - link "828602" [ref=f14e757] [cursor=pointer]:
+                    - /url: licitacion?OP=50&N=828602&lang=es
+                - gridcell "10-07-2026" [ref=f14e758]
+                - gridcell [ref=f14e759]:
+                  - 'link "VPG-2026-0053: Control de calidade das obras para a construción dun edificio de 58 vivendas de promoción pública (VPP), na Parcela 15 do Sector PP-1-R de O Bertón, Concello de Ferrol (A Coruña)." [ref=f14e760] [cursor=pointer]':
+                    - /url: licitacion?OP=50&N=828602&lang=es
+                - gridcell "96.117,56€" [ref=f14e761]
+                - gridcell "En curso" [ref=f14e762]
+                - gridcell [ref=f14e763]:
+                  - link "Sociedade de Vivenda Pública de Galicia, S.A." [ref=f14e764] [cursor=pointer]:
+                    - /url: consultaOrganismo.jsp?OR=526&N=526&lang=es
+              - row [ref=f14e765]:
+                - gridcell [ref=f14e766]:
+                  - link "828598" [ref=f14e767] [cursor=pointer]:
+                    - /url: licitacion?OP=50&N=828598&lang=es
+                - gridcell "10-07-2026" [ref=f14e768]
+                - gridcell [ref=f14e769]:
+                  - 'link "VPG-2026-0052: Dirección de execución e coordinación de seguridade e saúde das obras para a construción dun edificio de 58 vivendas de promoción pública na parcela 15 do sector PP-1-R do Bertón, Conce..." [ref=f14e770] [cursor=pointer]':
+                    - /url: licitacion?OP=50&N=828598&lang=es
+                - gridcell "178.464,00€" [ref=f14e771]
+                - gridcell "En curso" [ref=f14e772]
+                - gridcell [ref=f14e773]:
+                  - link "Sociedade de Vivenda Pública de Galicia, S.A." [ref=f14e774] [cursor=pointer]:
+                    - /url: consultaOrganismo.jsp?OR=526&N=526&lang=es
+              - row [ref=f14e775]:
+                - gridcell [ref=f14e776]:
+                  - link "828592" [ref=f14e777] [cursor=pointer]:
+                    - /url: licitacion?OP=50&N=828592&lang=es
+                - gridcell "09-07-2026" [ref=f14e778]
+                - gridcell [ref=f14e779]:
+                  - link "Contratación dos servizos de dirección de execución e coordinación de seguridade e saúde para a construción de 6 edificios para 200 vivendas de promoción pública (VPP) nas parcelas M-IIIB-3, M-IIIB-4,..." [ref=f14e780] [cursor=pointer]:
+                    - /url: licitacion?OP=50&N=828592&lang=es
+                - gridcell "648.520,29€" [ref=f14e781]
+                - gridcell "En curso" [ref=f14e782]
+                - gridcell [ref=f14e783]:
+                  - link "Instituto Galego de Vivenda e Solo (IGVS)" [ref=f14e784] [cursor=pointer]:
+                    - /url: consultaOrganismo.jsp?OR=14&N=14&lang=es
+              - row [ref=f14e785]:
+                - gridcell [ref=f14e786]:
+                  - link "828587" [ref=f14e787] [cursor=pointer]:
+                    - /url: licitacion?OP=50&N=828587&lang=es
+                - gridcell "08-07-2026" [ref=f14e788]
+                - gridcell [ref=f14e789]:
+                  - link "Contratación, por lotes, do servizo de control de calidade das obras de construción de 6 edificios para 200 vivendas de promoción pública (VPP) nas parcelas M-IIIB-3, M-IIIB-4, M-IIIB-14, M-IIIB-16, M..." [ref=f14e790] [cursor=pointer]:
+                    - /url: licitacion?OP=50&N=828587&lang=es
+                - gridcell "464.828,76€" [ref=f14e791]
+                - gridcell "En curso" [ref=f14e792]
+                - gridcell [ref=f14e793]:
+                  - link "Instituto Galego de Vivenda e Solo (IGVS)" [ref=f14e794] [cursor=pointer]:
+                    - /url: consultaOrganismo.jsp?OR=14&N=14&lang=es
+              - row [ref=f14e795]:
+                - gridcell [ref=f14e796]:
+                  - link "828527" [ref=f14e797] [cursor=pointer]:
+                    - /url: licitacion?OP=50&N=828527&lang=es
+                - gridcell "01-07-2026" [ref=f14e798]
+                - gridcell [ref=f14e799]:
+                  - link "Contratación por lotes, polo procedemento aberto multicriterio, do servizo de redacción do proxecto de urbanización e dirección de obras, que desenvolven os proxectos de interese autonómico, destinado..." [ref=f14e800] [cursor=pointer]:
+                    - /url: licitacion?OP=50&N=828527&lang=es
+                - gridcell "6.366.604,24€" [ref=f14e801]
+                - gridcell "En curso" [ref=f14e802]
+                - gridcell [ref=f14e803]:
+                  - link "Instituto Galego de Vivenda e Solo (IGVS)" [ref=f14e804] [cursor=pointer]:
+                    - /url: consultaOrganismo.jsp?OR=14&N=14&lang=es
+              - row [ref=f14e805]:
+                - gridcell [ref=f14e806]:
+                  - link "828495" [ref=f14e807] [cursor=pointer]:
+                    - /url: licitacion?OP=50&N=828495&lang=es
+                - gridcell "30-06-2026" [ref=f14e808]
+                - gridcell [ref=f14e809]:
+                  - 'link "VPG-2026-0050: Control de calidade das obras para a construción dun edificio de edificio de 13 vivendas de promoción pública (VPP), garaxes, rochos e locais na parcela 3 da UA15, Rúa As Devesas, Conce..." [ref=f14e810] [cursor=pointer]':
+                    - /url: licitacion?OP=50&N=828495&lang=es
+                - gridcell "47.455,60€" [ref=f14e811]
+                - gridcell "En curso" [ref=f14e812]
+                - gridcell [ref=f14e813]:
+                  - link "Sociedade de Vivenda Pública de Galicia, S.A." [ref=f14e814] [cursor=pointer]:
+                    - /url: consultaOrganismo.jsp?OR=526&N=526&lang=es
+              - row [ref=f14e815]:
+                - gridcell [ref=f14e816]:
+                  - link "828492" [ref=f14e817] [cursor=pointer]:
+                    - /url: licitacion?OP=50&N=828492&lang=es
+                - gridcell "30-06-2026" [ref=f14e818]
+                - gridcell [ref=f14e819]:
+                  - 'link "VPG-2026-0049: Dirección de execución e coordinación de seguridade e saúde das obras de construción dun edificio de 13 vivendas de promoción pública (VPP), garaxes, rochos e locais, na parcela 3 da UA..." [ref=f14e820] [cursor=pointer]':
+                    - /url: licitacion?OP=50&N=828492&lang=es
+                - gridcell "52.876,15€" [ref=f14e821]
+                - gridcell "En curso" [ref=f14e822]
+                - gridcell [ref=f14e823]:
+                  - link "Sociedade de Vivenda Pública de Galicia, S.A." [ref=f14e824] [cursor=pointer]:
+                    - /url: consultaOrganismo.jsp?OR=526&N=526&lang=es
+          - generic [ref=f14e243]:
+            - status [ref=f14e245]: Mostrar 1 de 60 hasta 60 resultados
+            - list [ref=f14e825]:
+              - listitem:
+                - link "Página anterior" [ref=f14e826]:
+                  - /url: "#"
+              - listitem:
+                - link "1" [ref=f14e827]:
+                  - /url: "#"
+              - listitem:
+                - link "Siguiente" [ref=f14e828]:
+                  - /url: "#"
+    - complementary [ref=f14e257]:
+      - generic [ref=f14e260]:
+        - generic [ref=f14e262]:
+          - generic [ref=f14e263]:
+            - heading "Atención a los licitadores" [level=3] [ref=f14e264]
+            - navigation "Atención a los licitadores" [ref=f14e266]:
+              - list [ref=f14e267]:
+                - listitem [ref=f14e268]:
+                  - link "Preguntas frecuentes" [ref=f14e269] [cursor=pointer]:
+                    - /url: preguntas.jsp?lang=es
+                - listitem [ref=f14e270]:
+                  - link "Dúdas sobre un procedimiento" [ref=f14e271] [cursor=pointer]:
+                    - /url: preguntas.jsp?lang=es&wizard=5
+          - generic [ref=f14e272]:
+            - heading "Trámites y servicios" [level=3] [ref=f14e273]
+            - navigation "Trámites y servicios" [ref=f14e275]:
+              - list [ref=f14e276]:
+                - listitem [ref=f14e277]:
+                  - link "Sede electrónica" [ref=f14e278] [cursor=pointer]:
+                    - /url: https://sede.xunta.gal/portada
+                - listitem [ref=f14e279]:
+                  - link "Facturación y licitación electrónica" [ref=f14e280] [cursor=pointer]:
+                    - /url: http://www.conselleriadefacenda.es/sicon/
+                - listitem [ref=f14e281]:
+                  - link "Registro General de Contratistas de Galicia" [ref=f14e282] [cursor=pointer]:
+                    - /url: http://www.conselleriadefacenda.es/areas-tematicas/patrimonio/rexistro-xeral-de-contratistas/servizos-telematicos
+          - generic [ref=f14e283]:
+            - heading "Directo a" [level=3] [ref=f14e284]
+            - navigation "Directo a" [ref=f14e286]:
+              - list [ref=f14e287]:
+                - listitem [ref=f14e288]:
+                  - link "Diario Oficial de Galicia" [ref=f14e289] [cursor=pointer]:
+                    - /url: https://www.xunta.gal/diario-oficial-galicia/
+                - listitem [ref=f14e290]:
+                  - link "Plataforma de contración del Estado" [ref=f14e291] [cursor=pointer]:
+                    - /url: http://contrataciondelestado.es/wps/portal/plataforma
+        - list [ref=f14e293]:
+          - listitem [ref=f14e294]:
+            - link "RSS" [ref=f14e295] [cursor=pointer]:
+              - /url: subscricionRSS.jsp?lang=es
+          - listitem [ref=f14e298]:
+            - link [ref=f14e299] [cursor=pointer]:
+              - /url: http://ec.europa.eu/dgs/regional_policy/index_es.htm
+              - img "FEDER" [ref=f14e300]
+        - link [ref=f14e302] [cursor=pointer]:
+          - /url: https://gobernanza.ccn-cert.cni.es/amparo/API/public/certificaciones/8051/download/7014
+          - img "ENS" [ref=f14e303]
+    - contentinfo [ref=f14e304]:
+      - generic [ref=f14e306]:
+        - link [ref=f14e308] [cursor=pointer]:
+          - /url: http://www.xunta.gal/
+          - img "Xunta de Galicia" [ref=f14e309]
+        - generic [ref=f14e311]:
+          - text: Xunta de Galicia. Información mantenida y publicada en internet por la Xunta de Galicia
+          - paragraph
+          - paragraph [ref=f14e314]:
+            - link "Atención a la ciudadanía" [ref=f14e315] [cursor=pointer]:
+              - /url: https://012.xunta.gal/
+            - text: "-"
+            - link "Accesibilidad" [ref=f14e316] [cursor=pointer]:
+              - /url: accesibilidad.jsp?lang=es
+            - text: "-"
+            - link "Aviso legal" [ref=f14e317] [cursor=pointer]:
+              - /url: avisoLegal.jsp?lang=es
+            - text: "-"
+            - link "Mapa del portal" [ref=f14e318] [cursor=pointer]:
+              - /url: https://www.contratosdegalicia.gal/mapa.jsp?lang=es
+        - link [ref=f14e320] [cursor=pointer]:
+          - /url: https://www.caminodesantiago.gal/es/inicio
+          - img "Xunta de Galicia" [ref=f14e321]
+  - iframe [ref=f14e324]:
+    - generic [ref=f15e6]:
+      - text: protección de
+      - strong [ref=f15e7]: reCAPTCHA

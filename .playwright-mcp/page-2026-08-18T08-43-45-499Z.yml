@@ -1,0 +1,222 @@
+- generic [ref=f3e2]:
+  - banner [ref=f3e3]:
+    - generic [ref=f3e4]:
+      - generic [ref=f3e5]:
+        - generic [ref=f3e8]:
+          - link "Galego" [ref=f3e9] [cursor=pointer]:
+            - /url: "?lang=gl&cambioIdioma=true"
+          - text: "| Castellano"
+        - heading [level=1] [ref=f3e13]:
+          - link [ref=f3e14] [cursor=pointer]:
+            - /url: portada.jsp?lang=es
+            - img "Contratos Públicos de Galicia" [ref=f3e15]
+      - navigation [ref=f3e19]:
+        - list [ref=f3e20]:
+          - listitem [ref=f3e21]:
+            - link "Presentación" [ref=f3e22] [cursor=pointer]:
+              - /url: inicio.jsp?lang=es
+          - listitem [ref=f3e23]:
+            - link "Publicaciones" [ref=f3e24] [cursor=pointer]:
+              - /url: portada.jsp?lang=es
+          - listitem [ref=f3e25]:
+            - link "Perfil del contratante" [ref=f3e26] [cursor=pointer]:
+              - /url: consultaPerfil.jsp?lang=gl
+          - listitem [ref=f3e27]:
+            - button "Documentación" [ref=f3e28] [cursor=pointer]
+          - listitem [ref=f3e29]:
+            - button "Acceder" [ref=f3e30] [cursor=pointer]
+  - generic [ref=f3e31]:
+    - link [ref=f3e32] [cursor=pointer]:
+      - /url: "#superaviso"
+      - emphasis [ref=f3e33]: 
+      - text: "AVISO IMPORTANTE: SUPLANTACIÓN DE PERSONALIDAD EN LA GESTIÓN DE LAS GARANTÍAS DEFINITIVAS"
+    - text: 
+  - main [ref=f3e34]:
+    - list [ref=f3e38]:
+      - listitem [ref=f3e39]:
+        - link "Inicio" [ref=f3e40] [cursor=pointer]:
+          - /url: https://www.contratosdegalicia.gal/portada.jsp?lang=es
+      - listitem [ref=f3e41]: / Búsqueda avanzada de licitaciones
+    - generic [ref=f3e43]:
+      - heading "Búsqueda avanzada" [level=2] [ref=f3e47]
+      - generic [ref=f3e48]:
+        - textbox "Palabra o frase a buscar" [ref=f3e51]
+        - generic [ref=f3e52]:
+          - generic [ref=f3e53]:
+            - checkbox "Buscar solo en el objecto" [checked] [ref=f3e54]
+            - generic [ref=f3e55]: Buscar solo en el objecto
+          - generic [ref=f3e56]:
+            - checkbox "Buscar por frase exacta" [checked] [ref=f3e57]
+            - generic [ref=f3e58]: Buscar por frase exacta
+        - generic [ref=f3e61]:
+          - generic [ref=f3e62]:
+            - link [ref=f3e65] [cursor=pointer]:
+              - /url: "#collapse1L"
+              - text: Órgano de contratación
+              - emphasis [ref=f3e67]: +
+            - text: 
+          - link [ref=f3e71] [cursor=pointer]:
+            - /url: "#collapse2L"
+            - text: Materia de tramitación (Información general)
+            - emphasis [ref=f3e73]: +
+          - generic [ref=f3e74]:
+            - link [expanded] [ref=f3e161] [cursor=pointer]:
+              - /url: "#collapse3L"
+              - text: Tipo de tramitación
+              - emphasis [ref=f3e79]: −
+            - generic [ref=f3e163]:
+              - generic [ref=f3e164]:
+                - generic [ref=f3e165]: Tipo de tramitación
+                - generic [ref=f3e168]:
+                  - listbox [ref=f3e169]:
+                    - option "Ordinaria" [ref=f3e170]
+                    - option "Urgente" [ref=f3e171]
+                  - button "No seleccionado" [ref=f3e173] [cursor=pointer]
+              - generic [ref=f3e175]:
+                - generic [ref=f3e176]: Tipo de procedimiento
+                - generic [ref=f3e179]:
+                  - listbox "Tipo de procedimiento Contrato SARA Contratación centralizada Tipo de tramitación Tipo de procedimiento" [ref=f3e180]:
+                    - option "Abiertos simplificado ordinario" [ref=f3e181]
+                    - option "Abiertossimplificado abreviado" [ref=f3e182]
+                    - option "Abiertos" [ref=f3e183]
+                    - option "Asociación para la innovación" [ref=f3e184]
+                    - option "Contrato basaado en acuerdo marco" [ref=f3e185]
+                    - option "Licitación con negociación" [ref=f3e186]
+                    - option "Negociado sin publicidad" [ref=f3e187]
+                    - option "Concurso de proyectos" [ref=f3e188]
+                    - option "Diálogo competitivo" [ref=f3e189]
+                    - option "Restringidos" [ref=f3e190]
+                  - button "No seleccionado" [ref=f3e192] [cursor=pointer]
+              - generic [ref=f3e194]:
+                - generic [ref=f3e195]: Tipos de contrato(por razón de su objecto)
+                - generic [ref=f3e198]:
+                  - listbox "Tipos de contrato(por razón de su objecto)" [ref=f3e199]:
+                    - option "Concesión de obras" [ref=f3e200]
+                    - option "Concesión de servicios" [ref=f3e201]
+                    - option "Obras" [ref=f3e202]
+                    - option "Servicios" [ref=f3e203]
+                    - option "Subministraciones" [ref=f3e204]
+                    - option "Patrimonial" [ref=f3e205]
+                  - generic [ref=f3e206]:
+                    - button "No seleccionado" [expanded] [active] [ref=f3e207] [cursor=pointer]
+                    - list [ref=f3e231]:
+                      - listitem [ref=f3e232]:
+                        - generic "Concesión de obras" [ref=f3e234] [cursor=pointer]:
+                          - checkbox "Concesión de obras" [ref=f3e235]
+                          - text: Concesión de obras
+                      - listitem [ref=f3e236]:
+                        - generic "Concesión de servicios" [ref=f3e238] [cursor=pointer]:
+                          - checkbox "Concesión de servicios" [ref=f3e239]
+                          - text: Concesión de servicios
+                      - listitem [ref=f3e240]:
+                        - generic "Obras" [ref=f3e242] [cursor=pointer]:
+                          - checkbox "Obras" [ref=f3e243]
+                          - text: Obras
+                      - listitem [ref=f3e244]:
+                        - generic "Servicios" [ref=f3e246] [cursor=pointer]:
+                          - checkbox "Servicios" [ref=f3e247]
+                          - text: Servicios
+                      - listitem [ref=f3e248]:
+                        - generic "Subministraciones" [ref=f3e250] [cursor=pointer]:
+                          - checkbox "Subministraciones" [ref=f3e251]
+                          - text: Subministraciones
+                      - listitem [ref=f3e252]:
+                        - generic "Patrimonial" [ref=f3e254] [cursor=pointer]:
+                          - checkbox "Patrimonial" [ref=f3e255]
+                          - text: Patrimonial
+              - generic [ref=f3e209]:
+                - generic [ref=f3e210]: Tipos de contrato(por razón de su regimen jurídico aplicable)
+                - generic [ref=f3e213]:
+                  - listbox "Tipos de contrato(por razón de su regimen jurídico aplicable)" [ref=f3e214]:
+                    - option "Administrativo especial" [ref=f3e215]
+                    - option "Privado" [ref=f3e216]
+                  - button "No seleccionado" [ref=f3e218] [cursor=pointer]
+              - generic [ref=f3e220]:
+                - generic [ref=f3e221]: Sistema de contratación
+                - generic [ref=f3e224]:
+                  - listbox "Sistema de contratación" [ref=f3e225]:
+                    - option "Establecimiento de acuerdo marco" [ref=f3e226]
+                    - option "Contrato basado en acuerdo marco" [ref=f3e227]
+                  - button "No seleccionado" [ref=f3e229] [cursor=pointer]
+          - link [ref=f3e83] [cursor=pointer]:
+            - /url: "#collapse4L"
+            - text: Estado de la tramitación
+            - emphasis [ref=f3e85]: +
+          - link [ref=f3e89] [cursor=pointer]:
+            - /url: "#collapse5L"
+            - text: Ejecución
+            - emphasis [ref=f3e91]: +
+        - generic [ref=f3e93]:
+          - button "Limpiar" [ref=f3e94] [cursor=pointer]
+          - button "Consultar" [ref=f3e95] [cursor=pointer]
+    - text: 
+  - complementary [ref=f3e96]:
+    - generic [ref=f3e99]:
+      - generic [ref=f3e101]:
+        - generic [ref=f3e102]:
+          - heading "Atención a los licitadores" [level=3] [ref=f3e103]
+          - navigation "Atención a los licitadores" [ref=f3e105]:
+            - list [ref=f3e106]:
+              - listitem [ref=f3e107]:
+                - link "Preguntas frecuentes" [ref=f3e108] [cursor=pointer]:
+                  - /url: preguntas.jsp?lang=es
+              - listitem [ref=f3e109]:
+                - link "Dúdas sobre un procedimiento" [ref=f3e110] [cursor=pointer]:
+                  - /url: preguntas.jsp?lang=es&wizard=5
+        - generic [ref=f3e111]:
+          - heading "Trámites y servicios" [level=3] [ref=f3e112]
+          - navigation "Trámites y servicios" [ref=f3e114]:
+            - list [ref=f3e115]:
+              - listitem [ref=f3e116]:
+                - link "Sede electrónica" [ref=f3e117] [cursor=pointer]:
+                  - /url: https://sede.xunta.gal/portada
+              - listitem [ref=f3e118]:
+                - link "Facturación y licitación electrónica" [ref=f3e119] [cursor=pointer]:
+                  - /url: http://www.conselleriadefacenda.es/sicon/
+              - listitem [ref=f3e120]:
+                - link "Registro General de Contratistas de Galicia" [ref=f3e121] [cursor=pointer]:
+                  - /url: http://www.conselleriadefacenda.es/areas-tematicas/patrimonio/rexistro-xeral-de-contratistas/servizos-telematicos
+        - generic [ref=f3e122]:
+          - heading "Directo a" [level=3] [ref=f3e123]
+          - navigation "Directo a" [ref=f3e125]:
+            - list [ref=f3e126]:
+              - listitem [ref=f3e127]:
+                - link "Diario Oficial de Galicia" [ref=f3e128] [cursor=pointer]:
+                  - /url: https://www.xunta.gal/diario-oficial-galicia/
+              - listitem [ref=f3e129]:
+                - link "Plataforma de contración del Estado" [ref=f3e130] [cursor=pointer]:
+                  - /url: http://contrataciondelestado.es/wps/portal/plataforma
+      - list [ref=f3e132]:
+        - listitem [ref=f3e133]:
+          - link "RSS" [ref=f3e134] [cursor=pointer]:
+            - /url: subscricionRSS.jsp?lang=es
+        - listitem [ref=f3e137]:
+          - link [ref=f3e138] [cursor=pointer]:
+            - /url: http://ec.europa.eu/dgs/regional_policy/index_es.htm
+            - img "FEDER" [ref=f3e139]
+      - link [ref=f3e141] [cursor=pointer]:
+        - /url: https://gobernanza.ccn-cert.cni.es/amparo/API/public/certificaciones/8051/download/7014
+        - img "ENS" [ref=f3e142]
+  - contentinfo [ref=f3e143]:
+    - generic [ref=f3e145]:
+      - link [ref=f3e147] [cursor=pointer]:
+        - /url: http://www.xunta.gal/
+        - img "Xunta de Galicia" [ref=f3e148]
+      - generic [ref=f3e150]:
+        - text: Xunta de Galicia. Información mantenida y publicada en internet por la Xunta de Galicia
+        - paragraph
+        - paragraph [ref=f3e153]:
+          - link "Atención a la ciudadanía" [ref=f3e154] [cursor=pointer]:
+            - /url: https://012.xunta.gal/
+          - text: "-"
+          - link "Accesibilidad" [ref=f3e155] [cursor=pointer]:
+            - /url: accesibilidad.jsp?lang=es
+          - text: "-"
+          - link "Aviso legal" [ref=f3e156] [cursor=pointer]:
+            - /url: avisoLegal.jsp?lang=es
+          - text: "-"
+          - link "Mapa del portal" [ref=f3e157] [cursor=pointer]:
+            - /url: https://www.contratosdegalicia.gal/mapa.jsp?lang=es
+      - link [ref=f3e159] [cursor=pointer]:
+        - /url: https://www.caminodesantiago.gal/es/inicio
+        - img "Xunta de Galicia" [ref=f3e160]
