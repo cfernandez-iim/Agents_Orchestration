@@ -1,0 +1,139 @@
+LICITACIONES JUNTA DE ANDALUCÍA — 09/09/2026
+Tipo de contrato: Servicios (tiposContratoTM=SERV, confirmado en el selector)
+Página: "Licitaciones en plazo de presentación de ofertas" (el portal ya restringe a plazo abierto; no hay filtro de estado aparte)
+Palabras clave: Plan, Estudio, Consultoría, Asesoría, Asistencia Técnica, Apoyo Técnico, Energía, Transporte, Movilidad, Proyectos, Aparcamiento, Estacionamiento, Parking
+Exclusiones: Ejecución, Gestión, Hospital, Salud
+Escaneadas: 181 de 181 declaradas por el portal — COSECHA COMPLETA, sin hueco residual
+Coincidencias por palabra clave: 17
+Suelo de plazo (5 días hábiles, fecha suelo 16/09/2026): 4 excluidas (4 por debajo del suelo, 0 vencidas)
+Tras el suelo: 13 | Descartadas por lista de exclusión: 2
+Resultados: 7 en alcance | 4 para revisar
+Aparcamiento/Estacionamiento/Parking: 1 coincidencia (falso positivo — ver PARA REVISAR C)
+RUTA DEL SUELO DE PLAZO: aplicado AGUAS ABAJO, tras la cosecha. Este portal NO admite el suelo en la consulta: el formulario de búsqueda avanzada no tiene ningún campo de fecha (sus controles son Nº de expediente, Título, Lugar de ejecución, Tipo de contrato, Importe desde/hasta, Formas de presentación y Organismo) y no existe parámetro GET de fecha. Esto corrige la expectativa de "aplicar el suelo aguas arriba en Andalucía".
+================================================================
+
+EN ALCANCE (7) — ordenadas por fecha límite, la más próxima primero
+
+1. CONTR 2026 0000310090 - CONTRATO SERVICIOS DE ASISTENCIA TÉCNICA PARA LA EVALUACIÓN EMBARCACIONES
+   Fecha límite: 16/09/2026 (5 días hábiles — justo en el suelo, no por debajo)
+   Órgano de contratación: Consorcio de Transportes de la Bahía de Cádiz
+   Importe licitación: 14.900,00 €
+   matched on: Asistencia Técnica
+   https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc-front-publico/perfiles-licitaciones/detalle-licitacion?idExpediente=1005375
+
+2. 317/26 - ACUERDO MARCO DE SERVICIOS DE CONSULTORÍA Y ASISTENCIA TÉCNICA PARA LA REALIZACIÓN DE ESTUDIOS DE OPINIÓN REALIZADOS MEDIANTE TÉCNICAS CUALITATIVAS DESTINADAS A LA FUNDACIÓN PÚBLICA ANDALUZA CENTRO DE ESTUDIOS ANDALUCES M.P.
+   Fecha límite: 17/09/2026 (6 días hábiles)
+   Órgano de contratación: Fundación Pública Andaluza Centro de Estudios Andaluces M.P.
+   Importe licitación: 0,00 € (el portal publica importe cero en este acuerdo marco)
+   matched on: Estudio, Consultoría, Asistencia Técnica
+   https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc-front-publico/perfiles-licitaciones/detalle-licitacion?idExpediente=1002699
+
+3. CONTR 2026 0000308947 - 155/ISE/2026/AL - CONTRATACIÓN SERVICIO TRANSPORTE ESCOLAR - ALMERIA
+   Fecha límite: 23/09/2026 (10 días hábiles)
+   Órgano de contratación: Agencia Pública Andaluza de Educación
+   Importe licitación: 17.210,34 €
+   matched on: Transporte
+   https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc-front-publico/perfiles-licitaciones/detalle-licitacion?idExpediente=1005926
+
+4. CONTR 2026 0000259205 - Servicio de asistencia técnica y asesoramiento en diversas materias al CPV
+   Fecha límite: 25/09/2026 (12 días hábiles)
+   Órgano de contratación: Consorcio Puntos Vuela de Andalucía
+   Importe licitación: 72.462,81 €
+   matched on: Asistencia Técnica
+   https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc-front-publico/perfiles-licitaciones/detalle-licitacion?idExpediente=1005829
+
+5. EJECPI2026A05 - ACTUACIÓN A05. PILOTO DE TRANSPORTE ELÉCTRICO AUTÓNOMO O SISTEMA DE MOVILIDAD INTELIGENTE DE SEVILLA TECHPARK
+   Fecha límite: 28/09/2026 (13 días hábiles)
+   Órgano de contratación: Parque Científico y Tecnológico Cartuja, S.A.
+   Importe licitación: 3.024.793,39 €
+   matched on: Transporte, Movilidad
+   https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc-front-publico/perfiles-licitaciones/detalle-licitacion?idExpediente=981810
+
+6. CONTR 2026 0000146193 - Servicio Plan de Salvaguarda
+   Fecha límite: 09/10/2026 (22 días hábiles)
+   Órgano de contratación: Patronato de la Alhambra y Generalife
+   Importe licitación: 95.313,11 €
+   matched on: Plan
+   https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc-front-publico/perfiles-licitaciones/detalle-licitacion?idExpediente=982754
+
+7. CE18196HO01/23 - Homologación de proveedores para la asistencia técnica y medioambiental para Cetursa Sierra Nevada, S.A.
+   Fecha límite: 14/11/2028 (plazo muy largo — el portal lo publica así)
+   Órgano de contratación: Cetursa Sierra Nevada, S.A.
+   Importe licitación: 390.000,00 €
+   matched on: Asistencia Técnica
+   https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc-front-publico/perfiles-licitaciones/detalle-licitacion?idExpediente=517176
+
+================================================================
+PARA REVISAR (4)
+
+A. 012COM2026 - Servicio para la planificación de medios, ejecución de los planes de medios y compra de espacios en soportes publicitarios para acciones de comunicación institucional de la sociedad Parque Científico y Tecnológico Cartuja, S.A.
+   Fecha límite: 18/09/2026 (7 días hábiles)
+   Órgano de contratación: Parque Científico y Tecnológico Cartuja, S.A.
+   Importe licitación: 135.000,00 €
+   matched on: Plan
+   Motivo: exclusión ambigua — "ejecución" se refiere a la ejecución de un plan de medios publicitarios, no a ejecución de obra
+   https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc-front-publico/perfiles-licitaciones/detalle-licitacion?idExpediente=980506
+
+B. OC-INF-2026-02 - Servicios de redacción del proyecto de urbanización, estudio de seguridad y salud y dirección de obras y coordinación de seguridad y salud en la fase de obras de urbanización del sector SUSCA-23 "Extensión PTA"
+   Fecha límite: 30/09/2026 (15 días hábiles)
+   Órgano de contratación: Parque Tecnológico de Andalucía, S.A.
+   Importe licitación: 900.000,00 €
+   matched on: Estudio
+   Motivo: exclusión ambigua — "Salud" aparece dentro de "seguridad y salud", no es sector sanitario
+   https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc-front-publico/perfiles-licitaciones/detalle-licitacion?idExpediente=981854
+
+C. CE181960063/26 - Contratación del proyecto de diseño integral de marca, estudio espacial e implantación gráfica para el nuevo espacio picnic en el Parking Telecabina Borreguiles de Cetursa Sierra Nevada SA
+   Fecha límite: 24/09/2026 (11 días hábiles)
+   Órgano de contratación: Cetursa Sierra Nevada, S.A.
+   Importe licitación: 99.500,00 €
+   matched on: Parking, Plan (este último solo como subcadena de "implantación"), Estudio
+   Motivo: coincidencia espuria de la palabra clave de aparcamiento — "Parking" solo aparece como topónimo del emplazamiento (Parking Telecabina Borreguiles); el objeto es diseño de marca y gráfica para una zona de picnic, no una concesión ni un estudio de demanda de aparcamiento
+   https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc-front-publico/perfiles-licitaciones/detalle-licitacion?idExpediente=1005393
+
+D. SF.CMNG.2017.104 - contrato de servicios negociado sin publicidad consistente en la compra de medios de publicidad y ejecución del plan de medios para la campaña de sensibilización social en prevención de riesgos laborales del IAPRL
+   Fecha límite: SIN FECHA DE CIERRE — conservada y marcada; una fecha vacía no es un plazo corto
+   Órgano de contratación: Instituto Andaluz de Prevención de Riesgos Laborales
+   Importe licitación: 60.000,00 €
+   matched on: Plan
+   Motivo: (1) exclusión ambigua — "ejecución del plan de medios", no ejecución de obra; (2) PROBLEMA DE CALIDAD DE DATO: id de expediente con aspecto de marcador de posición (000000000011) y sin fecha de cierre, pese a figurar en el listado de "en plazo de presentación". Es el mismo registro ya observado en los runs de 2026-08-19 y 2026-08-24, así que es persistente
+   https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc-front-publico/perfiles-licitaciones/detalle-licitacion?idExpediente=000000000011
+
+================================================================
+EXCLUIDAS POR SUELO DE PLAZO (4) — 4 por debajo del suelo, 0 vencidas
+Suelo: 5 días hábiles de lunes a viernes desde el jueves 10/09/2026 (= día 1); fecha suelo 16/09/2026.
+
+  · CONTR 2026 0000295989 - 286/ISE/2026/CA TRANSPORTE ESCOLAR DE MÁS DE 9 PLAZAS CON FONDOS EUROPEOS
+    Agencia Pública Andaluza de Educación · 10/09/2026 (1 día hábil) · 39.419,04 € · matched on: Transporte
+
+  · CONTR 2026 0000185712 - MOVILIDAD DE EQUIPO DOCENTE Y ALUMNADO DE ESCUELAS DE HOSTELERÍA DE MÁLAGA
+    Dirección Provincial del Servicio Andaluz de Empleo de Málaga · 10/09/2026 (1 día hábil) · 44.745,79 € · matched on: Movilidad
+
+  · CONTR 2026 0000284719 - PLAN RECEPCIÓN Y MANIPULACIÓN DE DESECHOS DE BUQUES PUERTOS GESTIÓN DIRECTA
+    Agencia Pública de Puertos de Andalucía (APPA) · 11/09/2026 (2 días hábiles) · 39.000,00 € · matched on: Plan
+
+  · CONTR 2026 0000084786 - SERVICIO DE MANTENIMIENTO DDD - PARA INSTALACIONES DEL PLAN INFOCA
+    Agencia de Emergencias de Andalucía · 14/09/2026 (3 días hábiles) · 25.000,00 € · matched on: Plan
+
+================================================================
+DESCARTADAS POR LISTA DE EXCLUSIÓN (2)
+Se listan para que ninguna retirada sea silenciosa.
+
+  · CONTR 2026 0000286485 - 0000623/2026 CONTRATACIÓN DEL SERVICIO DE TRANSPORTE DEL PERSONAL SANITARIO, MATERIAL INVENTARIABLE Y FUNGIBLE, Y CONTENEDORES DE ÓRGANOS, TEJIDOS Y OTRAS MUESTRAS BIOLÓGICAS, DESTINADAS AL PROCESO DE DONACIÓN - TRASPLANTE DE LA COORDINACIÓN SECTORIAL DE TRASPLANTES DE JAÉN
+    Servicio Andaluz de Salud · 21/09/2026 · 311.223,72 € · exclusión: Salud (el órgano de contratación es el servicio de salud)
+    Nota: la palabra clave "Plan" solo saltó como subcadena de "TRASPLANTE" — coincidencia espuria, además de la exclusión
+
+  · 2026/089 - Desarrollo e implantación de un sistema de gestión de espacios, inventario, CAE e incidencias en los centros de Andalucía Emprende
+    Fundación Pública Andaluza Andalucía Emprende (en transición) · 17/09/2026 · 50.001,84 € · exclusión: Gestión (el objeto es un sistema de gestión)
+    Nota: "Plan" solo saltó como subcadena de "implantación"
+
+================================================================
+NOTAS DE ESTE RUN
+· COSECHA COMPLETA: 181 de 181. No hay hueco residual, a diferencia del ~0,5% documentado el 2026-08-24. Ruta usada: (a) listado sin filtrar con "Mostrar"=100 → 100 registros; (b) el mismo listado ordenado por "Fecha fin presentación" (descendente: de 31/03/2030 a 15/09/2026) con Mostrar=100 → 23 nuevos; (c) partición por las 9 provincias (04=31, 11=44, 14=34, 18=52, 21=33, 23=35, 29=38, 41=55, 98 "No provincializable"=0) → hasta 178; (d) partición por Formas de presentación = Manual (39 registros) → los 3 últimos, incluido el registro con id de marcador de posición y sin fecha.
+· CORRECCIÓN A LA MECÁNICA DOCUMENTADA: la partición por Formas de presentación NO es utilizable por sí sola como cobertura práctica. Electrónica devuelve 142 y sus primeros 100 son exactamente los mismos 100 del listado sin filtrar (0 nuevos), así que 42 de los 142 quedan fuera de alcance por esa vía. Lo que sí se confirma es que E (142) + M (39) = 181 exactamente, es decir son una cobertura exacta del conjunto; la opción "A — Manual y electrónica" no aporta registros propios. La rama útil de esa partición es M, precisamente porque es pequeña.
+· HALLAZGO NUEVO Y ÚTIL: el selector "Ordenar" admite "Fecha fin presentación" y ordena DESCENDENTE. Con Mostrar=100 eso captura de una sola vez todo lo que supera el suelo de plazo, porque la fila 100 ya está en 15/09/2026. No hay control de dirección de orden ni cabeceras de tabla ordenables, así que no se puede obtener el otro extremo por esta vía.
+· Los selectores "Ordenar", "Mostrar", "Lugar de ejecución", "Tipo de contrato" y "Formas de presentación" son <select> nativos y aceptan un cambio por script si se despacha el evento 'change'; el botón BUSCAR responde a un click programático. Los parámetros GET items_per_page y sort_by son IGNORADOS: hay que fijarlos en el formulario.
+· El truncamiento que sí afecta a Galicia NO se da aquí: ninguna de las 181 descripciones termina en "..." y la más larga tiene 457 caracteres, así que la celda sirve el texto íntegro.
+· 31 de los 181 registros no tienen fecha de cierre (el mismo orden de magnitud que el 2026-09-07). De las 17 coincidencias, solo una (000000000011) está afectada, y se conserva marcada.
+· Las 181 filas traen Tipo de contrato = Servicios; el filtro se aplicó correctamente.
+· No se usó "Descargar CSV": habría requerido permiso explícito para escribir un archivo.
+· Cuatro enlaces verificados con HTTP 200 antes de escribir el archivo.

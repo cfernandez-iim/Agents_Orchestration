@@ -1,0 +1,168 @@
+LICITACIONES COMUNIDAD DE MADRID — 14/09/2026
+Tipo de contrato: Servicios | Fecha límite desde: 21/09/2026
+Palabras clave: Plan, Estudio, Consultoría, Asesoría, Asistencia Técnica, Apoyo Técnico, Energía, Transporte, Movilidad, Proyectos, Aparcamiento, Estacionamiento, Parking
+Exclusiones: Ejecución, Gestión, Hospital, Salud
+Escaneadas: 69 | Coincidencias (matched): 18 | Reportadas: 12 (6 en alcance + 6 para revisar) | Descartadas por exclusión: 6
+Resultados: 6 en alcance | 6 para revisar
+
+SUELO DE PLAZO (5 días hábiles): aplicado AGUAS ARRIBA en la consulta
+  fin_presentacion=21-09-2026 verificado en la query string, junto con tipo_contrato=5.
+  Las licitaciones que cierran antes del 21/09/2026, y las ya vencidas, nunca entraron
+  en la cosecha, por lo que el portal no permite contarlas desde este lado.
+  Excluidas por el suelo: NO MEDIDO. Se intentó dos veces una segunda consulta de
+  control con fin_presentacion=14-09-2026 para cuantificar el hueco; el portal rechazó
+  ambos intentos (antibot / "Failed to fetch"). No se reintentó. El hueco existe pero
+  su tamaño no se conoce en esta ejecución — no se inventa una cifra.
+  Registros sin fecha de cierre en la cosecha: 0.
+  Registros con tipo de contrato distinto de Servicios: 0 (filtro verificado).
+
+NOTA: este portal NO expone el importe de licitación en el listado. Todas las
+entradas de Madrid carecen de "importe" por diseño del portal, no por un fallo del
+escaneo. A2 puntuará "Contract value" como U y renormalizará.
+
+RECONCILIACIÓN: 69 filas cosechadas = 69 resultados que declara el portal
+("Filtrar (69 resultados)", "1 de 7" páginas). Sin desfase.
+================================================================
+
+1. Servicios de asistencia técnica, sustitución de relés, y suministro de relés y equipos de protección, control y medida, en las subestaciones transformadoras adscritas al área de líneas eléctricas de Canal de Isabel II, S.A., M.P.
+   Fecha límite: 21/09/2026 (5 días hábiles)
+   Nº expediente: 121-2026
+   Entidad Adjudicadora: Canal de Isabel II, S.A.
+   Importe: no expuesto por el portal
+   matched on: Asistencia Técnica
+   https://contratos-publicos.comunidad.madrid/contrato-publico/servicios-asistencia-tecnica-sustitucion-reles-suministro-reles-equipos-proteccion
+
+2. Servicios de Asistencia Técnica para la elaboración del Plan de Transformación de la red de distribución de energía de Canal de Isabel II, S.A., M.P.
+   Fecha límite: 25/09/2026 (9 días hábiles)
+   Nº expediente: 68-2026
+   Entidad Adjudicadora: Canal de Isabel II, S.A.
+   Importe: no expuesto por el portal
+   matched on: Plan, Asistencia Técnica, Energía
+   https://contratos-publicos.comunidad.madrid/contrato-publico/servicios-asistencia-tecnica-elaboracion-plan-transformacion-red-distribucion
+
+3. Servicios de arrendamiento de camiones cisterna de agua potable para consumo humano con conductor y servicios de arrendamiento de transporte discrecional de pasajeros en autocar con conductor
+   Fecha límite: 25/09/2026 (9 días hábiles)
+   Nº expediente: 101-2026
+   Entidad Adjudicadora: Canal de Isabel II, S.A.
+   Importe: no expuesto por el portal
+   matched on: Transporte
+   https://contratos-publicos.comunidad.madrid/contrato-publico/servicios-arrendamiento-camiones-cisterna-agua-potable-consumo-humano-conductor
+
+4. Servicios de asistencia técnica de fomento y apoyo a la innovación de Canal de Isabel II S.A. M.P.
+   Fecha límite: 25/09/2026 (9 días hábiles)
+   Nº expediente: 215-2025
+   Entidad Adjudicadora: Canal de Isabel II, S.A.
+   Importe: no expuesto por el portal
+   matched on: Asistencia Técnica
+   https://contratos-publicos.comunidad.madrid/contrato-publico/servicios-asistencia-tecnica-fomento-apoyo-innovacion-canal-isabel-ii-sa-mp
+
+5. Servicio de transporte en autobús para los viajeros afectados por las suspensiones de servicio no programadas en las líneas 7B, 9B y 12 de Metro de Madrid
+   Fecha límite: 30/09/2026 (12 días hábiles)
+   Nº expediente: 6012600197
+   Entidad Adjudicadora: Metro de Madrid, S.A.
+   Importe: no expuesto por el portal
+   matched on: Transporte
+   https://contratos-publicos.comunidad.madrid/contrato-publico/servicio-transporte-autobus-viajeros-afectados-suspensiones-servicio-no-6
+
+6. Contratación de servicios de urbanismo mediante concurso de proyectos con intervención de jurado para la obtención de propuestas urbanísticas de ordenación sostenible e innovadora de unos terrenos a incluir en el ámbito de actuación del Consorcio Urbanístico Leganés Norte, «Puerta de Madrid»
+   Fecha límite: 06/11/2026 (39 días hábiles)
+   Nº expediente: LGN_2026_CS_02
+   Entidad Adjudicadora: Consorcio Urbanístico Leganés Norte
+   Importe: no expuesto por el portal
+   matched on: Proyectos
+   https://contratos-publicos.comunidad.madrid/contrato-publico/contratacion-servicios-urbanismo-concurso-proyectos-intervencion-jurado-obtencion
+
+================================================================
+PARA REVISAR (6)
+
+A. Planifica Madrid, Proyectos y Obras, M.P., S.A. RH-A-0027-2026-S. Contratación de los servicios de Recepción y Conserjería en las oficinas de Planifica Madrid, Proyectos y Obras, M.P., S.A., a adjudicar por procedimiento abierto con pluralidad de criterios.
+   Fecha límite: 25/09/2026 (9 días hábiles)
+   Nº expediente: RH-A-0027-2026-S
+   Entidad Adjudicadora: Planifica Madrid, Proyectos y Obras, S.A.
+   Importe: no expuesto por el portal
+   matched on: Plan, Proyectos
+   Motivo: coincidencia espuria — "Plan" y "Proyectos" salen del NOMBRE DE LA ENTIDAD
+   ("Planifica Madrid, Proyectos y Obras"), no del objeto, que es recepción y
+   conserjería. Patrón ya documentado en el skill.
+   https://contratos-publicos.comunidad.madrid/contrato-publico/planifica-madrid-proyectos-obras-mp-sa-rh-0027-2026-s-contratacion-servicios
+
+B. Transporte de las obras de la exposición "CIEN AÑOS DESPUÉS. Diálogos en la GENERACIÓN DEL 27", en la sala Alcalá 31
+   Fecha límite: 25/09/2026 (9 días hábiles)
+   Nº expediente: C-333A/019-26 (A/SER-031521/2026)
+   Entidad Adjudicadora: Consejería de Cultura, Turismo y Deporte
+   Importe: no expuesto por el portal
+   matched on: Transporte
+   Motivo: coincidencia espuria — "Transporte" se refiere al traslado físico de obras
+   de arte para una exposición, no a infraestructura de transporte.
+   https://contratos-publicos.comunidad.madrid/contrato-publico/transporte-obras-exposicion-cien-anos-despues-dialogos-generacion-27-sala-alcala
+
+C. A/SER-020423/2026 Diseño gráfico y producción de elementos de comunicación del Consorcio Regional de Transportes Públicos Regulares de Madrid (2026-2028)
+   Fecha límite: 08/10/2026 (18 días hábiles)
+   Nº expediente: A/SER-020423/2026
+   Entidad Adjudicadora: Organismo Autónomo Consorcio Regional de Transportes Regulares de Madrid.
+   Importe: no expuesto por el portal
+   matched on: Transporte
+   Motivo: coincidencia espuria — "Transporte" sale del nombre de la entidad
+   (Consorcio Regional de Transportes); el objeto es diseño gráfico y comunicación.
+   https://contratos-publicos.comunidad.madrid/contrato-publico/aser-0204232026-diseno-grafico-produccion-elementos-comunicacion-consorcio
+
+D. Servicios de mantenimiento y verificación de equipos de medida en las instalaciones del ciclo integral del agua adscritas a las áreas de las subdirecciones de planificación recursos hídricos y abastecimiento y de depuración y medio ambiente de Canal de Isabel II, S.A., M.P.
+   Fecha límite: 05/10/2026 (15 días hábiles)
+   Nº expediente: 92-2026
+   Entidad Adjudicadora: Canal de Isabel II, S.A.
+   Importe: no expuesto por el portal
+   matched on: Plan
+   Motivo: coincidencia espuria — "Plan" salta por "planificación" dentro del nombre
+   de una subdirección; el objeto es mantenimiento de equipos.
+   https://contratos-publicos.comunidad.madrid/contrato-publico/servicios-mantenimiento-verificacion-equipos-medida-instalaciones-ciclo-integral
+
+E. Contrato de dirección de obra, coordinación de seguridad y salud y asistencia técnica de las obras de construcción de la ampliación de la red de metro de madrid al barrio de Valdebebas. Tramos 1 y 2 (cuatro lotes)
+   Fecha límite: 30/09/2026 (12 días hábiles)
+   Nº expediente: A/SER-014572/2026
+   Entidad Adjudicadora: Consejería de Vivienda, Transportes e Infraestructuras
+   Importe: no expuesto por el portal
+   matched on: Asistencia Técnica
+   Motivo: exclusión ambigua — "Salud" salta por "seguridad y salud", que es
+   prevención laboral y NO el sector sanitario. Falso positivo de la exclusión, así
+   que no se descarta. Objeto real: dirección de obra y asistencia técnica en
+   ampliación de red de metro.
+   https://contratos-publicos.comunidad.madrid/contrato-publico/contrato-direccion-obra-coordinacion-seguridad-salud-asistencia-tecnica-obras
+
+F. Servicios de dirección de obras y coordinación de seguridad y salud de las obras a ejecutar en cada uno de los 5 lotes incluidos en el contrato 89/2026 "Obras de mejora de redes de saneamiento gestionadas por Canal de Isabel II, S.A., M.P.- Plan Sanea 2"
+   Fecha límite: 09/10/2026 (19 días hábiles)
+   Nº expediente: 114-2026
+   Entidad Adjudicadora: Canal de Isabel II, S.A.
+   Importe: no expuesto por el portal
+   matched on: Plan
+   Motivo: exclusión ambigua por partida doble — "Salud" salta por "seguridad y
+   salud" (prevención laboral, no sector sanitario) y "Gestión" por "redes de
+   saneamiento GESTIONADAS por Canal", que describe la titularidad de la red y no el
+   objeto del contrato. Ambas exclusiones son falsos positivos, así que no se descarta.
+   https://contratos-publicos.comunidad.madrid/contrato-publico/servicios-direccion-obras-coordinacion-seguridad-salud-obras-ejecutar-cada-5-lotes
+
+================================================================
+DESCARTADAS POR LA LISTA DE EXCLUSIÓN (6)
+
+Se listan para que el descarte sea visible y auditable, nunca silencioso.
+
+ i.  Contrato de servicios para la redacción del proyecto de ejecución para la
+     integración del Bloque Quirúrgico en la planta 1ª del Hospital Universitario
+     Ramón y Cajal — 21/09/2026 — exclusión: Hospital (entidad y objeto) + Ejecución.
+     ("Plan" era espurio: saltó por "planta".)
+ ii. Servicio de Dirección Facultativa (Dirección de Obra, Dirección de Ejecución de
+     Obra y Coordinación de Seguridad y Salud...) de la Fase 0 ... del Plan Funcional
+     del Complejo Hospitalario — 13/10/2026 — exclusión: Hospital (entidad: Hospital
+     General Universitario Gregorio Marañón) + Ejecución. Sector sanitario.
+ iii. PA S 26-007 Contrato de servicios de limpieza y conservación de viales, aceras,
+     zona de parking, alumbrado exterior y red drenaje pluviales del Hospital
+     Universitario de Fuenlabrada — 06/10/2026 — exclusión: Hospital. ("Parking" era
+     espurio: el objeto es limpieza y conservación, no el aparcamiento.)
+ iv. Servicios de implantación, gestión y puesta en marcha de un sistema de
+     autoexamen en cabinas ... conductores VTC — 09/10/2026 — exclusión: Gestión
+     (genuina: gestión y puesta en marcha de un sistema). ("Plan" era espurio:
+     saltó por "implantación".)
+ v.  Servicios de transporte y gestión de residuos peligrosos ... Canal de Isabel II
+     — 21/09/2026 — exclusión: Gestión (genuina: gestión de residuos).
+ vi. Servicio integral de transporte y distribución de material fungible de almacén
+     ... para el Hospital Universitario Infanta Leonor — 21/09/2026 — exclusión:
+     Hospital (entidad y objeto).

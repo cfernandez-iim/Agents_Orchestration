@@ -169,6 +169,32 @@ act on it without knowing Galician. Leave the file number/expediente code
 exactly as published; it's an identifier, not prose, and translating it would
 break the ability to look the tender up again.
 
+## Deadline floor — applies to this scan's output
+
+Per `agents/A1-tender-scout/CLAUDE.md` (rule set 2026-09-08), anything closing
+in **fewer than 5 working days** — counted Monday–Friday from the day after
+the run — and anything already expired is **excluded from the output**. A
+tender closing inside a working week cannot be turned into an offer in time.
+
+**This is the one territory where the floor cannot be applied.** The results
+list exposes no submission deadline at all — only `Fecha CPG`, a publication
+date (the standing documented exception, decided 2026-08-17). **Do not
+substitute the publication date for a deadline to make the rule fit**; that
+would silently drop live opportunities whose deadline is weeks away. Pass
+Galicia's matches through unfiltered and state plainly in the output that the
+floor could not be applied here, and why. If the floor ever needs to hold for
+Galicia too, that requires a decision to fetch detail pages — which this
+skill currently forbids.
+
+Rules that apply in every case:
+
+- An entry with a **blank or missing closing date** is kept and flagged
+  (`sin fecha de cierre`). A missing date is not a short deadline — never drop
+  on missing data.
+- **Report the excluded count**, splitting under-floor from already-expired,
+  and state `matched` (what the keywords found) separately from `reported`
+  (what survived the floor). The gap must always be visible, never silent.
+
 ## Output
 
 Write a plain-text file named `licitaciones-galicia-YYYY-MM-DD.txt`. If no

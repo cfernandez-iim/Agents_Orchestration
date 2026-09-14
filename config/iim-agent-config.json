@@ -37,26 +37,26 @@
     {
       "id": "andalucia",
       "name": "Junta de Andalucía",
-      "portal": "juntadeandalucia.es — PDC front público",
-      "method": "Portal / PCSP syndication",
+      "portal": "juntadeandalucia.es/haciendayadministracionpublica/apl/pdc-front-publico/perfiles-licitaciones/licitaciones-publicadas",
+      "method": "Browser scrape",
       "verified": true,
-      "on": false
+      "on": true
     },
     {
       "id": "chile",
       "name": "ChileCompra / Mercado Público",
-      "portal": "chilecompra.cl/api",
-      "method": "Public API",
-      "verified": true,
-      "on": false
+      "portal": "mercadopublico.cl",
+      "method": "Browser scrape",
+      "verified": false,
+      "on": true
     },
     {
       "id": "colombia",
       "name": "SECOP II",
-      "portal": "colombiacompra.gov.co",
-      "method": "Portal / open data",
+      "portal": "community.secop.gov.co",
+      "method": "Browser scrape",
       "verified": true,
-      "on": false
+      "on": true
     },
     {
       "id": "ted",

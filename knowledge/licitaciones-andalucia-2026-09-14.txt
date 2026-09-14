@@ -1,0 +1,213 @@
+LICITACIONES JUNTA DE ANDALUCÍA — 14/09/2026
+Tipo de contrato: Servicios (tiposContratoTM=SERV, verificado: el selector muestra "Servicios")
+Listado: "Licitaciones en plazo de presentación de ofertas" (ya restringido a abiertas por el propio portal)
+Palabras clave: Plan, Estudio, Consultoría, Asesoría, Asistencia Técnica, Apoyo Técnico, Energía, Transporte, Movilidad, Proyectos, Aparcamiento, Estacionamiento, Parking
+Exclusiones: Ejecución, Gestión, Hospital, Salud
+Escaneadas: 173 | Coincidencias (matched): 20 | Reportadas: 16 | Descartadas por exclusión: 1
+Resultados: 11 en alcance | 4 para revisar
+
+SUELO DE PLAZO (5 días hábiles, suelo = 21/09/2026): aplicado DESPUÉS de cosechar
+  Excluidas por el suelo: 4 (4 bajo el suelo, 0 vencidas)
+  Sin fecha de cierre: 1 — CONSERVADA y marcada, nunca descartada (dato ausente ≠ plazo corto)
+  No se usó ningún parámetro GET de fecha: no se encontró ninguno fiable en este portal,
+  así que el suelo se aplicó tras la cosecha. Ruta declarada, como exige el skill.
+
+COBERTURA — 173 de 173, SIN HUECO RESIDUAL
+  La paginación de este portal está rota (documentado 2026-08-24: todas las páginas
+  devuelven las mismas filas y `page=N` se ignora). Confirmado de nuevo hoy que el HTML
+  servido por `fetch` no trae filas: la tabla la pinta Angular en cliente, así que
+  particionar por `fetch` devuelve 0 filas.
+  Ruta usada en su lugar: "Mostrar" = 100 (select nativo real) + ACUMULACIÓN A TRAVÉS DE
+  VARIOS ÓRDENES. Cada orden expone unos primeros 100 distintos; acumulando en
+  localStorage y de-duplicando por expediente+título:
+      fechaFinPresentacion → 100 | numExpediente → 141 | titulo → 162
+      importeLic → 168 | organo → 172 | fecha → 173 | estado → 173 (estable)
+  Resultado: 173 únicos = 173 que declara el portal. **Sin hueco residual.** Esto mejora
+  el método documentado de partición por provincia, que dejaba ~0,5% (190 de 191) porque
+  el registro sin provincia ni importe escapa a toda partición. La acumulación por orden
+  no tiene ese punto ciego.
+  Verificación hecha contra localStorage, no contra variables de `window` — la navegación
+  las borra y la comprobación daría un falso positivo (trampa documentada).
+  Filas con tipo de contrato distinto de Servicios: 0.
+
+NOTA SOBRE EL ORDEN DESCENDENTE: "Ordenar → Fecha fin presentación" ordena de mayor a
+  menor. La primera página de 100 iba de 31/03/2030 hasta 18/09/2026, es decir el corte
+  del suelo (21/09/2026) cae DENTRO de esa página: toda licitación con plazo igual o
+  posterior al suelo estaba ya capturada ahí. Aun así se completaron los 173 porque las
+  filas SIN FECHA no aparecen en ese orden y A1 obliga a conservarlas.
+
+DATO DE CALIDAD DEL PORTAL: el expediente con id `000000000011` sigue presente, sin fecha
+  de cierre y con identificador de aspecto provisional, pese a pasar el filtro "en plazo".
+  Visto ya en las ejecuciones de 2026-08-19 y 2026-08-24; hoy es la tercera vez. Es
+  persistente, no transitorio. Se marca, no se trata como oportunidad normal.
+  Además, el orden por nº de expediente reveló 22 filas SIN FECHA DE CIERRE en una sola
+  página de 100, muchas de expedientes de 2016-2017 (selección de formadores, docencia),
+  dentro de un listado que dice estar "en plazo de presentación de ofertas". Ninguna de
+  ellas casó con las palabras clave, así que no entra en este informe, pero el volumen
+  (22 en 100) es mayor que el registro único documentado y merece conocerse.
+
+NOTA: este portal SÍ expone el importe de licitación (en EUR, en el listado).
+================================================================
+
+1. CONTR 2026 0000308947 - 155/ISE/2026/AL- CONTRATACIÓN SERVICIO TRANSPORTE ESCOLAR - ALMERIA
+   Fecha límite: 23/09/2026 (7 días hábiles)
+   Importe: 17.210,34 €
+   Órgano de contratación: Agencia Pública Andaluza de Educación
+   Estado: Publicada
+   matched on: Transporte
+   https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc-front-publico/perfiles-licitaciones/detalle-licitacion?idExpediente=1005926
+
+2. CONTR 2026 0000259205 - Servicio de asistencia técnica y asesoramiento en diversas materias al CPV
+   Fecha límite: 25/09/2026 (9 días hábiles)
+   Importe: 72.462,81 €
+   Órgano de contratación: Consorcio Puntos Vuela de Andalucía.
+   Estado: Publicada
+   matched on: Asistencia Técnica
+   https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc-front-publico/perfiles-licitaciones/detalle-licitacion?idExpediente=1005829
+
+3. EJECPI2026A05 - ACTUACION A05. PILOTO DE TRANSPORTE ELÉCTRICO AUTÓNOMO O SISTEMA DE MOVILIDAD INTELIGENTE DE SEVILLA TECHPARK
+   Fecha límite: 28/09/2026 (10 días hábiles)
+   Importe: 3.024.793,39 €
+   Órgano de contratación: Parque Científico y Tecnológico Cartuja, S.A.
+   Estado: Publicada
+   matched on: Transporte, Movilidad
+   https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc-front-publico/perfiles-licitaciones/detalle-licitacion?idExpediente=981810
+
+4. CONTR 2026 0000016890 - CONTRATO DE SERVICIO DE TRANSPORTE DE CADÁVERES IML CÁDIZ
+   Fecha límite: 28/09/2026 (10 días hábiles)
+   Importe: 450.445,76 €
+   Órgano de contratación: Delegación Territorial de Justicia, Administración Local y Función Pública en Cádiz
+   Estado: Publicada
+   matched on: Transporte
+   https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc-front-publico/perfiles-licitaciones/detalle-licitacion?idExpediente=1006442
+
+5. CONTR 2026 0000304043 - 195/ISE/2026/GR SERVICIO TRANSPORTE ESCOLAR.RUTA TREVELEZ - PITRES (IES)
+   Fecha límite: 29/09/2026 (11 días hábiles)
+   Importe: 42.066,50 €
+   Órgano de contratación: Agencia Pública Andaluza de Educación
+   Estado: Publicada
+   matched on: Transporte
+   https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc-front-publico/perfiles-licitaciones/detalle-licitacion?idExpediente=1005790
+
+6. CONTR 2026 0000304040 - 196/ISE/2026/GR SERVICIO TRANSPORTE ESCOLAR.RUTA HUENEJA - GUADIX (IES/CEE)
+   Fecha límite: 29/09/2026 (11 días hábiles)
+   Importe: 53.328,80 €
+   Órgano de contratación: Agencia Pública Andaluza de Educación
+   Estado: Publicada
+   matched on: Transporte
+   https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc-front-publico/perfiles-licitaciones/detalle-licitacion?idExpediente=1006649
+
+7. CONTR 2026 0000304048 - 199/ISE/2026/GR SERVICIO TRANSPORTE ESCOLAR. RUTA JUVILES - CADIAR (IES)
+   Fecha límite: 29/09/2026 (11 días hábiles)
+   Importe: 42.066,50 €
+   Órgano de contratación: Agencia Pública Andaluza de Educación
+   Estado: Publicada
+   matched on: Transporte
+   https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc-front-publico/perfiles-licitaciones/detalle-licitacion?idExpediente=1006671
+
+8. CE181960054/26 - Contratación de la segunda fase del plan director de Cetursa Sierra Nevada S.A.: Actualización del máster plan y estudios de capacidad, remontes e integración urbana del dominio esquiable de Sierra Nevada
+   Fecha límite: 30/09/2026 (12 días hábiles)
+   Importe: 100.000,00 €
+   Órgano de contratación: Cetursa Sierra Nevada, S.A.
+   Estado: Publicada
+   matched on: Plan, Estudio
+   https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc-front-publico/perfiles-licitaciones/detalle-licitacion?idExpediente=1005974
+
+9. CONTR 2026 0000317422 - SERVICIO CONSULTORIA Y CERTIFICACION ENS
+   Fecha límite: 30/09/2026 (12 días hábiles)
+   Importe: 12.500,00 €
+   Órgano de contratación: Consorcio Puntos Vuela de Andalucía.
+   Estado: Publicada
+   matched on: Consultoría
+   https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc-front-publico/perfiles-licitaciones/detalle-licitacion?idExpediente=1006334
+
+10. CONTR 2026 0000146193 - Servicio Plan de Salvaguarda
+    Fecha límite: 09/10/2026 (19 días hábiles)
+    Importe: 95.313,11 €
+    Órgano de contratación: Patronato de la Alhambra y Generalife
+    Estado: Publicada
+    matched on: Plan
+    https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc-front-publico/perfiles-licitaciones/detalle-licitacion?idExpediente=982754
+
+11. CE18196HO01/23 - Homologación de proveedores para la asistencia técnica y medioambiental para Cetursa Sierra Nevada, S.A.
+    Fecha límite: 14/11/2028 (~565 días hábiles — cifra aproximada, no exacta)
+    Importe: 390.000,00 €
+    Órgano de contratación: Cetursa Sierra Nevada, S.A.
+    Estado: Publicada
+    matched on: Asistencia Técnica
+    Nota: plazo insólitamente largo para un listado "en plazo" — es una homologación de
+    proveedores abierta, no una licitación puntual.
+    https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc-front-publico/perfiles-licitaciones/detalle-licitacion?idExpediente=517176
+
+================================================================
+PARA REVISAR (4)
+
+A. CE181960063/26 - Contratación del proyecto de diseño integral de marca, estudio espacial e implantación gráfica para el nuevo espacio picnic en el Parking Telecabina Borreguiles de Cetursa Sierra Nevada SA
+   Fecha límite: 24/09/2026 (8 días hábiles)
+   Importe: 99.500,00 €
+   Órgano de contratación: Cetursa Sierra Nevada, S.A.
+   matched on: Parking, Plan (por "implantación"), Estudio
+   Motivo: coincidencia espuria de aparcamiento — "Parking" es el LUGAR (Parking
+   Telecabina Borreguiles) donde se ubicará un espacio picnic; el objeto es diseño de
+   marca y grafismo, no el aparcamiento. Exactamente el falso positivo que anticipa la
+   lista de palabras clave.
+   https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc-front-publico/perfiles-licitaciones/detalle-licitacion?idExpediente=1005393
+
+B. CONTR 2026 0000205758 - PGRN_SERVICIO DE PLANTACIÓN Y COLOCACIÓN DE PROTECTORES EN MONTES PGI JAEN
+   Fecha límite: 28/09/2026 (10 días hábiles)
+   Importe: 24.990,00 €
+   Órgano de contratación: Agencia de Medio Ambiente y Agua de Andalucía
+   matched on: Plan
+   Motivo: coincidencia espuria — "Plan" salta por "PLANTACIÓN". Es trabajo forestal.
+   https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc-front-publico/perfiles-licitaciones/detalle-licitacion?idExpediente=1006456
+
+C. OC-INF-2026-02 - Servicios de redacción del proyecto de urbanización, estudio de seguridad y salud y dirección de obras y coordinación de seguridad y salud en la fase de obras de urbanización del sector SUSCA-23 "Extensión PTA"
+   Fecha límite: 30/09/2026 (12 días hábiles)
+   Importe: 900.000,00 €
+   Órgano de contratación: Parque Tecnológico de Andalucía, S.A.
+   matched on: Estudio
+   Motivo: exclusión ambigua — "Salud" salta por "seguridad y salud" (prevención laboral,
+   no sector sanitario). Falso positivo, así que no se descarta. Objeto real: redacción de
+   proyecto y dirección de obras — supervisión de fase de construcción, caso frontera que
+   A2 debe calibrar.
+   https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc-front-publico/perfiles-licitaciones/detalle-licitacion?idExpediente=981854
+
+D. SF.CMNG.2017.104 - contrato de servicios negociado sin publicidad consistente en la compra de medios de publicidad y ejecución del plan de medios para la campaña de sensibilización social en prevención de riesgos laborales del IAPRL
+   Fecha límite: SIN FECHA DE CIERRE — conservada y marcada (dato ausente ≠ plazo corto)
+   Importe: 60.000,00 €
+   Órgano de contratación: Instituto Andaluz de Prevención de Riesgos Laborales
+   matched on: Plan
+   Motivo doble: (1) exclusión ambigua — "Ejecución" salta por "ejecución del plan de
+   medios", que es ejecutar una campaña publicitaria, no ejecución de obra; (2) ES EL
+   REGISTRO DEFECTUOSO CONOCIDO: idExpediente `000000000011`, sin fecha de cierre,
+   identificador de aspecto provisional y expediente de 2017, pese a figurar "en plazo".
+   Tercera ejecución consecutiva en que aparece. No tratar como oportunidad normal.
+   https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc-front-publico/perfiles-licitaciones/detalle-licitacion?idExpediente=000000000011
+
+================================================================
+DESCARTADAS POR LA LISTA DE EXCLUSIÓN (1)
+
+ i. CONTR 2026 0000286485 - 0000623/2026 CONTRATACIÓN DEL SERVICIO DE TRANSPORTE DEL
+    PERSONAL SANITARIO, MATERIAL INVENTARIABLE Y FUNGIBLE, Y CONTENEDORES DE ÓRGANOS,
+    TEJIDOS Y OTRAS MUESTRAS BIOLÓGICAS ... COORDINACIÓN SECTORIAL DE TRASPLANTES DE JAÉN
+    — 21/09/2026 — 311.223,72 € — Servicio Andaluz de Salud — exclusión: Salud (entidad
+    contratante: Servicio Andaluz de Salud). Sector sanitario.
+    ("Plan" era espurio: saltó por "TRASPLANTE".)
+
+================================================================
+EXCLUIDAS POR EL SUELO DE PLAZO (4) — bajo el suelo, ninguna vencida
+
+Se listan para que la exclusión sea visible y auditable, nunca silenciosa.
+
+ 1. 012COM2026 - Servicio para la planificación de medios, ejecución de los planes de
+    medios y compra de espacios publicitarios — Parque Científico y Tecnológico Cartuja,
+    S.A. — cierre 18/09/2026 (3 días hábiles) — 135.000,00 €
+ 2. 2026/089 - Desarrollo e implantación de un sistema de gestión de espacios, inventario,
+    CAE e incidencias — Fundación Pública Andaluza Andalucía Emprende — cierre 17/09/2026
+    (2 días hábiles) — 50.001,84 €
+ 3. 317/26 - ACUERDO MARCO DE SERVICIOS DE CONSULTORÍA Y ASISTENCIA TÉCNICA PARA LA
+    REALIZACIÓN DE ESTUDIOS DE OPINIÓN — Fundación Pública Andaluza Centro de Estudios
+    Andaluces M.P. — cierre 17/09/2026 (2 días hábiles) — 0,00 €
+ 4. CONTR 2026 0000310090 - CONTRATO SERVICIOS DE ASISTENCIA TÉCNICA PARA LA EVALUACIÓN
+    EMBARCACIONES — Consorcio de Transportes de la Bahía de Cádiz — cierre 16/09/2026
+    (1 día hábil) — 14.900,00 €

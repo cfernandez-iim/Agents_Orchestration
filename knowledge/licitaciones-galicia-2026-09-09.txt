@@ -1,0 +1,128 @@
+LICITACIONES XUNTA DE GALICIA — 09/09/2026
+Tipo de contrato: Servicios | Año de publicación: 2026 | Solo en plazo de presentación
+Filtros verificados en el panel "Filtros y refinamiento": chips Servicios + En plazo de presentación de ofertas + 2026 (los tres presentes). TC_Lic=4 leído del campo oculto antes de Consultar.
+Palabras clave: Plan, Estudio/Estudo, Consultoría, Asesoría, Asistencia Técnica, Apoyo Técnico/Apoio Técnico, Energía/Enerxía, Transporte, Movilidad/Mobilidade, Proyecto/Proxecto, Aparcamiento/Aparcamento, Estacionamiento/Estacionamento, Parking
+Exclusiones: Ejecución/Execución, Gestión/Xestión, Hospital, Salud/Saúde, Sanidad/Sanidade
+Escaneadas: 51 (total declarado por la tabla: 51 — reconciliado) | Coincidencias por palabra clave: 13
+SUELO DE PLAZO: NO APLICABLE EN GALICIA. El listado no expone ninguna fecha de presentación de ofertas, solo la fecha de publicación (Fecha CPG). No se ha sustituido una por la otra: las 13 coincidencias pasan sin filtrar. Excluidas por plazo: 0 (0 bajo el suelo, 0 vencidas) — porque la regla no se puede aplicar, no porque no hubiera candidatas.
+Descartadas por lista de exclusión: 3
+Resultados: 4 en alcance | 6 para revisar
+Aparcamiento/Aparcamento/Estacionamiento/Estacionamento/Parking: 0 coincidencias en este territorio
+Nota: el plazo de presentación no figura en el listado del portal; usa el enlace de cada oportunidad para consultarlo.
+================================================================
+
+EN ALCANCE (4) — ordenadas por fecha de publicación, la más reciente primero
+
+1. Servicio de asistencia técnica para la redacción de proyectos de mejora de la eficiencia energética en las estaciones de autobuses de la Xunta de Galicia, cofinanciado al 60% por el Fondo Europeo de Desarrollo Regional en el marco del programa operativo FEDER Galicia 2021-2027
+   Expediente: PXD-2026-0067
+   Fecha de publicación: 02-09-2026 (NO es fecha límite)
+   Organismo: Consellería de Presidencia, Xustiza e Deportes
+   Importe: 187.720,86 €
+   matched on: Asistencia Técnica, Proxecto
+   https://www.contratosdegalicia.gal/licitacion?OP=50&N=829048&lang=es
+
+2. Servicio de asistencia técnica a la dirección facultativa de la obra de mejora del sistema de saneamiento en el municipio de A Illa de Arousa (Pontevedra) — obra con expediente AUG-2026-0059 y clave de proyecto OH.336.1148.PC. Actuación cofinanciada por la Unión Europea con el Fondo Europeo de Desarrollo Regional (FEDER) al 60% del gasto elegible en el marco del Programa Galicia FEDER 2021-2027
+   Expediente: AUG-2026-0079
+   Fecha de publicación: 27-08-2026 (NO es fecha límite)
+   Organismo: Ente Público Empresarial Augas de Galicia
+   Importe: 27.020,15 €
+   matched on: Asistencia Técnica, Proxecto
+   https://www.contratosdegalicia.gal/licitacion?OP=50&N=829006&lang=es
+
+3. Servicio de asistencia técnica para la implantación de iniciativas estratégicas en materia de atracción de talento y de capacidades para el empleo, y para el apoyo en la evolución del sistema de información para la toma de decisiones basado en inteligencia artificial
+   Expediente: ECE-2026-0022 (2026_007_SXT_FCE)
+   Fecha de publicación: 06-08-2026 (NO es fecha límite)
+   Organismo: Consellería de Emprego, Comercio e Emigración
+   Importe: 1.862.277,12 €
+   matched on: Asistencia Técnica, Plan (este último solo como subcadena de "implantación")
+   https://www.contratosdegalicia.gal/licitacion?OP=50&N=828844&lang=es
+
+4. Contratación por lotes, por procedimiento abierto multicriterio, del servicio de redacción del proyecto de urbanización y dirección de obras que desarrollan los proyectos de interés autonómico destinados a la construcción de viviendas protegidas en diversos ámbitos de la Comunidad Autónoma de Galicia
+   Expediente: LOTES SR26-G-GALIGAL-URB-RP
+   Fecha de publicación: 01-07-2026 (NO es fecha límite)
+   Organismo: Instituto Galego de Vivenda e Solo (IGVS)
+   Importe: 6.366.604,24 €
+   matched on: Proxecto
+   https://www.contratosdegalicia.gal/licitacion?OP=50&N=828527&lang=es
+
+================================================================
+PARA REVISAR (6)
+
+A. Servicio de diseño, producción, transporte de materiales, montaje, desmontaje, organización y atención del stand de la Xunta de Galicia en la Feria Internacional de Defensa y Seguridad de España (FEINDEF 2027)
+   Expediente: EEI-2026-0059
+   Fecha de publicación: 04-09-2026 (NO es fecha límite)
+   Organismo: Consellería de Economía e Industria
+   Importe: 150.000,00 €
+   matched on: Transporte
+   Motivo: coincidencia espuria — "transporte" es un elemento incidental de un contrato de montaje de stand ferial, no el objeto. Es el patrón de "contratos de stand" ya documentado para las palabras clave de sector
+   https://www.contratosdegalicia.gal/licitacion?OP=50&N=829058&lang=es
+
+B. Restauración de hábitats prioritarios en espacios Natura 2000 de Galicia en el ámbito del proyecto LIFE GLOBAL (LIFE23 NAT-ES)
+   Expediente: USC-2026-0025 (603A-26)
+   Fecha de publicación: 01-09-2026 (NO es fecha límite)
+   Organismo: Universidade de Santiago de Compostela
+   Importe: 409.081,64 €
+   matched on: Proxecto
+   Motivo: coincidencia espuria — "proxecto" solo aparece en el nombre del proyecto europeo financiador (LIFE GLOBAL), no en el objeto, que es restauración de hábitats
+   https://www.contratosdegalicia.gal/licitacion?OP=50&N=829042&lang=es
+
+C. Servicio de asistencia técnica para la dirección facultativa, control, vigilancia y coordinación de seguridad y salud de la obra (PRG-2026-0035 — Acondicionamiento de los edificios de departamentos en el puerto de Combarro). Programa Fondo Europeo Marítimo, de Pesca y de Acuicultura: Programa para España 2021-2027
+   Expediente: PRG-2026-0112
+   Fecha de publicación: 26-08-2026 (NO es fecha límite)
+   Organismo: Portos de Galicia
+   Importe: 124.100,95 €
+   matched on: Asistencia Técnica
+   Motivo: exclusión ambigua — "Saúde" aparece dentro de "seguridade e saúde" (seguridad y salud laboral), no es sector sanitario
+   https://www.contratosdegalicia.gal/licitacion?OP=50&N=829003&lang=es
+
+D. Servicio de agencia de viajes para los proyectos del Centro Tecnológico del Mar — Fundación CETMAR
+   Expediente: CTM-2026-0009
+   Fecha de publicación: 18-08-2026 (NO es fecha límite)
+   Organismo: Centro Tecnológico del Mar - CETMAR
+   Importe: 151.213,48 €
+   matched on: Proxecto
+   Motivo: coincidencia espuria — "proxectos" se refiere genéricamente a los proyectos del centro; el objeto es una agencia de viajes
+   https://www.contratosdegalicia.gal/licitacion?OP=50&N=828946&lang=es
+
+E. Servicio para el desarrollo de nuevas funcionalidades, soporte y mantenimiento en sistemas de información en el ámbito del proyecto Abalar/Edixgal de la Xunta de Galicia
+   Expediente: AMT-2026-0129
+   Fecha de publicación: 07-08-2026 (NO es fecha límite)
+   Organismo: Axencia para a Modernización Tecnolóxica de Galicia (AMTEGA)
+   Importe: 884.268,00 €
+   matched on: Proxecto
+   Motivo: coincidencia espuria — "proxecto" solo aparece en el nombre del programa Abalar/Edixgal; el objeto es desarrollo y soporte de software
+   https://www.contratosdegalicia.gal/licitacion?OP=50&N=828875&lang=es
+
+F. Servicios técnicos de colaboración en los trabajos preparatorios necesarios para cada fase del proceso de reestructuración parcelaria (Ley 4/2015), cofinanciado con cargo al Fondo Europeo Agrícola de Desarrollo Rural (FEADER) en el marco del Plan Estratégico de la PAC 2023-2027, subintervención 68432_02
+   Expediente: CMR-2026-0168
+   Fecha de publicación: 07-08-2026 (NO es fecha límite)
+   Organismo: Consellería do Medio Rural
+   Importe: 1.032.073,92 €
+   matched on: Plan
+   Motivo: coincidencia espuria — "Plan" solo aparece en "Plan Estratéxico da PAC", el marco de financiación, no en el objeto
+   https://www.contratosdegalicia.gal/licitacion?OP=50&N=828869&lang=es
+
+================================================================
+DESCARTADAS POR LISTA DE EXCLUSIÓN (3)
+Se listan para que ninguna retirada sea silenciosa.
+
+  · Transporte de mujeres ("donas", traducción literal del gallego) — expediente CSN-2026-0010
+    Consellería de Sanidade - SERGAS · publicada 09-09-2026 · 282.645,00 € · exclusión: Sanidade (entidad del servicio de salud)
+    https://www.contratosdegalicia.gal/licitacion?OP=50&N=829089&lang=es
+
+  · Servicios especializados de apoyo para la creación, organización, gestión y dinamización del Campus BioCircular, y de apoyo a la coordinación técnica, administrativa y financiera del proyecto BIO_TRANSFER_GNP, en el marco del Programa Interreg España-Portugal (POCTEP 2021-2027) — expediente USC-2026-0021
+    Universidade de Santiago de Compostela · publicada 26-08-2026 · 46.684,95 € · exclusión: Xestión (el objeto incluye gestión y dinamización continuadas)
+    https://www.contratosdegalicia.gal/licitacion?OP=50&N=828988&lang=es
+
+  · Contratación de los servicios de gestión de proyecto, soporte de tercer nivel y desarrollo evolutivo del sistema de información LOGAS — expediente AB-SER1-26-062
+    Consellería de Sanidade - SERGAS · publicada 18-08-2026 · 1.734.656,00 € · exclusión: Gestión, Sanidade
+    https://www.contratosdegalicia.gal/licitacion?OP=50&N=828940&lang=es
+
+================================================================
+NOTAS DE ESTE RUN
+· El suelo de plazo de 5 días hábiles NO se ha podido aplicar en Galicia: el listado no publica fecha de presentación de ofertas. La fecha que aparece es Fecha CPG, de publicación, y no se ha usado como sustituto. Aplicar el suelo con ella habría descartado oportunidades cuyo plazo real puede estar a semanas.
+· Truncamiento de "Objeto" — CONFIRMADO DE NUEVO ESTE RUN. La tabla es una instancia de DataTables con los 51 registros completos en memoria (serverSide=false), así que se ha extraído el texto íntegro del objeto de los datos internos, no de la celda renderizada. Medido: 20 de 51 filas superan los 200 caracteres (la más larga, 432); la celda visible corta en ~203. Emparejar contra el texto truncado habría dado 11 coincidencias en vez de 13 — 2 oportunidades perdidas en silencio. Ninguna descripción de este archivo termina en "...".
+· Los 51 registros están en cliente, por lo que no fue necesario paginar con "Siguiente": se leyeron todas las filas de una vez desde la API de la tabla. No se abrió ninguna página de detalle.
+· Enlace de muestra verificado con HTTP 200 antes de escribir el archivo.
+· Las cinco palabras clave de aparcamiento (castellano y gallego) no produjeron ninguna coincidencia en Galicia.
+· Las descripciones están reescritas al español; los códigos de expediente se conservan tal cual se publican.

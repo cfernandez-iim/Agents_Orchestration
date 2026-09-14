@@ -1,0 +1,215 @@
+TENDER SCAN · 2026-09-09 (miércoles)
+TERRITORIES: 5 enabled · 4 completed · 1 failed
+DEADLINE FLOOR: 5 working days — floor date 2026-09-16 — 28 excluded (28 under floor, 0 expired)
+  Counted Monday–Friday from the day after the run: Thu 10/09 = day 1, Fri 11 = 2,
+  Mon 14 = 3, Tue 15 = 4, Wed 16 = 5. Public holidays are not deducted.
+KEYWORDS: read from each skill's own references/keywords.md at run time.
+  All five lists gained parking terms on 2026-09-09.
+
+TOTALS ACROSS TERRITORIES
+  scanned 359 · matched 104 · reported 65 (46 en alcance, 19 para revisar)
+  excluded by deadline floor 28 (28 under floor, 0 expired)
+  dropped by the skills' own exclusion lists 11
+
+  Reconciliation, per territory — matched = floor + exclusion + reported:
+    Madrid     20 =  3 +  5 + 12  (7 en alcance + 5 para revisar)
+    Galicia    13 =  0 +  3 + 10  (4 en alcance + 6 para revisar)
+    Andalucía  17 =  4 +  2 + 11  (7 en alcance + 4 para revisar)
+    Chile      54 = 21 +  1 + 32  (28 en alcance + 4 para revisar)
+    Colombia    0 =  0 +  0 +  0  (failed before scanning anything)
+    TOTAL     104 = 28 + 11 + 65  — arithmetic reconciles.
+  Scanned: 73 + 51 + 181 + 54 + 0 = 359.
+
+================================================================
+MADRID  scanned 73, matched 20, reported 12
+        excluded by deadline floor 3 (3 under floor, 0 expired)
+        dropped by exclusion list 5 · 7 en alcance · 5 para revisar
+        Floor applied UPSTREAM (fin_presentacion=15-09-2026 + tipo_contrato=5,
+        both verified in the results URL). 73 harvested = 73 reported by portal.
+        Parking keywords: 0 matches.
+        Detail: knowledge/licitaciones-madrid-2026-09-09.txt
+
+  · Servicios de asistencia técnica, sustitución de relés, y suministro de relés y equipos de protección, control y medida, en las subestaciones transformadoras adscritas al área de líneas eléctricas de Canal de Isabel II, S.A., M.P.
+    Canal de Isabel II, S.A. · deadline 21/09/2026 (8 working days) · no importe en el listado
+    https://contratos-publicos.comunidad.madrid/contrato-publico/servicios-asistencia-tecnica-sustitucion-reles-suministro-reles-equipos-proteccion
+    matched on: Asistencia Técnica
+
+  · Servicios de Asistencia Técnica para la elaboración del Plan de Transformación de la red de distribución de energía de Canal de Isabel II, S.A., M.P.
+    Canal de Isabel II, S.A. · deadline 25/09/2026 (12 working days) · no importe en el listado
+    https://contratos-publicos.comunidad.madrid/contrato-publico/servicios-asistencia-tecnica-elaboracion-plan-transformacion-red-distribucion
+    matched on: Plan, Asistencia Técnica, Energía
+
+  · Servicios de asistencia técnica de fomento y apoyo a la innovación de Canal de Isabel II S.A. M.P.
+    Canal de Isabel II, S.A. · deadline 25/09/2026 (12 working days) · no importe en el listado
+    https://contratos-publicos.comunidad.madrid/contrato-publico/servicios-asistencia-tecnica-fomento-apoyo-innovacion-canal-isabel-ii-sa-mp
+    matched on: Asistencia Técnica
+
+  · Contratación de servicios de urbanismo mediante concurso de proyectos con intervención de jurado para la obtención de propuestas urbanísticas de ordenación sostenible e innovadora de unos terrenos del Consorcio Urbanístico Leganés Norte, «Puerta de Madrid»
+    Consorcio Urbanístico Leganés Norte · deadline 06/11/2026 (42 working days) · no importe en el listado
+    https://contratos-publicos.comunidad.madrid/contrato-publico/contratacion-servicios-urbanismo-concurso-proyectos-intervencion-jurado-obtencion
+    matched on: Proyectos
+
+  (los otros 3 en alcance y las 5 para revisar, en el archivo de Madrid)
+
+================================================================
+GALICIA  scanned 51, matched 13, reported 10
+         excluded by deadline floor 0 — FLOOR NOT APPLICABLE, see below
+         dropped by exclusion list 3 · 4 en alcance · 6 para revisar
+         Filters verified as chips: Servicios + En plazo de presentación de
+         ofertas + 2026. TC_Lic=4 read from the hidden field before Consultar.
+         Parking keywords (Spanish and Galician): 0 matches.
+         Detail: knowledge/licitaciones-galicia-2026-09-09.txt
+
+  · Servicio de asistencia técnica para la redacción de proyectos de mejora de la eficiencia energética en las estaciones de autobuses de la Xunta de Galicia (FEDER Galicia 2021-2027, 60%)
+    Consellería de Presidencia, Xustiza e Deportes · publicación 02-09-2026 — SIN PLAZO EN EL LISTADO · 187.720,86 €
+    https://www.contratosdegalicia.gal/licitacion?OP=50&N=829048&lang=es
+    matched on: Asistencia Técnica, Proxecto
+
+  · Servicio de asistencia técnica a la dirección facultativa de la obra de mejora del sistema de saneamiento en A Illa de Arousa (Pontevedra)
+    Ente Público Empresarial Augas de Galicia · publicación 27-08-2026 — SIN PLAZO EN EL LISTADO · 27.020,15 €
+    https://www.contratosdegalicia.gal/licitacion?OP=50&N=829006&lang=es
+    matched on: Asistencia Técnica, Proxecto
+
+  (los otros 2 en alcance y las 6 para revisar, en el archivo de Galicia)
+
+================================================================
+ANDALUCÍA  scanned 181, matched 17, reported 11
+           excluded by deadline floor 4 (4 under floor, 0 expired)
+           dropped by exclusion list 2 · 7 en alcance · 4 para revisar
+           COMPLETE HARVEST: 181 of 181. No residual gap this run.
+           Floor applied DOWNSTREAM — this portal has no date field and no date
+           GET parameter (see the territory file; this corrects the expectation
+           that Andalucía takes the floor upstream).
+           Parking keywords: 1 match, a false positive (a place name).
+           Detail: knowledge/licitaciones-andalucia-2026-09-09.txt
+
+  · CONTR 2026 0000310090 - CONTRATO SERVICIOS DE ASISTENCIA TÉCNICA PARA LA EVALUACIÓN EMBARCACIONES
+    Consorcio de Transportes de la Bahía de Cádiz · deadline 16/09/2026 (5 working days) · 14.900,00 €
+    https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc-front-publico/perfiles-licitaciones/detalle-licitacion?idExpediente=1005375
+    matched on: Asistencia Técnica
+
+  · EJECPI2026A05 - ACTUACIÓN A05. PILOTO DE TRANSPORTE ELÉCTRICO AUTÓNOMO O SISTEMA DE MOVILIDAD INTELIGENTE DE SEVILLA TECHPARK
+    Parque Científico y Tecnológico Cartuja, S.A. · deadline 28/09/2026 (13 working days) · 3.024.793,39 €
+    https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc-front-publico/perfiles-licitaciones/detalle-licitacion?idExpediente=981810
+    matched on: Transporte, Movilidad
+
+  · SF.CMNG.2017.104 - compra de medios de publicidad y ejecución del plan de medios para la campaña de sensibilización social en prevención de riesgos laborales del IAPRL
+    Instituto Andaluz de Prevención de Riesgos Laborales · deadline SIN FECHA — floor not applicable to this entry · 60.000,00 €
+    https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc-front-publico/perfiles-licitaciones/detalle-licitacion?idExpediente=000000000011
+    matched on: Plan
+    (kept and flagged: `sin fecha de cierre` + placeholder-looking expediente id — same
+     persistent data-quality record seen on 2026-08-19 and 2026-08-24)
+
+  (los otros 5 en alcance y las 3 para revisar restantes, en el archivo de Andalucía)
+
+================================================================
+CHILE  scanned 54, matched 54, reported 32
+       excluded by deadline floor 21 (21 under floor, 0 expired)
+       dropped by exclusion list 1 · 28 en alcance · 4 para revisar
+       PROVISIONAL — `verified: false` in config. See ESCALATIONS.
+       Query: the 20 terms from references/keywords.md, each double-quoted,
+       joined by unquoted `or`. Result header cross-checked against the exact
+       459-character query string before harvesting: 54 results. Full harvest,
+       6 pages, no stop for volume.
+       FIRST REAL MEASUREMENT of the narrowed list: 54 (projection was "low
+       tens to low hundreds"; the old generic list returned 865 and 920).
+       Floor applied DOWNSTREAM — no date filter on this search.
+       Parking keywords: 17 matches — 13 reported, 4 lost to the floor.
+       Detail: knowledge/licitaciones-chile-2026-09-09.txt
+
+  · ESTUDIO INTEGRAL CONCESIÓN CONEXIÓN PUENTE INDUSTRIAL - RUTA INTERPORTUARIA
+    MOP — Dirección General de Concesiones · cierre 19/11/2026 (51 working days) · Monto no público
+    https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2216-21-O126
+    matched on: concesión
+    (PARA REVISAR — "Ejecución" fires only inside "Programa de Ejecución de las Obras",
+     a deliverable of the study itself, not the object of the contract)
+
+  · Concesión Estacionamientos Calles Comuna de Buin
+    I Municipalidad de Buin · cierre 08/10/2026 (21 working days) · ≥ 5.000 UTM
+    https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2723-61-LR26
+    matched on: estacionamiento, estacionamientos, concesión de estacionamientos, concesión
+
+  · Concesión Servicio de Estacionamientos Regulados en la vía pública de Parral
+    I Municipalidad de Parral · cierre 22/09/2026 (9 working days) · ≥ 5.000 UTM
+    https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2600-26-LR26
+    matched on: estacionamiento, concesión
+
+  · SERVICIO PARTICIPACIÓN CIUDADANA - LAS VERTIENTES (PCI de estudio de factibilidad, sistema de regadío, Región de La Araucanía)
+    MOP — Dirección Gral de OO PP DCyF · cierre 21/09/2026 (8 working days) · $126.187.800
+    https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1148-16-LP26
+    matched on: estudio de factibilidad
+
+  (las otras 25 en alcance y las 3 para revisar restantes, en el archivo de Chile)
+
+================================================================
+DEADLINE FLOOR NOT APPLICABLE
+  · Galicia — the results list exposes no submission deadline at all, only
+    `Fecha CPG`, a publication date. The publication date was NOT substituted
+    for a deadline; all 13 keyword matches passed through unfiltered. Applying
+    the floor to a publication date would have silently dropped live
+    opportunities whose real deadline may be weeks away.
+  · One Andalucía entry (expediente SF.CMNG.2017.104, id 000000000011) has a
+    blank closing date. Kept and flagged `sin fecha de cierre`, per the rule
+    that missing data is not a short deadline.
+
+DUPLICATES SUSPECTED
+  · None. No title, expediente or entity recurred across two territories this
+    run. Nothing was deduplicated across territories.
+  · Note that PCSP (`contrataciondelestado.es`) is `on: false`, so the known
+    Andalucía → PCSP syndication had no opportunity to produce a duplicate.
+
+FAILED
+  · COLOMBIA (SECOP II) — the public search is behind a Google reCAPTCHA v2
+    interstitial. The documented entry URL redirects to
+    `/Public/Common/GoogleReCaptcha/Index?previousUrl=...`, which shows
+    "Por favor, complete la validación para acceder a la página." and a
+    "No soy un robot" checkbox. Solving or bypassing a captcha is not
+    permitted, so the scan stopped there.
+    Two attempts: the documented URL, then the same URL with `Page=login`
+    removed. Same redirect both times.
+    KEY FINDING: the blocker is **bot detection, not authentication**. No
+    account is needed — the search route is under `/Public/` and the nav bar's
+    own "Buscar Proceso de Contratación" points at the same place; the login is
+    a separate destination (`/STS/Users/Login/Index`) that was not visited.
+    `Page=login` is a theme/context parameter, not a gate.
+    The portal's own widget reported "Este sitio supera la cuota gratuita de
+    reCAPTCHA Enterprise", and on the second attempt failed to render at all —
+    so the gate may be misconfigured on their side and is worth re-testing.
+    No account was created and no credentials were entered.
+    0 of the 13 keyword passes ran; no filter was applied; the date-window
+    override decided for this run was never exercised.
+    Detail: knowledge/licitaciones-colombia-2026-09-09.txt
+
+================================================================
+ESCALATE — conditions that fired
+  1. `chile` is enabled with `verified: false`. Output marked PROVISIONAL.
+     Note for the owner: this is the first Chile harvest to complete end to end
+     through the documented skill path (2026-08-26 and 2026-09-07 both stopped
+     at the old scale check), which is the condition A1's notes set for
+     revisiting the flag. That decision is not A1's to make.
+  2. `colombia` is enabled with `verified: false`, and it has never had a
+     successful run. Output is a documented failure, not a quiet week.
+  3. A portal's structure prevents the scan from completing — Colombia, per
+     the captcha gate above.
+  NOT fired: the floor removed more than half of a territory's matches. The
+  worst case was Chile at 21 of 54 (38.9%); Madrid 3/20, Andalucía 4/17,
+  Galicia not applicable.
+  NOT fired: a non-trivial number of already-expired notices. Zero expired
+  notices across all four completed territories. Three Chilean notices close
+  today (09/09/2026) and are counted under-floor, not expired.
+
+PARKING KEYWORDS — first run since they were added (2026-09-09)
+  18 matches across the five territories: Madrid 0, Galicia 0, Andalucía 1,
+  Chile 17, Colombia not scanned.
+  Of those 18, four are genuine parking concessions and 14 are false positives
+  where the word appears incidentally (a car park inside a building's works
+  programme, a car park included in a cleaning or security contract, or a place
+  name). Two of the four genuine concessions — Villarrica and Concepción — close
+  today and were removed by the floor, which suggests a twice-weekly scan
+  arrives late for some municipal parking concessions.
+  The two genuine parking concessions that survived: Buin and Parral, both
+  Chile, both street-parking concessions with time-of-use control systems.
+  Note also that Chile's `aparcadero` notices (San Antonio, Coltauco, El Tabo)
+  are vehicle-impound yards reached via `concesión`, not via the parking terms —
+  a different asset from a revenue car park, and none of the parking keywords
+  would have caught them.

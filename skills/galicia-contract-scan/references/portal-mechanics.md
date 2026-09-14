@@ -112,6 +112,36 @@ columns, confirmed via the table's own `<th>` elements:
 No deadline column exists on this table, and the table has no hidden or
 off-screen columns (`table.scrollWidth === table.clientWidth`, confirmed).
 
+### CRITICAL: `Objeto` is truncated on screen — match against the full text, not the cell
+
+**This silently costs you real opportunities. Confirmed live 2026-08-24.**
+
+The `Objeto` cell is truncated for display at roughly 200 characters, ending
+in `...`. On that run **21 of 58 rows were truncated**. Matching the keyword
+list against the *visible* cell text found **16** matches; matching against
+the *full* text found **20**. Four genuine opportunities would have been
+missed — and the keyword that matched them frequently sits past the cut, so
+the loss is silent and there is nothing on screen to suggest it happened.
+
+The full, untruncated text **is available client-side** — the table's own
+internal data holds it, so you do **not** need to open a detail page to get
+it (the list-only rule below still stands, unbroken). Before matching:
+
+1. Pull the complete `Objeto` string from the table's internal data rather
+   than reading `textContent` off the rendered cell.
+2. Run keyword *and* exclusion matching against that full string.
+3. Keep the full string for the output too — the report should carry the
+   whole description, not a `...`-clipped one.
+
+Sanity check for any future run: if a harvested description ends in `...`,
+you are matching truncated text and your match count is too low.
+
+Historical note, since it changes how earlier output should be read: the
+2026-08-17 run *observed* the truncation (it logged 4 truncated rows and
+wrote "descripción truncada" into its output file) but treated it as a
+cosmetic display issue rather than a matching defect. That run's match counts
+should therefore be assumed low, not authoritative.
+
 ### The submission deadline lives only on the detail page
 
 Each detail page (`licitacion?OP=50&N={ID}&lang=es` — `OP=50` is constant

@@ -1,0 +1,907 @@
+LICITACIONES SECOP II (COLOMBIA) — 09/09/2026
+*** PROVISIONAL: el territorio `colombia` está marcado `verified: false` en config. Primera
+    ejecución completada con éxito; el endpoint queda ahora confirmado (ver MECÁNICA). ***
+
+Búsqueda: 13 palabras clave, una por pasada, en el campo "Descripción"
+  Plan · Estudio · Consultoría · Asesoría · Asistencia Técnica · Apoyo Técnico · Energía ·
+  Transporte · Movilidad · Proyectos · Estacionamiento · Parqueadero · Parking
+Filtros: Estado = Publicado (50) · Fecha de presentación de ofertas DESDE = 16/09/2026
+         (= el suelo de plazo de A1 aplicado AGUAS ARRIBA) · Fecha de publicación desde =
+         9/06/2026 9:21 AM (valor por defecto del propio portal: ventana de 3 meses)
+Exclusiones: Ejecución, Gestión, Hospital, Salud
+
+Escaneadas (únicas tras deduplicar por noticeUID): 120
+Resultados: 97 en alcance | 23 para revisar (dispararon la lista de exclusión)
+Sin fecha de cierre: 0 — el filtro aguas arriba las elimina por construcción
+Excluidas por plazo: 0 en esta fase — el suelo se aplicó en la consulta, no después
+
+Resultados por palabra clave (coincidencias únicas atribuidas):
+  Plan 40 · Estudio 27 · Transporte 27 · Consultoría 13 · Movilidad 8 · Proyectos 6 ·
+  Energía 5 · Asesoría 1 · Apoyo Técnico 1 · Estacionamiento 1 · Parqueadero 1 ·
+  Asistencia Técnica 0 · Parking 0
+
+================================================================
+MECÁNICA — CORRECCIONES A LA RECETA ORIGINAL (verificado en vivo 09/09/2026)
+
+1. EL PORTAL ES ACCESIBLE. El muro de reCAPTCHA que bloqueó el intento del 08/09/2026 era
+   TRANSITORIO (el propio widget reportaba "Este sitio supera la cuota gratuita de reCAPTCHA
+   Enterprise"). Hoy la URL de entrada cargó directamente el formulario, sin interstitial y
+   sin necesidad de cuenta. No se resolvió ningún captcha ni se introdujo ninguna credencial.
+
+2. EL CAMPO DE PALABRAS CLAVE NO ES "Datos de proceso". Es **"Descripción"**
+   (`txtDescription`). "Datos de proceso" es un ENCABEZADO DE SECCIÓN del formulario, no un
+   campo de texto; el input que lleva ese nombre interno
+   (`txtProcedureDataAdvancedSearch`) devuelve CERO resultados para "Plan". Diagnóstico:
+   con el campo vacío sí había resultados, luego el filtro de estado y la ventana funcionaban
+   y el problema era el campo. Éste es el error más importante de la receta original.
+
+3. HAY DOS BOTONES "Buscar". El de la búsqueda avanzada es **`btnSearchButton`**
+   (→ `AdvancedSearchAjax2`). El otro, `btnGoButton`, es el de la búsqueda rápida superior
+   (→ `QuickSearchAjax`) y no aplica los filtros del formulario. Una búsqueda por
+   lenguaje natural del "botón Buscar" devuelve el equivocado.
+
+4. FORMATO DE FECHA REAL: `D/MM/YYYY h:mm AM|PM` — reloj de 12 horas con AM/PM y sin cero
+   inicial en el día. NO es `DD/MM/YYYY hh:mm` ni `DD/MM,YYYY hh:mm` como decía la receta.
+
+5. NO HACE FALTA RELLENAR "Fecha de publicación desde": el portal la PRE-RELLENA con la
+   fecha de hace 3 meses, y la propia página advierte que "la visualización de los procesos
+   de esta sección corresponde a los últimos 3 meses". La ventana de 3 meses es del portal,
+   no una elección nuestra.
+
+6. HALLAZGO CLAVE — EXISTE "Fecha de presentación de ofertas DESDE"
+   (`dtmbTendersDeadlineFrom_txt`), que la receta no mencionaba. Es un suelo sobre el plazo,
+   exactamente lo que necesita la regla de A1, y se aplica AGUAS ARRIBA. Fijándolo en
+   16/09/2026 la palabra "Estudio" pasa de 188+ filas a 8. Esto resuelve de raíz el conflicto
+   documentado entre la receta (`hasta` = +1 semana) y el suelo de A1: no hacen falta ninguno
+   de los dos límites originales.
+
+7. EFECTO SECUNDARIO VALIOSO DEL PUNTO 6: en el listado, la columna "Fecha de presentación de
+   ofertas" viene VACÍA ("-") en el 72% de las filas (206 de 285 medidas antes de aplicar el
+   filtro). Con el suelo aguas arriba, esas filas desaparecen por construcción, así que el
+   resultado no queda dominado por registros sin plazo — que es lo que habría pasado
+   aplicando el suelo después, porque la regla de A1 obliga a CONSERVAR las fechas ausentes.
+
+8. LOS ENLACES NO SON `href`. Cada fila lleva `javascript:void(0)` y abre un modal vía
+   `createAndOpenSupportModal`. El identificador (`noticeUID`, p. ej. `CO1.NTC.10863823`)
+   está en el atributo `onclick`. El enlace público reconstruido es:
+   community.secop.gov.co/Public/Tendering/OpportunityDetail/Index
+     ?noticeUID=<UID>&isFromPublicArea=True&isModal=False
+   Los enlaces de este fichero se han construido así. No se abrió ningún proceso individual.
+
+9. "Ver más" funciona por clic y añade filas al final (no pagina). Se pulsó hasta que dejó de
+   aparecer o hasta que el número de filas no cambiaba. Los filtros (Estado, fechas) SÍ
+   sobreviven a cada `Buscar` — verificado en las 13 pasadas.
+
+10. Estado = "Publicado" tiene valor `50`. Las demás opciones: 60 en evaluación, 70 adjudicado,
+    100 cancelado, 210 obsoleto.
+
+================================================================
+NOTA DE CALIDAD — LEER ANTES DE USAR LA LISTA
+
+`Plan` es, con diferencia, la palabra más ruidosa en Colombia: dispara en **PLANTA**
+(planta de tratamiento de agua, planta eléctrica, plantas ornamentales, planta física),
+en `PLANEACIÓN` y en `PLAN DE MEDIOS`. Aporta 40 de las 97, y la mayoría no tienen relación
+con el negocio de IIM. `Transporte` dispara masivamente en **transporte escolar**. Ambos
+patrones son sistemáticos, no accidentes aislados: conviene decidir si `Plan` sigue en la
+lista para Colombia.
+
+A1 NO filtra por relevancia de negocio — eso es tarea de A2. La lista de abajo es lo que
+las palabras clave encontraron menos las exclusiones, sin juicio de encaje.
+
+OPORTUNIDADES QUE MERECEN ATENCIÓN HUMANA (señaladas, no puntuadas — el criterio es de A2):
+  · CARACTERIZAR LA MOVILIDAD DE LOS HOGARES Y PERSONAS PARA BOGOTÁ — Secretaría Distrital
+    de Movilidad — 5.821.637.860 COP — encuesta de movilidad domiciliaria: modelización de
+    demanda, núcleo de IIM. Cierra 5/10/2026.
+  · PREFACTIBILIDAD DEL SISTEMA DE TRANSPORTE MASIVO VALLE DE ABURRÁ – VALLE DE SAN NICOLÁS
+    — Departamento de Antioquia — 2.788.162.471 COP. Cierra 23/09/2026.
+  · CONSULTORÍA PARA EL ESTUDIO DE VIABILIDAD DE LAS ZONAS DE ESTACIONAMIENTO REGULADO
+    TRANSITORIO (ZERT), BUCARAMANGA — 791.016.013 COP — el ÚNICO mandato de asesoría sobre
+    aparcamiento aparecido en los cinco territorios; en Chile los 4 aciertos de aparcamiento
+    fueron concesiones de operación, no asesoría. Cierra 18/09/2026.
+  · CONSULTORÍA — CANASTA DE COSTOS — TRANSMILENIO S.A. — 615.000.000 COP — estructura de
+    costes/tarifa de un BRT. Cierra 7/10/2026.
+  · ESTUDIOS DEL CORREDOR GEOTÉCNICO VÍA SOGAMOSO – EL CRUCERO – AGUAZUL — INVIAS (agencia
+    nacional de vías) — cierra 16/09/2026, al límite del suelo.
+  · Dos consultorías de geotermia de la AGENCIA NACIONAL DE HIDROCARBUROS — 7.554.515.565 COP
+    cada una — sector energía. Cierran 28/09/2026.
+  · ESTUDIOS Y DISEÑOS ANDENES AVENIDA CALLE 170 — Instituto de Desarrollo Urbano (IDU) —
+    4.528.504.453 COP. Cierra 8/10/2026.
+
+================================================================
+EN ALCANCE (97) — ordenadas por fecha de cierre, la más próxima primero
+
+Formato: descripción / plazo (días hábiles) / entidad · cuantía / referencia / palabras
+clave que coincidieron / enlace
+
+  1. ACTUALIZACION Y AJUSTE A LOS ESTUDIOS Y DISEÑOS HASTA SU APROBACION (CAR) PARA LA
+     OPTIMIZACIÓN DE LA PLANTA DE TRATAMIENTO DE AGUA RESIDUAL CASCO URBANO DEL MUNICIPIO
+     DE ANAPOIMA
+     Cierre: 16/09/2026 11:00 AM (5 días hábiles)
+     MUNICIPIO DE ANAPOIMA · 241.846.044 COP · CMA 130-2026
+     matched on: Plan, Estudio
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10855793&isFromPublicArea=True&isModal=False
+
+  2. mantenimiento preventivo y correctivo de las plantas eléctricas y bombas de la planta de
+     tratamiento de aguas residuales PTAR
+     Cierre: 16/09/2026 10:00 AM (5 días hábiles)
+     INSTITUTO CARO Y CUERVO · 22.882.493 COP · SMC-ICC-195-2026
+     matched on: Plan
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10854343&isFromPublicArea=True&isModal=False
+
+  3. ADQUISICIÓN DE COMBUSTIBLE TIPO ACPM PARA LAS PLANTAS ELÉCTRICAS
+     Cierre: 16/09/2026 10:00 AM (5 días hábiles)
+     CENTRAL ADMINISTRATIVA Y CONTABLE ESPECIALIZADA INTELIGENCIA · 6.265.698 COP
+     matched on: Plan
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10851368&isFromPublicArea=True&isModal=False
+
+  4. CONTRATAR LA CONSTRUCCIÓN DE UN TANQUE DE ALMACENAMIENTO Y LA OPTIMIZACIÓN DE LA PLANTA
+     DE TRATAMIENTO DE AGUA POTABLE (PTAP), CORREGIMIENTO DE TOBASÍA, FLORESTA
+     Cierre: 16/09/2026 2:00 PM (5 días hábiles)
+     MUNICIPIO DE FLORESTA · 293.212.922,77 COP · MF-SAMC-003-2026
+     matched on: Plan
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10813895&isFromPublicArea=True&isModal=False
+
+  5. OPTIMIZACIÓN DE LAS PLANTAS DE TRATAMIENTO DE AGUA POTABLE LA TOMA Y LAS ÁGUILAS,
+     MUNICIPIO DE SOTAQUIRÁ, BOYACÁ
+     Cierre: 16/09/2026 6:00 PM (5 días hábiles)
+     MUNICIPIO DE SOTAQUIRA · 431.375.550 COP · MS-SAMC-008-2026
+     matched on: Plan
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10784327&isFromPublicArea=True&isModal=False
+
+  6. CONTRATAR LA CONSULTORÍA PARA LA ELABORACIÓN DE ESTUDIOS Y DISEÑOS HIDROLÓGICOS,
+     HIDRÁULICOS Y ESTRUCTURALES ORIENTADOS A LA PROTECCIÓN DEL RÍO MAGDALENA FRENTE A LOS
+     PROCESOS DE EROSIÓN
+     Cierre: 16/09/2026 4:00 PM (5 días hábiles)
+     ALCALDIA MUNICIPAL DE GUADUAS · 319.999.746,5 COP · CM-012-2026
+     matched on: Estudio, Consultoría
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10843686&isFromPublicArea=True&isModal=False
+
+  7. REFORMULACIÓN DE ESTUDIOS Y DISEÑOS PARA LA TERMINACIÓN DE LA OPTIMIZACIÓN DEL SISTEMA
+     DE BOMBEO
+     Cierre: 16/09/2026 9:00 AM (5 días hábiles)
+     MUNICIPIO DE MOTAVITA · 64.736.000 COP · MM-CMA-002-2026
+     matched on: Estudio
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10812109&isFromPublicArea=True&isModal=False
+
+  8. SOLICITUD DE INFORMACIÓN A PROVEEDORES PARA REALIZAR LOS ESTUDIOS DEL CORREDOR
+     GEOTÉCNICO EN LA VÍA SOGAMOSO – EL CRUCERO – AGUAZUL, SECTOR CURISÍ – PAJARITO, BOYACÁ
+     Cierre: 16/09/2026 11:59 PM (5 días hábiles)
+     INVIAS · Sin documento · SIP-DTE-SPI-042-2026
+     matched on: Estudio
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10756218&isFromPublicArea=True&isModal=False
+
+  9. CONSULTORÍA PARA EL FORTALECIMIENTO INSTITUCIONAL DEL PROYECTO — CONSTRUCCIÓN DE
+     SISTEMAS DIFERENCIALES DE ABASTECIMIENTO DE AGUA POTABLE Y SANEAMIENTO BÁSICO
+     Cierre: 16/09/2026 5:00 PM (5 días hábiles)
+     MUNICIPIO DE PAZ DE ARIPORO · 223.071.056 COP · PZA-CMA-003-2026
+     matched on: Consultoría
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10861737&isFromPublicArea=True&isModal=False
+
+ 10. Consultoría mujeres cocineras
+     Cierre: 16/09/2026 10:00 AM (5 días hábiles)
+     PATRIMONIO AUTÓNOMO FONDO NACIONAL DEL TURISMO FONTUR · 1.182.793.623 COP · FNTIA-024-2026
+     matched on: Consultoría
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10570587&isFromPublicArea=True&isModal=False
+
+ 11. CONTRATAR LA CONSTRUCCIÓN DEL CABEZAL EN CONCRETO REFORZADO CON DISIPADOR DE ENERGÍA
+     ESCALONADO, SEDE QUEBRAJACHO, CENTRO AGROECOLÓGICO Y EMPRESARIAL DE FUSAGASUGÁ
+     Cierre: 16/09/2026 11:00 AM (5 días hábiles)
+     SENA REGIONAL CUNDINAMARCA · 17.369.637 COP · MC-CMC-CAE-0273-2026
+     matched on: Energía
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10856565&isFromPublicArea=True&isModal=False
+
+ 12. ADQUISICIÓN, ENTREGA E INSTALACIÓN DE MOBILIARIO INSTITUCIONAL, EQUIPOS DE CÓMPUTO,
+     CLIMATIZACIÓN, SISTEMAS DE ENERGÍA Y CONSUMIBLES TECNOLÓGICOS
+     Cierre: 16/09/2026 2:00 PM (5 días hábiles)
+     ALCALDIA DISTRITAL DE BUENAVENTURA-VALLE · 441.019.621 COP · DRH-SA-2026-0104
+     matched on: Energía
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10798416&isFromPublicArea=True&isModal=False
+
+ 13. CONTRATAR EL TRANSPORTE ESCOLAR FOCALIZADO EN LAS INSTITUCIONES EDUCATIVAS URBANAS Y
+     RURALES DE MANIZALES, SEGUNDO SEMESTRE
+     Cierre: 16/09/2026 9:00 AM (5 días hábiles)
+     MUNICIPIO DE MANIZALES · 1.910.005.848 COP · MC-074-2026
+     matched on: Transporte
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10862179&isFromPublicArea=True&isModal=False
+
+ 14. RECOLECCIÓN, TRANSPORTE Y DISPOSICIÓN DE RESIDUOS DE ROCERÍA, PODAS Y TALAS EN ZONAS
+     VERDES Y ESPACIOS PÚBLICOS, MUNICIPIO DE SABANETA
+     Cierre: 16/09/2026 10:00 AM (5 días hábiles)
+     MUNICIPIO DE SABANETA · 200.000.000 COP · SAB-03-014-26
+     matched on: Transporte
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10854090&isFromPublicArea=True&isModal=False
+
+ 15. SERVICIO DE APOYO LOGÍSTICO DE TRANSPORTE PARA LA POBLACIÓN DEL SRPA
+     Cierre: 16/09/2026 9:00 AM (5 días hábiles)
+     DEPARTAMENTO DE SANTANDER · 600.000.000 COP · IN-SA-26-03
+     matched on: Transporte
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10851755&isFromPublicArea=True&isModal=False
+
+ 16. SM-OPERACIÓN DEL TRANSPORTE
+     Cierre: 16/09/2026 9:00 AM (5 días hábiles)
+     ALCALDIA MUNICIPAL DE CHIA · 364.101.671 COP · SAMC 016-2026
+     matched on: Transporte
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10820100&isFromPublicArea=True&isModal=False
+
+ 17. CONTRATAR LA PRESTACIÓN DEL SERVICIO DE TRANSPORTE ESCOLAR, MUNICIPIO DE CHAPARRAL,
+     TOLIMA
+     Cierre: 16/09/2026 8:00 AM (5 días hábiles)
+     ALCALDÍA MUNICIPAL DE CHAPARRAL · 759.184.000 COP · LP-006-2026
+     matched on: Transporte
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10757936&isFromPublicArea=True&isModal=False
+
+ 18. SUMINISTRO DE DOTACIÓN DE UNIFORMES PARA LOS AGENTES DE TRÁNSITO ADSCRITOS A LA
+     SECRETARÍA DE MOVILIDAD DEL MUNICIPIO DE YUMBO
+     Cierre: 16/09/2026 12:00 PM (5 días hábiles)
+     MUNICIPIO DE YUMBO VALLE · 500.000.000 COP · SASIE-002-2026
+     matched on: Movilidad
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10856798&isFromPublicArea=True&isModal=False
+
+ 19. MEJORAMIENTO DEL TRÁNSITO Y LA MOVILIDAD EN EL MUNICIPIO DE TAME — ARAUCA
+     Cierre: 16/09/2026 4:00 PM (5 días hábiles)
+     MUNICIPIO DE TAME · 245.567.103,18 COP · SA-TA-020-2026
+     matched on: Movilidad
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10817554&isFromPublicArea=True&isModal=False
+
+ 20. CONTRATO DE OBRA PÚBLICA PARA EL MEJORAMIENTO DE LA INFRAESTRUCTURA PÚBLICA DE MOVILIDAD
+     EN LA ZONA URBANA DEL MUNICIPIO DE SALAMINA, CALDAS
+     Cierre: 16/09/2026 5:00 PM (5 días hábiles)
+     MUNICIPIO DE SALAMINA · 70.000.000 COP · SAMC-002-2026
+     matched on: Movilidad
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10767804&isFromPublicArea=True&isModal=False
+
+ 21. PRESTACIÓN DE SERVICIOS ESPECIALIZADOS PARA LA PLANIFICACIÓN ESTRATÉGICA E
+     IMPLEMENTACIÓN DE CAMPAÑAS DE PAUTA DIGITAL
+     Cierre: 17/09/2026 2:00 PM (6 días hábiles)
+     ARMADA NACIONAL BASE NAVAL No. 6 · 261.816.656 COP · 0207-ARC-CBNL06-2026
+     matched on: Plan
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10862401&isFromPublicArea=True&isModal=False
+
+ 22. LÍNEA 115 MANTENIMIENTO PREVENTIVO Y CORRECTIVO DEL PARQUE AUTOMOTOR Y MAQUINARIA
+     AMARILLA, MUNICIPIO DE PACHO
+     Cierre: 17/09/2026 5:00 PM (6 días hábiles)
+     MUNICIPIO DE PACHO · 331.179.840 COP · SAMC-023-2026
+     matched on: Plan
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10854907&isFromPublicArea=True&isModal=False
+
+ 23. SUBASTA PLAN DE MEDIOS
+     Cierre: 17/09/2026 8:00 AM (6 días hábiles)
+     ALCALDIA DE PASTO · 562.434.000 COP · SU-2026-31
+     matched on: Plan
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10827176&isFromPublicArea=True&isModal=False
+
+ 24. INTERVENTORÍA TÉCNICA, ADMINISTRATIVA, FINANCIERA Y CONTABLE AL PROYECTO CONSTRUCCIÓN Y
+     REPOSICIÓN DE REDES DE ALCANTARILLADO ETAPA II, PLANETA RICA, CÓRDOBA
+     Cierre: 17/09/2026 8:00 AM (6 días hábiles)
+     MUNICIPIO DE PLANETA RICA CORDOBA · 218.057.828 COP · CMA-SIP-006-2026
+     matched on: Plan
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10826047&isFromPublicArea=True&isModal=False
+
+ 25. ADQUISICIÓN DE RADIOS DE COMUNICACIÓN PARA EL FORTALECIMIENTO DE FRENTES DE SEGURIDAD,
+     MUNICIPIO DE TUTA (PLAN INTEGRAL DE SEGURIDAD Y CONVIVENCIA)
+     Cierre: 17/09/2026 8:30 AM (6 días hábiles)
+     MUNICIPIO DE TUTA · 58.971.992 COP · MT-SASI-SU-005-2026
+     matched on: Plan
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10818991&isFromPublicArea=True&isModal=False
+
+ 26. INTERVENTORÍA TÉCNICA, ADMINISTRATIVA, FINANCIERA, LEGAL, CONTABLE Y AMBIENTAL PARA LA
+     ELABORACIÓN DE LOS ESTUDIOS Y DISEÑOS TÉCNICOS DE LA FÁBRICA DE CONFECCIONES DE LA
+     POLICÍA NACIONAL
+     Cierre: 17/09/2026 10:00 AM (6 días hábiles)
+     FONDO ROTATORIO DE LA POLICIA NACIONAL · 299.859.184 COP · CM-002-2026
+     matched on: Estudio
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10774633&isFromPublicArea=True&isModal=False
+
+ 27. CONSULTORÍA ESPECIALIZADA PARA LA REGLAMENTACIÓN DEL USO DE LAS AGUAS DE LA QUEBRADA LOS
+     HUEVOS Y SUS TRIBUTARIOS
+     Cierre: 17/09/2026 6:00 PM (6 días hábiles)
+     CORPORACION AUTONOMA REGIONAL DEL CAUCA · 150.000.000 COP · CRC-CM-0001-2026
+     matched on: Consultoría
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10845245&isFromPublicArea=True&isModal=False
+
+ 28. ADQUISICIÓN, TRANSPORTE, DISTRIBUCIÓN E INSTALACIÓN DE IMPLEMENTOS PARA LA DOTACIÓN DE
+     LOS CENTROS VIDA DE FONSECA, VILLANUEVA, ALBANIA Y BARRANCAS
+     Cierre: 17/09/2026 11:00 AM (6 días hábiles)
+     GOBERNACIÓN DE LA GUAJIRA · 511.517.314 COP · SAMC-010-2026
+     matched on: Transporte
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10861315&isFromPublicArea=True&isModal=False
+
+ 29. SUMINISTRO DE ALIMENTACIÓN, TRANSPORTE, PERSONAL Y COMBUSTIBLE PARA EL PAE DE
+     ANGELÓPOLIS, ANTIOQUIA
+     Cierre: 17/09/2026 12:00 PM (6 días hábiles)
+     ALCALDIA MUNICIPIO DE ANGELOPOLIS · 158.861.979 COP · SAMC-006-2026
+     matched on: Transporte
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10847808&isFromPublicArea=True&isModal=False
+
+ 30. TRANSPORTE ESCOLAR
+     Cierre: 17/09/2026 10:00 AM (6 días hábiles)
+     MUNICIPIO DE FUNZA · 1.054.679.000 COP · LP-0007-2026
+     matched on: Transporte
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10751617&isFromPublicArea=True&isModal=False
+
+ 31. Compra de materiales y elementos esenciales para la implementación de proyectos técnicos
+     agroecológicos
+     Cierre: 17/09/2026 12:00 PM (6 días hábiles)
+     SENA REGIONAL VICHADA · Sin documento · SIP-VCD-042-2026
+     matched on: Proyectos
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10677553&isFromPublicArea=True&isModal=False
+
+ 32. PLANTAS ORNAMENTALES
+     Cierre: 18/09/2026 1:00 PM (7 días hábiles)
+     CENAC — CONVENIOS · Sin documento · COTIZACION-044-CENACCONVENIOS-2026
+     matched on: Plan
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10859207&isFromPublicArea=True&isModal=False
+
+ 33. CONTRATAR UNA CONSULTORÍA PARA EL ESTUDIO DE VIABILIDAD DE LAS ZONAS DE ESTACIONAMIENTO
+     REGULADO TRANSITORIO (ZERT) EN LA CIUDAD DE BUCARAMANGA, EN EL MARCO DEL PROYECTO
+     "ADECUACIÓN VIAL"
+     Cierre: 18/09/2026 10:00 AM (7 días hábiles)
+     DIRECCION DE TRANSITO DE BUCARAMANGA · 791.016.013 COP · CM-DTB-001-2026
+     matched on: Estudio, Consultoría, Estacionamiento
+     >>> ÚNICO mandato de ASESORÍA sobre aparcamiento de los cinco territorios <<<
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10857146&isFromPublicArea=True&isModal=False
+
+ 34. INTERVENTORÍA ESTUDIOS Y DISEÑOS
+     Cierre: 18/09/2026 10:00 AM (7 días hábiles)
+     SECRETARIA DE EDUCACION DEL DISTRITO · 195.329.033 COP · SED-CM-A-DCCEE-062-2026
+     matched on: Estudio
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10844834&isFromPublicArea=True&isModal=False
+
+ 35. LICITACIÓN OBRA PÚBLICA: DIAGNÓSTICO, ESTUDIOS, DISEÑOS Y CONSTRUCCIÓN DEL CENTRO DE
+     BIENESTAR ANIMAL, SAN JOSÉ DE CÚCUTA
+     Cierre: 18/09/2026 9:00 AM (7 días hábiles)
+     AREA METROPOLITANA DE CUCUTA · 7.326.796.952 COP · AMC-LP-0001-2026
+     matched on: Estudio
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10765065&isFromPublicArea=True&isModal=False
+
+ 36. Realizar los estudios, diseños, suministro, instalación, legalización y puesta en
+     funcionamiento de sistemas solares fotovoltaicos conectados a la red, Palacios de
+     Justicia de Armenia y Calarcá
+     Cierre: 18/09/2026 5:00 PM (7 días hábiles)
+     Rama Judicial — Dirección Seccional de Armenia · 925.393.891 COP · SAM-002 DE 2026
+     matched on: Estudio
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10650622&isFromPublicArea=True&isModal=False
+
+ 37. CONSTRUCCIÓN DE SOLUCIONES FOTOVOLTAICAS PARA EL SUMINISTRO DE ENERGÍA EN ENTIDADES
+     PÚBLICAS DEL MUNICIPIO DE COROZAL, SUCRE
+     Cierre: 18/09/2026 8:30 AM (7 días hábiles)
+     GOBERNACION DE SUCRE · 1.295.615.712 COP · LP-006-2026
+     matched on: Energía
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10752884&isFromPublicArea=True&isModal=False
+
+ 38. SUMINISTRO, TRANSPORTE Y ENTREGA DE MATERIAS PRIMAS, HERRAMIENTAS E INSUMOS (CONVENIO
+     INTERADMINISTRATIVO 498-FIP DE 2025)
+     Cierre: 18/09/2026 8:00 AM (7 días hábiles)
+     ARTESANIAS DE COLOMBIA S.A · 1.132.000.964 COP · ADC-024-2026
+     matched on: Transporte
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10863342&isFromPublicArea=True&isModal=False
+
+ 39. PRESTACIÓN DE SERVICIO DE TRANSPORTE ESCOLAR
+     Cierre: 18/09/2026 5:00 PM (7 días hábiles)
+     INSTITUCION EDUCATIVA VALLE DEL ORTIGAL · 77.702.029,13 COP · IEVO-SAMC-001-2026
+     matched on: Transporte
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10855541&isFromPublicArea=True&isModal=False
+
+ 40. ADQUISICIÓN E INSTALACIÓN DE ESTANTERÍA SEMIPESADA PARA EL ARCHIVO DEL INSTITUTO DE
+     TRANSPORTES Y TRÁNSITO DEL HUILA
+     Cierre: 18/09/2026 10:00 AM (7 días hábiles)
+     ITTHUILA · 97.860.000 COP · SASI-005-2026
+     matched on: Transporte
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10850209&isFromPublicArea=True&isModal=False
+
+ 41. CONTRATAR LA PRESTACIÓN DEL SERVICIO DE TRANSPORTE ESCOLAR, MUNICIPIO DE MELGAR
+     Cierre: 18/09/2026 3:00 PM (7 días hábiles)
+     ALCALDIA MUNICIPAL DE MELGAR · 1.287.839.985 COP · LP 006-2026
+     matched on: Transporte
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10782081&isFromPublicArea=True&isModal=False
+
+ 42. CONTRATAR LA ADECUACIÓN DE LA PLANTA DE TRATAMIENTO DE AGUAS RESIDUALES DOMÉSTICAS DEL
+     CENTRO DE LOS RECURSOS NATURALES RENOVABLES LA SALADA
+     Cierre: 21/09/2026 10:00 AM (8 días hábiles)
+     SENA REGIONAL ANTIOQUIA · 176.994.749,71 COP · SAMC_ANT_CRNR_032_2026
+     matched on: Plan
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10844261&isFromPublicArea=True&isModal=False
+
+ 43. SUMINISTRO DE TARJETA MULTIFUNCIONAL (bono canasta familiar) EN EL MARCO DEL PLAN DE
+     BIENESTAR E INCENTIVOS
+     Cierre: 21/09/2026 9:00 AM (8 días hábiles)
+     AGENCIA LOGISTICA DE LAS FUERZAS MILITARES · 379.561.424 COP · SAMC 002-107-2026
+     matched on: Plan
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10790435&isFromPublicArea=True&isModal=False
+
+ 44. ADQUIRIR EL PLAN GENERAL INTEGRAL DE PÓLIZAS DE SEGUROS DEL DISTRITO DE CARTAGENA DE
+     INDIAS
+     Cierre: 21/09/2026 10:00 AM (8 días hábiles)
+     ALCALDÍA DE CARTAGENA DE INDIAS · 2.897.488.587 COP · LP-DAAL-003-2026
+     matched on: Plan
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10766469&isFromPublicArea=True&isModal=False
+
+ 45. ESTUDIOS GUANABANAL
+     Cierre: 21/09/2026 8:01 AM (8 días hábiles)
+     VALLECAUCANA DE AGUAS S.A. E.S.P · 531.450.000 COP · 2000.46.03.003-2026
+     matched on: Estudio
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10853794&isFromPublicArea=True&isModal=False
+
+ 46. REALIZAR INTERVENTORÍA AL ESTUDIO DE FACTIBILIDAD TÉCNICA ASOCIADO A LA MITIGACIÓN DE
+     RIESGOS PARA LA CONSTRUCCIÓN DE LÍNEA DE CONDUCCIÓN DE AGUA, LA CADICA – PTAP
+     CAMPOALEGRE
+     Cierre: 21/09/2026 5:00 PM (8 días hábiles)
+     SANTIAGO DE CALI — UAE SERVICIOS PÚBLICOS · 67.886.696 COP · 4182.010.32.1.662-2026
+     matched on: Estudio
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10810382&isFromPublicArea=True&isModal=False
+
+ 47. REALIZAR ESTUDIO DE FACTIBILIDAD TÉCNICA ASOCIADO A LA MITIGACIÓN DE RIESGOS PARA LA
+     CONSTRUCCIÓN DE LÍNEA DE CONDUCCIÓN DE AGUA EN LA CADICA
+     Cierre: 21/09/2026 5:00 PM (8 días hábiles)
+     SANTIAGO DE CALI — UAE SERVICIOS PÚBLICOS · 275.221.835 COP · 4182.010.32.1.645-2026
+     matched on: Estudio
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10809759&isFromPublicArea=True&isModal=False
+
+ 48. CONTRATO DE PRESTACIÓN DE SERVICIOS PARA EL FORTALECIMIENTO DEL PROGRAMA DE TRANSPORTE
+     ESCOLAR, EL ESPINAL
+     Cierre: 21/09/2026 12:00 PM (8 días hábiles)
+     ALCALDÍA MUNICIPAL DE EL ESPINAL · 393.501.992 COP · SAMC-30-2026
+     matched on: Transporte
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10861357&isFromPublicArea=True&isModal=False
+
+ 49. PRESTACIÓN DEL SERVICIO DE TRANSPORTE AÉREO DE PASAJEROS
+     Cierre: 21/09/2026 8:00 AM (8 días hábiles)
+     GOBERNACION DEL AMAZONAS · 279.980.000 COP · GOB-AMA-SI-0052-2026
+     matched on: Transporte
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10844387&isFromPublicArea=True&isModal=False
+
+ 50. BS 64 — SUMINISTRO, TRANSPORTE Y ENTREGA DE BIENES E INSUMOS PARA LA DOTACIÓN DE ESPACIOS
+     DE TRABAJO DE VENDEDORES EN ZONAS DE AGLOMERACIÓN
+     Cierre: 21/09/2026 9:00 AM (8 días hábiles)
+     INSTITUTO PARA LA ECONOMIA SOCIAL — IPES · 149.000.000 COP · PSASIIPES0172026
+     matched on: Transporte
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10825567&isFromPublicArea=True&isModal=False
+
+ 51. ADQUISICIÓN DE CARROS EXHIBIDORES PARA LA VENTA DE ALIMENTOS — PROYECTOS PRODUCTIVOS DE
+     ECONOMÍA POPULAR, SOGAMOSO
+     Cierre: 21/09/2026 9:00 AM (8 días hábiles)
+     MUNICIPIO DE SOGAMOSO · 105.112.492 COP · SAMC-MS-0182026
+     matched on: Proyectos
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10849987&isFromPublicArea=True&isModal=False
+
+ 52. CONTRATAR A MONTO AGOTABLE SERVICIOS LOGÍSTICOS Y SUMINISTRO DE ELEMENTOS PARA EVENTOS DE
+     PROMOCIÓN INSTITUCIONAL DE LOS PROYECTOS
+     Cierre: 21/09/2026 12:00 PM (8 días hábiles)
+     CORTOLIMA · 650.000.000 COP · CORTOLIMA-LIC-0015-2026
+     matched on: Proyectos
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10755335&isFromPublicArea=True&isModal=False
+
+ 53. INTERVENTORÍA TÉCNICA, ADMINISTRATIVA, FINANCIERA Y AMBIENTAL PARA LOS ESTUDIOS Y DISEÑOS
+     PARA LA ADECUACIÓN DE INFRAESTRUCTURA FÍSICA EN SUCRE
+     Cierre: 22/09/2026 9:00 AM (9 días hábiles)
+     GOBERNACION DE SUCRE · 594.611.439 COP · CM-009-2026
+     matched on: Estudio
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10845043&isFromPublicArea=True&isModal=False
+
+ 54. APOYO TÉCNICO, PRODUCTIVO Y EMPRESARIAL PARA EL FORTALECIMIENTO DE LOS EMPRENDEDORES DEL
+     MUNICIPIO DE DIBULLA
+     Cierre: 22/09/2026 5:00 PM (9 días hábiles)
+     ALCALDIA DE DIBULLA · 213.410.096 COP · SAMC-006-2026
+     matched on: Apoyo Técnico
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10834637&isFromPublicArea=True&isModal=False
+
+ 55. Prestar el servicio de transporte escolar a niños, niñas y adolescentes de zonas rurales
+     (IE Perla del Citará y Juan XIII)
+     Cierre: 22/09/2026 8:10 AM (9 días hábiles)
+     ALCALDIA MUNICIPIO DE BETANIA · 114.173.928 COP · SAMC-003-2026
+     matched on: Transporte
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10850361&isFromPublicArea=True&isModal=False
+
+ 56. SUMINISTRO DE COMBUSTIBLE PARA EL PARQUE AUTOMOTOR, MAQUINARIA Y EQUIPOS DE TRANSPORTE
+     DE LA ADMINISTRACIÓN MUNICIPAL DE SEGOVIA
+     Cierre: 22/09/2026 10:00 AM (9 días hábiles)
+     MUNICIPIO DE SEGOVIA · 100.142.000 COP · SG-SASIE-0037-2026
+     matched on: Transporte
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10833916&isFromPublicArea=True&isModal=False
+
+ 57. TRANSPORTE ESCOLAR
+     Cierre: 22/09/2026 12:01 AM (9 días hábiles)
+     ALCALDIA CIMITARRA · 930.598.750 COP · CIM-LP-002-2026
+     matched on: Transporte
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10803704&isFromPublicArea=True&isModal=False
+
+ 58. CONTRATAR A MONTO AGOTABLE LOS SERVICIOS DE MANTENIMIENTO PREVENTIVO Y CORRECTIVO,
+     SUMINISTRO DE INSUMOS Y REPUESTOS, EL SERVICIO DE PARQUEADERO OCASIONAL Y ALQUILER
+     Cierre: 22/09/2026 9:00 AM (9 días hábiles)
+     ALCALDIA LOCAL DE SUMAPAZ · 3.000.000.000 COP · FDRS-LP-349-2026
+     matched on: Parqueadero
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10739014&isFromPublicArea=True&isModal=False
+
+ 59. Prestación de servicios de consultoría para mejoras, soporte, mantenimiento, capacitación
+     y desarrollo de manuales en el Plan Anual de Adquisiciones y Aplicativo Anteproyecto
+     Cierre: 23/09/2026 11:00 AM (10 días hábiles)
+     DIRECCION GENERAL MARITIMA — SUBAFIN · 290.906.222 COP · 349-GINREDCE-2026
+     matched on: Plan, Consultoría
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10843172&isFromPublicArea=True&isModal=False
+
+ 60. OPTIMIZACIÓN DE LA PLANTA DE TRATAMIENTO DE AGUA POTABLE, VEREDA LLUVIOSOS, CUCAITA,
+     BOYACÁ
+     Cierre: 23/09/2026 5:00 PM (10 días hábiles)
+     ALCALDIA MUNICIPIO DE CUCAITA · 174.498.455,3 COP · SA-MC-007-2026
+     matched on: Plan
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10839603&isFromPublicArea=True&isModal=False
+
+ 61. CONSTRUCCIÓN Y PUESTA EN MARCHA DE LA FASE I DE LA PLANTA DE TRATAMIENTO DE AGUAS
+     RESIDUALES Y EL EMISOR FINAL, PALMIRA — VALLE DEL CAUCA
+     Cierre: 23/09/2026 3:00 PM (10 días hábiles)
+     CVC · 238.617.509.115 COP · CVC LP 008 2026
+     matched on: Plan
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10811860&isFromPublicArea=True&isModal=False
+
+ 62. AJUSTES Y/O ACTUALIZACIÓN A ESTUDIOS Y DISEÑOS TÉCNICOS A NIVEL DE DETALLE Y
+     LICENCIAMIENTO, REFORZAMIENTO Y OBRAS DE ADECUACIÓN ESTRUCTURAL (llave en mano)
+     Cierre: 23/09/2026 10:00 AM (10 días hábiles)
+     MUNICIPIO DE FUNZA · 12.816.054.006 COP · LP-0008-2026
+     matched on: Estudio
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10780260&isFromPublicArea=True&isModal=False
+
+ 63. IMPLEMENTACIÓN DE SISTEMAS DE ENERGÍA FOTOVOLTAICA EN INSTITUCIONES EDUCATIVAS DEL
+     MUNICIPIO DE TAME, ARAUCA
+     Cierre: 23/09/2026 8:00 AM (10 días hábiles)
+     ARAUCA ILUMINADA SAS ESP · 5.669.365.005,76 COP · ARI.LP-021-2026
+     matched on: Energía
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10820151&isFromPublicArea=True&isModal=False
+
+ 64. SAMC-SG-009-2026 TRANSPORTE ESCOLAR 2S
+     Cierre: 23/09/2026 9:00 AM (10 días hábiles)
+     MUNICIPIO DE MACEO · 152.000.000 COP · SAMC-SG-009-2026
+     matched on: Transporte
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10847676&isFromPublicArea=True&isModal=False
+
+ 65. PRESTACIÓN DE SERVICIO DE TRANSPORTE ESCOLAR A ESTUDIANTES DE LA ZONA RURAL, MUNICIPIO
+     DE ASTREA
+     Cierre: 23/09/2026 8:00 AM (10 días hábiles)
+     MUNICIPIO DE ASTREA · 259.000.000 COP · SAMC-015-2026
+     matched on: Transporte
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10843183&isFromPublicArea=True&isModal=False
+
+ 66. PREFACTIBILIDAD DEL SISTEMA DE TRANSPORTE MASIVO ENTRE EL VALLE DE ABURRÁ Y EL VALLE DE
+     SAN NICOLÁS
+     Cierre: 23/09/2026 8:00 AM (10 días hábiles)
+     DEPARTAMENTO DE ANTIOQUIA · 2.788.162.471 COP · CON-111B-02-2026
+     matched on: Transporte
+     >>> Prefactibilidad de transporte masivo — encaje directo con IIM <<<
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10798356&isFromPublicArea=True&isModal=False
+
+ 67. PRESTAR LOS SERVICIOS DE DESINTEGRACIÓN, DESNATURALIZACIÓN Y/O CHATARRIZACIÓN DE
+     VEHÍCULOS EN LOS PATIOS OFICIALES DE LA SECRETARÍA DE MOVILIDAD DE BELLO
+     Cierre: 23/09/2026 10:00 AM (10 días hábiles)
+     ALCALDÍA MUNICIPIO DE BELLO · 335.226.944 COP · SAMC-01-2026
+     matched on: Movilidad
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10819366&isFromPublicArea=True&isModal=False
+
+ 68. PRESTAR SERVICIOS DE APOYO LOGÍSTICO PARA LA PLANEACIÓN, ORGANIZACIÓN Y DESARROLLO DE
+     ACTIVIDADES DE INTEGRACIÓN Y PARTICIPACIÓN SOCIAL
+     Cierre: 24/09/2026 8:00 AM (11 días hábiles)
+     ALCALDIA DEL MUNICIPIO DE AGUAZUL · 200.560.796 COP · MA-SAM-SSGS-016-2026
+     matched on: Plan
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10862729&isFromPublicArea=True&isModal=False
+
+ 69. PLANTA DE TRATAMIENTO DE LIXIVIADOS — PTL
+     Cierre: 24/09/2026 5:00 PM (11 días hábiles)
+     SANTIAGO DE CALI — UAE SERVICIOS PÚBLICOS · 2.855.092.772 COP · 4182.010.32.1.664-2026
+     matched on: Plan
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10810354&isFromPublicArea=True&isModal=False
+
+ 70. REVISIÓN Y ACTUALIZACIÓN DE LOS ESTUDIOS Y DISEÑOS PARA LA CONSTRUCCIÓN DE LA CASA DE LA
+     CULTURA, TAURAMENA, CASANARE
+     Cierre: 24/09/2026 8:00 AM (11 días hábiles)
+     MUNICIPIO DE TAURAMENA · 184.559.811 COP · CMMT-SI-009-2026
+     matched on: Estudio
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10862830&isFromPublicArea=True&isModal=False
+
+ 71. ELABORACIÓN DE ESTUDIOS, DISEÑOS Y CONSTRUCCIÓN
+     Cierre: 24/09/2026 8:00 AM (11 días hábiles)
+     GOBERNACION DEL AMAZONAS · 1.935.668.190 COP · GOB-AMA-LP-012-2026
+     matched on: Estudio
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10853697&isFromPublicArea=True&isModal=False
+
+ 72. ESTUDIOS Y DISEÑOS A NIVEL DE DETALLE PARA VÍAS DEL BARRIO JULIO RINCÓN, COMUNA 4,
+     SOACHA, CUNDINAMARCA
+     Cierre: 24/09/2026 10:00 AM (11 días hábiles)
+     MUNICIPIO DE SOACHA · 115.000.000 COP · CMA-001-2026
+     matched on: Estudio
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10834964&isFromPublicArea=True&isModal=False
+
+ 73. Adquirir y actualizar el sistema de energía regulada UPS
+     Cierre: 24/09/2026 9:00 AM (11 días hábiles)
+     DISTRITO DE CIENCIA, TECNOLOGÍA E INNOVACIÓN DE MEDELLÍN · 881.480.084 COP · 9016044
+     matched on: Energía
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10819030&isFromPublicArea=True&isModal=False
+
+ 74. ADQUISICIÓN DE VEHÍCULOS MOTORIZADOS (MOTOCICLETAS) PARA EL FORTALECIMIENTO DE LA
+     CAPACIDAD OPERATIVA Y DE MOVILIDAD DE LA POLICÍA NACIONAL EN PALMIRA
+     Cierre: 24/09/2026 8:00 AM (11 días hábiles)
+     ALCALDÍA MUNICIPIO DE PALMIRA · 799.941.106 COP · MP-SIE-SSYC-CV-0066-2026
+     matched on: Movilidad
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10859099&isFromPublicArea=True&isModal=False
+
+ 75. CONTRATAR A PRECIOS UNITARIOS LA CONSTRUCCIÓN DE LA PLANTA DE MANEJO INTEGRAL DE
+     RESIDUOS SÓLIDOS FASE II, TUTA, BOYACÁ
+     Cierre: 25/09/2026 8:30 AM (12 días hábiles)
+     MUNICIPIO DE TUTA · 159.334.224,17 COP · MT-SA-OP-011-2026
+     matched on: Plan
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10861298&isFromPublicArea=True&isModal=False
+
+ 76. CONTRATAR LAS OBRAS DE OPTIMIZACIÓN DE LAS PLANTAS DE TRATAMIENTO DE AGUA POTABLE,
+     MUNICIPIO DE SUESCA
+     Cierre: 25/09/2026 11:00 AM (12 días hábiles)
+     ALCALDIA MUNICIPAL DE SUESCA · 184.099.750 COP · SA-MC-013-2026
+     matched on: Plan
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10842732&isFromPublicArea=True&isModal=False
+
+ 77. SUMINISTRO, INSTALACIÓN Y PUESTA EN MARCHA DE PLANTA ELÉCTRICA
+     Cierre: 25/09/2026 3:00 PM (12 días hábiles)
+     SENA REGIONAL BOLIVAR — Centro para la Industria Petroquímica · 250.000.000 COP
+     matched on: Plan
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10657704&isFromPublicArea=True&isModal=False
+
+ 78. REALIZAR LOS ESTUDIOS TÉCNICOS PRELIMINARES PARA LA INTERVENCIÓN DE CONSERVACIÓN-
+     RESTAURACIÓN DEL BIEN DE INTERÉS CULTURAL "VITRAL DE LA PAZ" DE ENRIQUE GRAU
+     Cierre: 25/09/2026 10:00 AM (12 días hábiles)
+     CONGRESO DE LA REPÚBLICA — SENADO · 144.132.269 COP · CM-SEN-001-2026
+     matched on: Estudio
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10854250&isFromPublicArea=True&isModal=False
+
+ 79. CONTRATAR LOS ESTUDIOS, DISEÑOS TÉCNICOS Y LA CONSTRUCCIÓN DEL PARQUE DE PROXIMIDAD SAN
+     CAYETANO, LOCALIDAD DE USME, BOGOTÁ D.C.
+     Cierre: 25/09/2026 9:00 AM (12 días hábiles)
+     IDRD · 3.000.000.000 COP · IDRD-SG-LP-020-2026
+     matched on: Estudio
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10836999&isFromPublicArea=True&isModal=False
+
+ 80. ADQUISICIÓN MUNICIÓN NAVAL CALIBRE 76MML62 HE PD
+     Cierre: 25/09/2026 3:00 PM (12 días hábiles)
+     ARMADA NACIONAL BASE NAVAL No. 6 · 7.514.500.200 COP · 0175-ARC-CBNL06-2026
+     matched on: Estudio
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10398442&isFromPublicArea=True&isModal=False
+
+ 81. SERVICIO DE TRANSPORTE
+     Cierre: 25/09/2026 10:00 AM (12 días hábiles)
+     SECRETARIA DISTRITAL DE SEGURIDAD, CONVIVENCIA Y JUSTICIA · 2.329.106.692 COP
+     matched on: Transporte
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10842490&isFromPublicArea=True&isModal=False
+
+ 82. ADQUISICIÓN, INSTALACIÓN Y PUESTA EN FUNCIONAMIENTO DE PLANTAS ELÉCTRICAS Y GENERADORES
+     PARA LA ARMADA
+     Cierre: 28/09/2026 1:00 PM (13 días hábiles)
+     ARMADA NACIONAL BASE NAVAL No. 6 · 1.682.163.333 COP · 0223-ARC-CBNL06-2026
+     matched on: Plan
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10851254&isFromPublicArea=True&isModal=False
+
+ 83. INTERVENTORÍA TÉCNICA, ADMINISTRATIVA, CONTABLE, FINANCIERA, SOCIAL, AMBIENTAL, SST Y
+     JURÍDICA A LOS ESTUDIOS, DISEÑOS Y CONSTRUCCIÓN DEL PARQUE DE PROXIMIDAD SAN CAYETANO
+     Cierre: 28/09/2026 8:00 AM (13 días hábiles)
+     IDRD · 520.000.000 COP · IDRD-SG-CM-022-2026
+     matched on: Estudio
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10828649&isFromPublicArea=True&isModal=False
+
+ 84. Contratar la consultoría para evaluar el potencial del recurso geotérmico de baja
+     temperatura para uso directo y realizar el análisis integral para aplicaciones
+     multipropósito
+     Cierre: 28/09/2026 10:00 AM (13 días hábiles)
+     AGENCIA NACIONAL DE HIDROCARBUROS · 7.554.515.565 COP · ANH-004-CM-2026
+     matched on: Consultoría
+     >>> Sector energía, consultoría de recurso — revisar encaje <<<
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10670552&isFromPublicArea=True&isModal=False
+
+ 85. Contratar una consultoría especializada para la formulación de la hoja de ruta nacional
+     para el aprovechamiento de los usos directos del calor geotérmico de baja y media
+     entalpía en Colombia
+     Cierre: 28/09/2026 10:00 AM (13 días hábiles)
+     AGENCIA NACIONAL DE HIDROCARBUROS · 7.554.515.565 COP · ANH-003-CM-2026
+     matched on: Consultoría
+     >>> Hoja de ruta nacional de energía geotérmica — revisar encaje <<<
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10666875&isFromPublicArea=True&isModal=False
+
+ 86. Prestar los servicios de custodia, consulta, préstamo y transporte de documentos de
+     archivo de la Secretaría Distrital de Hacienda
+     Cierre: 28/09/2026 11:00 AM (13 días hábiles)
+     SECRETARIA DISTRITAL DE HACIENDA · 1.136.644.533 COP · SDH-SASI-0008-2026
+     matched on: Transporte
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10840785&isFromPublicArea=True&isModal=False
+
+ 87. ADECUACIÓN, REHABILITACIÓN Y MEJORAMIENTO DE LA CASA DE LA CULTURA, PLANETA RICA,
+     CÓRDOBA
+     Cierre: 29/09/2026 8:00 AM (14 días hábiles)
+     MUNICIPIO DE PLANETA RICA CORDOBA · 379.147.571 COP · SAMC-SIP-013-2026
+     matched on: Plan
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10858096&isFromPublicArea=True&isModal=False
+
+ 88. ADQUISICIÓN DE EQUIPOS PARA LAS PLANTAS DE LA DIRECCIÓN DE PRODUCCIÓN EN LA PANADERÍA DE
+     LA AGENCIA LOGÍSTICA DE LAS FUERZAS MILITARES
+     Cierre: 29/09/2026 8:00 AM (14 días hábiles)
+     AGENCIA LOGISTICA DE LAS FUERZAS MILITARES · 249.989.256 COP · SAMC 002-112-2026
+     matched on: Plan
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10841952&isFromPublicArea=True&isModal=False
+
+ 89. PRESTACIÓN DEL SERVICIO DE VIGILANCIA NO ARMADA PARA LAS PLANTAS FÍSICAS DE LAS
+     INSTITUCIONES EDUCATIVAS OFICIALES DE DOSQUEBRADAS, RISARALDA
+     Cierre: 29/09/2026 11:00 AM (14 días hábiles)
+     ALCALDIA MUNICIPIO DE DOSQUEBRADAS · 2.018.692.012 COP · LP-056-2026
+     matched on: Plan
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10834747&isFromPublicArea=True&isModal=False
+
+ 90. FORTALECIMIENTO DE LA CAPACIDAD EMPRENDEDORA DE PERSONAS EN SITUACIÓN DE VULNERABILIDAD,
+     PLANETA RICA, CÓRDOBA
+     Cierre: 30/09/2026 8:00 AM (15 días hábiles)
+     MUNICIPIO DE PLANETA RICA CORDOBA · 99.565.912 COP · SAMC-SGB-014-2026
+     matched on: Plan
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10859978&isFromPublicArea=True&isModal=False
+
+ 91. CONTRATAR LA PRESTACIÓN DEL SERVICIO PARA LOS CURSOS DEL PLAN INSTITUCIONAL DE
+     CAPACITACIÓN (PIC)
+     Cierre: 5/10/2026 10:00 AM (18 días hábiles)
+     INSTITUTO NACIONAL DE MEDICINA LEGAL Y CIENCIAS FORENSES · 769.632.971 COP · SAMC-004-SG-2026
+     matched on: Plan
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10862128&isFromPublicArea=True&isModal=False
+
+ 92. CARACTERIZAR LA MOVILIDAD DE LOS HOGARES Y PERSONAS PARA BOGOTÁ Y LOS MUNICIPIOS
+     PRIORIZADOS POR LA SECRETARÍA DISTRITAL DE MOVILIDAD Y LA AGENCIA REGIONAL DE MOVILIDAD
+     Cierre: 5/10/2026 10:00 AM (18 días hábiles)
+     SECRETARÍA DISTRITAL DE MOVILIDAD · 5.821.637.860 COP · SDM-CMA-74-2026
+     matched on: Movilidad
+     >>> Encuesta de movilidad domiciliaria / modelización de demanda — el encaje más
+         directo del escaneo con el núcleo de IIM <<<
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10798361&isFromPublicArea=True&isModal=False
+
+ 93. MANTENIMIENTO PREVENTIVO Y CORRECTIVO DE LA INFRAESTRUCTURA Y PUESTA EN FUNCIONAMIENTO
+     DE LA PLANTA DE TRATAMIENTO DE AGUA RESIDUAL (PTAR) DE LA ESCUELA DE CARABINEROS
+     Cierre: 6/10/2026 5:00 PM (19 días hábiles)
+     ESCUELA DE CARABINEROS PROVINCIA DE VÉLEZ · 673.736.980 COP · PN ESVEL SA MC 056-2026
+     matched on: Plan
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10746836&isFromPublicArea=True&isModal=False
+
+ 94. REALIZAR LA INTERVENTORÍA TÉCNICA, ADMINISTRATIVA, LEGAL Y FINANCIERA AL CONTRATO DE
+     CONSULTORÍA QUE TIENE POR OBJETO CARACTERIZAR LA MOVILIDAD DE LOS HOGARES Y PERSONAS
+     PARA BOGOTÁ
+     Cierre: 7/10/2026 10:00 AM (20 días hábiles)
+     SECRETARÍA DISTRITAL DE MOVILIDAD · 873.245.679 COP · SDM-CMA-87-2026
+     matched on: Consultoría, Movilidad
+     >>> Interventoría del contrato nº 92 — supervisión, categoría no resuelta por A2 <<<
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10844059&isFromPublicArea=True&isModal=False
+
+ 95. PRESTACIÓN DE SERVICIOS CONSULTORÍA — CANASTA DE COSTOS
+     Cierre: 7/10/2026 10:00 AM (20 días hábiles)
+     TRANSMILENIO S.A. · 615.000.000 COP · TMSA-CM-10-2026
+     matched on: Consultoría
+     >>> Estructura de costes/tarifa de un BRT — estimación de ingresos, núcleo de IIM <<<
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10834578&isFromPublicArea=True&isModal=False
+
+ 96. REALIZAR LOS ESTUDIOS Y DISEÑOS PARA LA CONSTRUCCIÓN Y/O ADECUACIÓN DE LOS ANDENES SOBRE
+     LA AVENIDA CALLE 170, ENTRE LA AVENIDA BOYACÁ (CARRERA 72) Y LA CARRERA 54
+     Cierre: 8/10/2026 10:00 AM (21 días hábiles)
+     INSTITUTO DE DESARROLLO URBANO (IDU) · 4.528.504.453 COP · IDU-CMA-DTP-006-2026
+     matched on: Estudio
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10790755&isFromPublicArea=True&isModal=False
+
+ 97. PRESTAR SERVICIOS TÉCNICOS, PROFESIONALES, ADMINISTRATIVOS Y LOGÍSTICOS PARA LA
+     ADQUISICIÓN Y ENTREGA DE DISPOSITIVOS DE ASISTENCIA PERSONAL (DAP)
+     Cierre: 13/10/2026 10:00 AM (24 días hábiles)
+     ALCALDIA LOCAL DE SAN CRISTOBAL · 4.494.132.718 COP · FDLSC-LP-005-2026
+     matched on: Plan
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10844400&isFromPublicArea=True&isModal=False
+
+================================================================
+PARA REVISAR (23) — dispararon la lista de exclusión; NINGUNA se ha eliminado
+en silencio. Revisar el motivo antes de descartar: varios son falsos positivos
+del patrón ya conocido (p. ej. "Ejecución" como entregable de un estudio, no
+como objeto del contrato).
+
+Formato: descripción / plazo (días hábiles) / entidad / término que disparó / enlace
+
+  1. REALIZAR EL SUMINISTRO DE ELEMENTOS TECNOLÓGICOS PARA EL DESARROLLO Y EJECUCIÓN DE LOS
+     PROYECTOS — 16/09/2026 2:00 PM (5) — ALCALDIA LOCAL DE SUMAPAZ — dispara: Ejecución
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10862806&isFromPublicArea=True&isModal=False
+
+  2. FORMULAR EL PLAN DE CONTINGENCIA PARA LA GESTIÓN DEL RIESGO POR INCENDIOS FORESTALES —
+     16/09/2026 9:00 AM (5) — CAR CUNDINAMARCA — dispara: Gestión
+     (falso positivo probable: es la REDACCIÓN de un plan, no gestión operativa)
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10828211&isFromPublicArea=True&isModal=False
+
+  3. RECOLECCIÓN, TRANSPORTE, TRATAMIENTO Y DISPOSICIÓN FINAL DE RESIDUOS QUÍMICOS —
+     16/09/2026 2:00 PM (5) — SUBRED INTEGRADA DE SERVICIOS DE SALUD NORTE — dispara: Salud
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10853377&isFromPublicArea=True&isModal=False
+
+  4. SUMINISTRO DE MATERIAL RADIACTIVO PARA ESTUDIOS PET SCAN — 17/09/2026 11:00 AM (6) —
+     HOSPITAL MILITAR CENTRAL — dispara: Hospital
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10798268&isFromPublicArea=True&isModal=False
+
+  5. ADQUISICIÓN DE MOTOCICLETAS PARA LA EJECUCIÓN DE LABORES OPERATIVAS DE TRÁNSITO Y
+     TRANSPORTE — 17/09/2026 10:00 AM (6) — SECRETARÍA DISTRITAL DE MOVILIDAD —
+     dispara: Ejecución
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10844857&isFromPublicArea=True&isModal=False
+
+  6. Contratar un corredor de seguros para que estructure y asesore — 17/09/2026 2:30 PM (6) —
+     TERMINAL DE TRANSPORTE S.A — dispara: Gestión
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10764675&isFromPublicArea=True&isModal=False
+
+  7. PRESTACIÓN DE SERVICIOS PARA LA PLANEACIÓN, ORGANIZACIÓN, COORDINACIÓN, OPERACIÓN Y
+     EJECUCIÓN LOGÍSTICA — 18/09/2026 8:00 AM (7) — ALCALDÍA MUNICIPAL COTA —
+     dispara: Ejecución
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10775111&isFromPublicArea=True&isModal=False
+
+  8. CONSULTORÍA PARA LA GESTIÓN INTEGRAL DE CARÁCTER SOCIO-PREDIAL PARA EL PROYECTO DE
+     AMPLIACIÓN — 18/09/2026 10:00 AM (7) — ALCALDÍA DE MOSQUERA, CUNDINAMARCA —
+     dispara: Gestión
+     (revisar: gestión socio-predial de una ampliación vial puede ser asesoría en alcance)
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10853251&isFromPublicArea=True&isModal=False
+
+  9. SUMINISTRO DE AYUDAS PROTÉSICAS AUDITIVAS — 22/09/2026 3:00 PM (9) — HOSPITAL CENTRAL DE
+     LA POLICÍA — dispara: Hospital
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10815990&isFromPublicArea=True&isModal=False
+
+ 10. PRESTACIÓN DE SERVICIOS PROFESIONALES DE UN INTERMEDIARIO DE SEGUROS — 22/09/2026
+     7:00 AM (9) — MUNICIPIO EL DONCELLO — dispara: Gestión
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10861700&isFromPublicArea=True&isModal=False
+
+ 11. PRESTACIÓN DEL SERVICIO DE TRANSPORTE A USUARIOS POR MOVILIDAD REDUCIDA Y/O CON
+     DISCAPACIDAD — 22/09/2026 5:00 PM (9) — REGIONAL DE ASEGURAMIENTO EN SALUD No. 7 —
+     dispara: Salud
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10803522&isFromPublicArea=True&isModal=False
+
+ 12. CONSULTORÍA PARA REALIZAR LA ACTUALIZACIÓN DEL PLAN DE GESTIÓN INTEGRAL DE RESIDUOS
+     SÓLIDOS (PGIRS) — 24/09/2026 8:10 AM (11) — Alcaldía Municipal de Gachalá —
+     dispara: Gestión
+     (falso positivo probable: "Gestión" está en el NOMBRE del plan, el objeto es la
+     actualización del plan — es decir, un estudio)
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10861755&isFromPublicArea=True&isModal=False
+
+ 13. PRESTAR SERVICIOS INTEGRALES DE OPERACIÓN LOGÍSTICA — 24/09/2026 11:00 AM (11) —
+     SECRETARIA DISTRITAL DEL HÁBITAT — dispara: Ejecución
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10783251&isFromPublicArea=True&isModal=False
+
+ 14. INTERVENTORÍA TÉCNICA, ADMINISTRATIVA Y FINANCIERA AL CONTRATO DE ELABORACIÓN DE
+     ESTUDIOS Y DISEÑOS — 24/09/2026 12:00 PM (11) — GOBERNACIÓN DEL AMAZONAS —
+     dispara: Ejecución
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10853349&isFromPublicArea=True&isModal=False
+
+ 15. ETAPA 1 DEL MANTENIMIENTO, ADECUACIÓN Y MEJORAMIENTO DE LA PLANTA FÍSICA DE LA
+     SECRETARÍA — 25/09/2026 9:00 AM (12) — GOBERNACIÓN DEL CASANARE — dispara: Salud
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10845310&isFromPublicArea=True&isModal=False
+
+ 16. INTERVENTORÍA ADMINISTRATIVA, TÉCNICA, FINANCIERA Y JURÍDICA DEL CONTRATO DE CONSULTORÍA
+     — 25/09/2026 10:00 AM (12) — GOBERNACIÓN DEL QUINDÍO — dispara: Gestión
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10860938&isFromPublicArea=True&isModal=False
+
+ 17. CONSULTORÍA — VERIFICACIÓN GENERAL DIAGNÓSTICA PARA EVALUAR VIABILIDAD TÉCNICO-ECONÓMICA
+     DE RENOVACIÓN — 25/09/2026 9:00 AM (12) — HOSPITAL MILITAR CENTRAL — dispara: Hospital
+     (es un estudio de viabilidad técnico-económica; el sector es el que lo excluye)
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10810101&isFromPublicArea=True&isModal=False
+
+ 18. PRESTAR LOS SERVICIOS COMO OPERADOR LOGÍSTICO PARA LA EJECUCIÓN DE ACTIVIDADES —
+     28/09/2026 11:00 AM (13) — MUNICIPIO DE LA CALERA — dispara: Ejecución
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10839147&isFromPublicArea=True&isModal=False
+
+ 19. PRESTAR LOS SERVICIOS DE OPERADOR LOGÍSTICO PARA LA PLANEACIÓN, ORGANIZACIÓN, PRODUCCIÓN
+     Y EJECUCIÓN — 28/09/2026 4:00 PM (13) — ALCALDIA LOCAL DE USAQUÉN — dispara: Ejecución
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10763166&isFromPublicArea=True&isModal=False
+
+ 20. ELABORACIÓN DE ESTUDIOS Y DISEÑOS COMPLEMENTARIOS Y EJECUCIÓN DE OBRAS — 28/09/2026
+     8:00 AM (13) — GOBERNACIÓN DEL AMAZONAS — dispara: Ejecución
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10775959&isFromPublicArea=True&isModal=False
+
+ 21. PRESTAR LOS SERVICIOS DE OPERADOR LOGÍSTICO INTEGRAL — 1/10/2026 9:00 AM (16) —
+     ALCALDIA LOCAL DE SUMAPAZ — dispara: Ejecución
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10789314&isFromPublicArea=True&isModal=False
+
+ 22. PRESTACIÓN DE SERVICIOS LOGÍSTICOS Y SUMINISTRO TIPO BOLSA AGOTABLE — 1/10/2026
+     8:00 AM (16) — MUNICIPIO DE ABEJORRAL — dispara: Ejecución
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10854356&isFromPublicArea=True&isModal=False
+
+ 23. OTORGAMIENTO DE UNA CONCESIÓN PARA QUE EL CONCESIONARIO, POR SU CUENTA Y RIESGO, LLEVE A
+     CABO... — 15/04/2027 11:59 PM (156) — EFR SAS — dispara: Gestión
+     >>> ATENCIÓN: es una concesión de OPERACIÓN. Por la regla adviser-not-principal de A2,
+         IIM no puede licitarla (sería el concesionario, no el asesor). Plazo a 156 días
+         hábiles, muy por encima de lo habitual. <<<
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10619113&isFromPublicArea=True&isModal=False
+
+================================================================
+FIN. 97 en alcance + 23 para revisar = 120 escaneadas. Cuadra.
+No se abrió ningún proceso individual, no se descargó ningún fichero, no se
+resolvió ningún captcha y no se introdujo ninguna credencial.

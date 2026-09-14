@@ -1,0 +1,714 @@
+LICITACIONES SECOP II (COLOMBIA) — 14/09/2026
+Búsqueda: 13 palabras clave, una búsqueda por término (el campo Descripción acepta una sola)
+  Plan · Estudio · Consultoría · Asesoría · Asistencia Técnica · Apoyo Técnico · Energía ·
+  Transporte · Movilidad · Proyectos · Estacionamiento · Parqueadero · Parking
+Filtros: Estado = Publicado (selRequestStatus=50) · Fecha de presentación de ofertas DESDE
+  = 21/09/2026 12:00 AM (dtmbTendersDeadlineFrom_txt) · Fecha de presentación de ofertas
+  HASTA = vacía · Fecha de publicación desde = 14/06/2026 (valor que prerrellena el portal,
+  hoy − 3 meses) · Fecha de publicación hasta = VACIADA A PROPÓSITO (ver nota)
+Exclusiones: Ejecución, Gestión, Hospital, Salud
+Escaneadas (únicas tras de-duplicar por noticeUID): 113
+Reportadas: 96 (90 en alcance + 6 para revisar) | Descartadas por exclusión: 17
+Resultados: 90 en alcance | 6 para revisar
+
+SUELO DE PLAZO (5 días hábiles, suelo = 21/09/2026): aplicado AGUAS ARRIBA, en la consulta
+  Excluidas por el suelo: 0 bajo el suelo, 0 vencidas — porque el portal nunca las devolvió.
+  Verificación tras la cosecha: de los 113 registros, 0 cierran antes del 21/09/2026,
+  0 están vencidos y 0 carecen de fecha de cierre. El campo
+  `Fecha de presentación de ofertas DESDE` hace exactamente el trabajo del suelo de A1.
+  Los 113 llevan Estado = Publicado; se reverificó el filtro tras CADA una de las 13
+  búsquedas y se mantuvo en las 13 (nunca se reseteó).
+
+NOTA — `Fecha de publicación hasta`: el portal la PRERRELLENÓ hoy con "14/09/2026 3:58 AM",
+  no vacía como decía el fichero de mecánicas. Dejarla habría excluido en silencio todo lo
+  publicado hoy después de las 3:58 AM. Se vació a propósito y se verificó vacía antes de
+  buscar. Es una diferencia real respecto de lo documentado el 2026-09-09 y conviene anotarla.
+
+INCIDENCIAS OPERATIVAS DE ESTA EJECUCIÓN (se reportan, no se ocultan):
+  1. Un primer intento de búsqueda tumbó la sesión: el portal respondió con
+     "Esta página ha expirado por inactividad". Causa probable: un bucle propio demasiado
+     agresivo (40 clics de "Ver más" encadenados). Se corrigió separando búsqueda y
+     paginación en llamadas cortas, como recomienda el fichero de mecánicas.
+  2. Acto seguido apareció la PUERTA reCAPTCHA en
+     /Public/Common/GoogleReCaptcha/Index ("Por favor, complete la validación para acceder
+     a la página"). NO se resolvió, NO se evitó, NO se introdujo credencial alguna y NO se
+     creó ninguna cuenta. Se esperó y se reintentó: a los ~30 segundos la puerta había
+     desaparecido sola y el formulario cargó directamente. Confirma por tercera vez que la
+     puerta es TRANSITORIA. Si vuelve a aparecer, reintentar más tarde.
+  Ninguna de las dos incidencias afecta a los datos de abajo: la cosecha completa de los 13
+  términos se ejecutó después, de principio a fin, con los filtros verificados.
+
+RECUENTO POR PALABRA CLAVE (filas devueltas por término, antes de de-duplicar):
+  Plan 46 · Estudio 26 · Transporte 19 · Movilidad 8 · Consultoría 6 · Proyectos 6 ·
+  Energía 3 · Asistencia Técnica 2 · Asesoría 1 · Apoyo Técnico 1 · Parqueadero 1 ·
+  Estacionamiento 0 · Parking 0
+  Total de filas 119 → 113 únicos tras de-duplicar por noticeUID.
+  Se confirma lo ya documentado: `Plan` es el peor término del portal (46 filas, casi todas
+  por PLANTA — planta eléctrica, planta de tratamiento, planta física, planta de personal —
+  y por PLANEACIÓN). `Transporte` dispara sobre todo por transporte escolar.
+  `Estacionamiento` y `Parking` vuelven a devolver CERO; `Parqueadero` vuelve a aportar su
+  único registro, que las formas españolas no habrían encontrado.
+  Segunda ejecución consecutiva en que los tres términos de aparcamiento aportan 1 registro
+  entre los tres, y ese único además es un servicio de parqueadero ocasional dentro de un
+  contrato de mantenimiento de vehículos, no un activo de aparcamiento.
+
+NOTA: los enlaces del portal son `javascript:void(0)`; se han reconstruido a partir del
+  noticeUID extraído del onclick de cada fila, según el patrón documentado.
+NOTA: la descripción de la ficha viene truncada a ~200 caracteres para los textos largos.
+  Es una limitación del listado, no del escaneo; el emparejamiento lo hizo el buscador del
+  portal, así que no afecta a la recuperación.
+================================================================
+
+  1. SUMINISTRO DE TARJETA MULTIFUNCIONAL (bono canasta familiar), PARA SER ENTREGADOS A LOS FUNCIONARIOS DE LA AGENCIA LOGISTICA DE LAS FUERZAS MILITARES EN EL MARCO DEL PLAN DE BIENESTAR E INCENTIVOS 202
+     Fecha de presentación de ofertas: 21/09/2026 9:00 AM (5 días hábiles)
+     Entidad Estatal: AGENCIA LOGISTICA DE LAS FUERZAS MILITARES · Cuantía: 379.561.424 COP
+     matched on: Plan
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10877179&isFromPublicArea=True&isModal=False
+
+  2. ADQUISICIÓN, E INSTALACIÓN A TODO COSTO DE UNA PLANTA ELÉCTRICA PARA LA DIRECCIÓN DE SANIDAD DE LA POLICÍA NACIONAL
+     Fecha de presentación de ofertas: 21/09/2026 5:00 PM (5 días hábiles)
+     Entidad Estatal: DIRECCION DE SANIDAD DE LA POLICIA NACIONAL - DISAN PONAL · Cuantía: 1.150.000.000 COP
+     matched on: Plan
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10876923&isFromPublicArea=True&isModal=False
+
+  3. 5_9101_440 _CONTRATAR LA ADECUACIÓN DE LA PLANTA DE TRATAMIENTO DE AGUAS RESIDUALES DOMÉSTICAS DEL CENTRO DE LOS RECURSOS NATURALES RENOVABLES LA SALADA
+     Fecha de presentación de ofertas: 21/09/2026 10:00 AM (5 días hábiles)
+     Entidad Estatal: SENA REGIONAL ANTIOQUIA CENTRO DE LOS RECURSOS NATURALES RENOVABLES LA SALADA · Cuantía: 176.994.749,71 COP
+     matched on: Plan
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10844261&isFromPublicArea=True&isModal=False
+
+  4. PLAN ANUAL DE BIENESTAR SOCIAL ESTÍMULOS E INCENTIVOS DE LA VIGENCIA 2026
+     Fecha de presentación de ofertas: 21/09/2026 4:00 PM (5 días hábiles)
+     Entidad Estatal: CONCEJO MUNICIPAL DE CAJICÁ · Cuantía: 77.500.000 COP
+     matched on: Plan
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10842293&isFromPublicArea=True&isModal=False
+
+  5. ADQUIRIR EL PLAN GENERAL INTEGRAL DE POLIZAS DE SEGUROS DEL DISTRITO TURISTICO Y CULTURAL DE CARTAGENA DE INDIAS
+     Fecha de presentación de ofertas: 21/09/2026 10:00 AM (5 días hábiles)
+     Entidad Estatal: ALCALDÍA DEL DISTRITO TURÍSTICO Y CULTURAL DE CARTAGENA DE INDIAS · Cuantía: 2.897.488.587 COP
+     matched on: Plan
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10766469&isFromPublicArea=True&isModal=False
+
+  6. REALIZAR ESTUDIO DE FACTIBILIDAD TÉCNICA ASOCIADO A LA MITIGACIÓN DE RIESGOS PARA LA CONSTRUCCIÓN DE LÍNEA DE CONDUCCIÓN DE AGUA EN LA CADICA
+     Fecha de presentación de ofertas: 21/09/2026 5:00 PM (5 días hábiles)
+     Entidad Estatal: SANTIAGO DE CALI DISTRITO ESPECIAL - UNIDAD ADMINISTRATIVA ESPECIAL DE SERVICIOS PUBLICOS · Cuantía: 275.221.835 COP
+     matched on: Estudio
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10883810&isFromPublicArea=True&isModal=False
+
+  7. ESTUDIOS GUANABANAL
+     Fecha de presentación de ofertas: 21/09/2026 8:01 AM (5 días hábiles)
+     Entidad Estatal: VALLECAUCANA DE AGUAS S.A. E.S.P · Cuantía: 531.450.000 COP
+     matched on: Estudio
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10853794&isFromPublicArea=True&isModal=False
+
+  8. REALIZAR INTERVENTORÍA AL ESTUDIO DE FACTIBILIDAD TÉCNICA ASOCIADO A LA MITIGACIÓN DE RIESGOS PARA LA CONSTRUCCIÓN DE LÍNEA DE CONDUCCIÓN DE AGUA EN LA CADICA LA ELVIRA HASTA LA PTAP CAMPOALEGRE
+     Fecha de presentación de ofertas: 21/09/2026 5:00 PM (5 días hábiles)
+     Entidad Estatal: SANTIAGO DE CALI DISTRITO ESPECIAL - UNIDAD ADMINISTRATIVA ESPECIAL DE SERVICIOS PUBLICOS · Cuantía: 67.886.696 COP
+     matched on: Estudio
+     Nota: es una INTERVENTORÍA (supervisión) — categoría frontera para A2.
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10810382&isFromPublicArea=True&isModal=False
+
+  9. PRESTAR LOS SERVICIOS DE ASISTENCIA TÉCNICA RURAL INTEGRAL, ACOMPAÑAMIENTO EN EXTENSIÓN AGROPECUARIA Y EL SUMINISTRO DE LOS PAQUETES TECNOLÓGICOS DE INSUMOS ASOCIADOS
+     Fecha de presentación de ofertas: 21/09/2026 9:00 AM (5 días hábiles)
+     Entidad Estatal: ALCALDIA MUNICIPAL DE VILLETA · Cuantía: 300.000.000 COP
+     matched on: Asistencia Técnica
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10882214&isFromPublicArea=True&isModal=False
+
+ 10. ASISTENCIA TÉCNICA DIRIGIDA A LOS EMPRENDEDORES DEL MUNICIPIO CON EL FIN DE LOGRAR LA CONSECUCION DE LAS AUTORIZACIONES SANITARIAS, ROTULADO Y ETIQUETADO DE ALIMENTOS PROCESADOS
+     Fecha de presentación de ofertas: 21/09/2026 8:00 AM (5 días hábiles)
+     Entidad Estatal: ALCALDIA MUNICIPIO DE CRAVO NORTE · Cuantía: 25.000.000 COP
+     matched on: Asistencia Técnica
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10880497&isFromPublicArea=True&isModal=False
+
+ 11. CONSTRUCCION DE SOLUCIONES FOTOVOLTAICAS PARA EL SUMINISTRO DE ENERGÍA EN ENTIDADES PUBLICAS DEL MUNICIPIO DE COROZAL, SUCRE
+     Fecha de presentación de ofertas: 21/09/2026 8:30 AM (5 días hábiles)
+     Entidad Estatal: GOBERNACION DE SUCRE · Cuantía: 1.295.615.712 COP
+     matched on: Energía
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10869823&isFromPublicArea=True&isModal=False
+
+ 12. BS 64 CONTRATAR EL SUMINISTRO, TRANSPORTE Y ENTREGA DE BIENES E INSUMOS DESTINADOS A LA DOTACIÓN DE ESPACIOS DE TRABAJO DE VENDEDORES EN ZONAS DE AGLOMERACIÓN
+     Fecha de presentación de ofertas: 21/09/2026 9:00 AM (5 días hábiles)
+     Entidad Estatal: INSTITUTO PARA LA ECONOMIA SOCIAL- IPES · Cuantía: 149.000.000 COP
+     matched on: Transporte
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10883565&isFromPublicArea=True&isModal=False
+
+ 13. CONTRATO DE PRESTACION DE SERVICIOS PARA EL FORTALECIMIENTO DEL PROGRAMA DE TRANSPORTE ESCOLAR CUBRIENDO LAS RUTAS ESCOLARES DE LAS INSTITUCIONES EDUCATIVAS PUBLICAS
+     Fecha de presentación de ofertas: 21/09/2026 12:00 PM (5 días hábiles)
+     Entidad Estatal: ALCALDÍA MUNICIPAL DE EL ESPINAL · Cuantía: 393.501.992 COP
+     matched on: Transporte
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10861357&isFromPublicArea=True&isModal=False
+
+ 14. PRESTACIÓN DEL SERVICIO DE TRANSPORTE AÉREO DE PASAJEROS
+     Fecha de presentación de ofertas: 21/09/2026 8:00 AM (5 días hábiles)
+     Entidad Estatal: GOBERNACION DEL AMAZONAS · Cuantía: 279.980.000 COP
+     matched on: Transporte
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10844387&isFromPublicArea=True&isModal=False
+
+ 15. CONTRATAR A MONTO AGOTABLE LA PRESTACIÓN DE SERVICIOS LOGÍSTICOS Y EL SUMINISTRO DE ELEMENTOS NECESARIOS PARA EL DESARROLLO DE ACTIVIDADES Y/O EVENTOS DE PROMOCIÓN INSTITUCIONAL DE LOS PROYECTOS
+     Fecha de presentación de ofertas: 21/09/2026 12:00 PM (5 días hábiles)
+     Entidad Estatal: CORTOLIMA · Cuantía: 650.000.000 COP
+     matched on: Proyectos
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10876597&isFromPublicArea=True&isModal=False
+
+ 16. ADQUISICIÓN DE CARROS EXHIBIDORES PARA LA VENTA DE ALIMENTOS COMO FORTALECIMIENTO A PROYECTOS PRODUCTIVOS DE ECONOMÍA POPULAR
+     Fecha de presentación de ofertas: 21/09/2026 9:00 AM (5 días hábiles)
+     Entidad Estatal: MUNICIPIO DE SOGAMOSO · Cuantía: 105.112.492 COP
+     matched on: Proyectos
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10849987&isFromPublicArea=True&isModal=False
+
+ 17. MANTENIMIENTO PREVENTIVO, CORRECTIVO Y OPERACIÓN DE LOS COMPONENTES Y EQUIPOS QUE CONFORMAN LA PLANTA DE TRATAMIENTO DE AGUA POTABLE, MANTENIMIENTO DE BOMBAS, LAVADO REPARACION Y DESINFECCIÓN
+     Fecha de presentación de ofertas: 22/09/2026 6:00 PM (6 días hábiles)
+     Entidad Estatal: ESCUELA NACIONAL DE CARABINEROS POLICIA NACIONAL · Cuantía: 295.000.000 COP
+     matched on: Plan
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10886974&isFromPublicArea=True&isModal=False
+
+ 18. INTERVENTORÍA TÉCNICA, ADMINISTRATIVA, FINANCIERA Y AMBIENTAL PARA LOS ESTUDIOS Y DISEÑOS PARA LA ADECUACIÓN DE INFRAESTRUCTURA FÍSICA EN EL DEPARTAMENTO DE SUCRE
+     Fecha de presentación de ofertas: 22/09/2026 9:00 AM (6 días hábiles)
+     Entidad Estatal: GOBERNACION DE SUCRE · Cuantía: 594.611.439 COP
+     matched on: Estudio
+     Nota: es una INTERVENTORÍA (supervisión) — categoría frontera para A2.
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10845043&isFromPublicArea=True&isModal=False
+
+ 19. APOYO TÉCNICO, PRODUCTIVO Y EMPRESARIAL, PARA EL FORTALECIMIENTO DE LOS EMPRENDEDORES DEL MUNICIPIO DE DIBULLA
+     Fecha de presentación de ofertas: 22/09/2026 5:00 PM (6 días hábiles)
+     Entidad Estatal: ALCALDIA DE DIBULLA · Cuantía: 213.410.096 COP
+     matched on: Apoyo Técnico
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10834637&isFromPublicArea=True&isModal=False
+
+ 20. CONTRATAR EL SUMINISTRO, PRODUCCIÓN, PERSONALIZACIÓN, EMPAQUE, TRANSPORTE Y ENTREGA DE MATERIAL POP INSTITUCIONAL
+     Fecha de presentación de ofertas: 22/09/2026 12:00 PM (6 días hábiles)
+     Entidad Estatal: SECRETARIA DE TRANSFORMACIÓN DIGITAL - GOBERNACIÓN DE CUNDINAMARCA · Cuantía: 42.250.000 COP
+     matched on: Transporte
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10878526&isFromPublicArea=True&isModal=False
+
+ 21. Prestar el servicio de transporte escolar a los niños, niñas y adolescentes residentes en zonas rurales, hasta las instituciones educativas Perla del Citará y Juan XIII
+     Fecha de presentación de ofertas: 22/09/2026 8:10 AM (6 días hábiles)
+     Entidad Estatal: ALCALDIA MUNICIPIO DE BETANIA · Cuantía: 114.173.928 COP
+     matched on: Transporte
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10850361&isFromPublicArea=True&isModal=False
+
+ 22. SUMINISTRO DE COMBUSTIBLE NECESARIO PARA EL FUNCIONAMIENTO Y OPERACIÓN DEL PARQUE AUTOMOTOR, MAQUINARIA Y EQUIPOS DE TRANSPORTE DE LA ADMINISTRACIÓN MUNICIPAL DE SEGOVIA
+     Fecha de presentación de ofertas: 22/09/2026 10:00 AM (6 días hábiles)
+     Entidad Estatal: MUNICIPIO DE SEGOVIA · Cuantía: 100.142.000 COP
+     matched on: Transporte
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10833916&isFromPublicArea=True&isModal=False
+
+ 23. TRANSPORTE ESCOLAR
+     Fecha de presentación de ofertas: 22/09/2026 12:01 AM (6 días hábiles)
+     Entidad Estatal: ALCALDIA CIMITARRA · Cuantía: 930.598.750 COP
+     matched on: Transporte
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10803704&isFromPublicArea=True&isModal=False
+
+ 24. SUMINISTRO Y REALIZACION DE MATERIAL IMPRESO, PUBLICITARIO, LETREROS Y MATERIAL POP PARA LAS DISTINTAS ACTIVIDADES QUE HACEN PARTE DE LOS DISTINTOS PROYECTOS DE INVERSION
+     Fecha de presentación de ofertas: 22/09/2026 6:00 PM (6 días hábiles)
+     Entidad Estatal: GOBERNACIÓN DEL CAUCA · Cuantía: 291.625.464 COP
+     matched on: Proyectos
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10874394&isFromPublicArea=True&isModal=False
+
+ 25. CONTRATAR LA CONSULTORIA PARA LA ELABORACION Y FORMULACION DEL PLAN DE SANEAMIENTO Y MANEJO DE VERTIMIENTO (PSMV) DEL MUNICIPIO DEL ESPINAL - TOLIMA
+     Fecha de presentación de ofertas: 23/09/2026 9:00 AM (7 días hábiles)
+     Entidad Estatal: ALCALDÍA MUNICIPAL DE EL ESPINAL · Cuantía: 100.000.000 COP
+     matched on: Plan
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10865833&isFromPublicArea=True&isModal=False
+
+ 26. FORTALECIMIENTO DE LA PLANIFICACIÓN ESTRATÉGICA MEDIANTE LA ACTUALIZACIÓN DEL PLAN INTEGRAL DE SEGURIDAD Y CONVIVENCIA CIUDADANA (PISCC) EN EL MUNICIPIO DE BECERRIL, CESAR
+     Fecha de presentación de ofertas: 23/09/2026 8:00 AM (7 días hábiles)
+     Entidad Estatal: ALCALDIA DE BECERRIL CESAR · Cuantía: 199.993.821 COP
+     matched on: Plan
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10863764&isFromPublicArea=True&isModal=False
+
+ 27. Prestación de servicios de Consultoría para las mejoras, soporte, mantenimiento, capacitación y desarrollo de manuales técnico-funcionales en el Plan Anual de Adquisiciones y Aplicativo Anteproyecto
+     Fecha de presentación de ofertas: 23/09/2026 11:00 AM (7 días hábiles)
+     Entidad Estatal: DIRECCION GENERAL MARITIMA - SUBDIRECCION ADMINISTRATIVA Y FINANCIERA - SUBAFIN · Cuantía: 290.906.222 COP
+     matched on: Plan; Consultoría
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10843172&isFromPublicArea=True&isModal=False
+
+ 28. OPTIMIZACIÓN DE LA PLANTA DE TRATAMIENTO DE AGUA POTABLE DE LA VEREDA LLUVIOSOS SECTOR ALTO BLANCO DEL MUNICIPIO DE CUCAITA, BOYACÁ
+     Fecha de presentación de ofertas: 23/09/2026 5:00 PM (7 días hábiles)
+     Entidad Estatal: ALCALDIA MUNICIPIO DE CUCAITA · Cuantía: 174.498.455,3 COP
+     matched on: Plan
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10839603&isFromPublicArea=True&isModal=False
+
+ 29. REALIZAR LA CONSTRUCCIÓN Y PUESTA EN MARCHA DE LA FASE I DE LA PLANTA DE TRATAMIENTO DE AGUAS RESIDUALES Y LA CONSTRUCCIÓN DEL EMISOR FINAL, EN EL MUNICIPIO DE PALMIRA - VALLE DEL CAUCA
+     Fecha de presentación de ofertas: 23/09/2026 3:00 PM (7 días hábiles)
+     Entidad Estatal: CVC · Cuantía: 238.617.509.115 COP
+     matched on: Plan
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10811860&isFromPublicArea=True&isModal=False
+
+ 30. ESTUDIOS TÉCNICOS AERONÁUTICOS OPERACIONAL DEL AERÓDROMO JERÓNIMO DE AGUAYO DEL MUNICIPIO DE MÁLAGA, SANTANDER
+     Fecha de presentación de ofertas: 23/09/2026 4:00 PM (7 días hábiles)
+     Entidad Estatal: DEPARTAMENTO DE SANTANDER · Cuantía: 289.900.660 COP
+     matched on: Estudio
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10884461&isFromPublicArea=True&isModal=False
+
+ 31. CONTRATAR BAJO LA MODALIDAD LLAVE EN MANO A PRECIO GLOBAL FIJO, EL AJUSTE Y/O ACTUALIZACIÓN A ESTUDIOS Y DISEÑOS TÉCNICOS A NIVEL DE DETALLE Y LICENCIAMIENTO, REFORZAMIENTO Y OBRAS DE ADECUACIÓN
+     Fecha de presentación de ofertas: 23/09/2026 10:00 AM (7 días hábiles)
+     Entidad Estatal: MUNICIPIO DE FUNZA - ALCALDÍA DE FUNZA · Cuantía: 12.816.054.006 COP
+     matched on: Estudio
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10780260&isFromPublicArea=True&isModal=False
+
+ 32. IMPLEMENTACIÓN DE SISTEMAS DE ENERGÍA FOTOVOLTAICA EN INSTITUCIONES EDUCATIVAS DEL MUNICIPIO DE TAME, DEPARTAMENTO DE ARAUCA
+     Fecha de presentación de ofertas: 23/09/2026 8:00 AM (7 días hábiles)
+     Entidad Estatal: ARAUCA ILUMINADA SAS ESP · Cuantía: 5.669.365.005,76 COP
+     matched on: Energía
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10820151&isFromPublicArea=True&isModal=False
+
+ 33. SERVICIO DE TRANSPORTE TERRESTRE PARA LA UNIDAD DE AGUA POTABLE Y SANEAMIENTO BASICO DE LA SECRETARIA DE VIVIENDA DE CALDAS
+     Fecha de presentación de ofertas: 23/09/2026 5:00 PM (7 días hábiles)
+     Entidad Estatal: GOBERNACION DE CALDAS · Cuantía: 350.000.000 COP
+     matched on: Transporte
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10874521&isFromPublicArea=True&isModal=False
+
+ 34. SAMC-SG-009-2026 TRANSPORTE ESCOLAR 2S
+     Fecha de presentación de ofertas: 23/09/2026 9:00 AM (7 días hábiles)
+     Entidad Estatal: MUNICIPIO DE MACEO · Cuantía: 152.000.000 COP
+     matched on: Transporte
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10847676&isFromPublicArea=True&isModal=False
+
+ 35. PRESTACIÓN DE SERVICIO DE TRANSPORTE ESCOLAR A ESTUDIANTES DE LA ZONA RURAL, MUNICIPIO DE ASTREA, CESAR
+     Fecha de presentación de ofertas: 23/09/2026 8:00 AM (7 días hábiles)
+     Entidad Estatal: MUNICIPIO DE ASTREA · Cuantía: 259.000.000 COP
+     matched on: Transporte
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10843183&isFromPublicArea=True&isModal=False
+
+ 36. PREFACTIBILIDAD DEL SISTEMA DE TRANSPORTE MASIVO ENTRE EL VALLE DE ABURRÁ Y EL VALLE DE SAN NICOLÁS
+     Fecha de presentación de ofertas: 23/09/2026 8:00 AM (7 días hábiles)
+     Entidad Estatal: DEPARTAMENTO DE ANTIOQUIA · Cuantía: 2.788.162.471 COP
+     matched on: Transporte
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10798356&isFromPublicArea=True&isModal=False
+
+ 37. PRESTAR LOS SERVICIOS DE DESINTEGRACIÓN, DESNATURALIZACIÓN Y/O CHATARRIZACIÓN DE LOS VEHÍCULOS QUE SE ENCUENTRAN EN LOS PATIOS OFICIALES DE LA SECRETARÍA DE MOVILIDAD DE BELLO
+     Fecha de presentación de ofertas: 23/09/2026 10:00 AM (7 días hábiles)
+     Entidad Estatal: ALCALDÍA MUNICIPIO DE BELLO · Cuantía: 335.226.944 COP
+     matched on: Movilidad
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10874968&isFromPublicArea=True&isModal=False
+
+ 38. PRESTACIÓN DE SERVICIOS PARA LA ORGANIZACIÓN Y DESARROLLO DE ACTIVIDADES PARA EL CUMPLIMIENTO DEL PLAN DE BIENESTAR 2026
+     Fecha de presentación de ofertas: 24/09/2026 8:00 AM (8 días hábiles)
+     Entidad Estatal: INSTITUTO MUNICIPAL DEL DEPORTE Y LA RECREACION DE ARMENIA · Cuantía: 70.000.000 COP
+     matched on: Plan
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10878945&isFromPublicArea=True&isModal=False
+
+ 39. PRESTAR LOS SERVICIOS DE APOYO LOGÍSTICO PARA LA PLANEACIÓN, ORGANIZACIÓN Y DESARROLLO DE ACTIVIDADES DE INTEGRACIÓN, PARTICIPACIÓN SOCIAL, RECREACIÓN Y FORMACIÓN
+     Fecha de presentación de ofertas: 24/09/2026 8:00 AM (8 días hábiles)
+     Entidad Estatal: ALCALDIA DEL MUNICIPIO DE AGUAZUL · Cuantía: 200.560.796 COP
+     matched on: Plan
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10862729&isFromPublicArea=True&isModal=False
+
+ 40. PLANTA DE TRATAMIENTO DE LIXIVIADOS - PTL
+     Fecha de presentación de ofertas: 24/09/2026 5:00 PM (8 días hábiles)
+     Entidad Estatal: SANTIAGO DE CALI DISTRITO ESPECIAL - UNIDAD ADMINISTRATIVA ESPECIAL DE SERVICIOS PUBLICOS · Cuantía: 2.855.092.772 COP
+     matched on: Plan
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10810354&isFromPublicArea=True&isModal=False
+
+ 41. Contratar la Interventoría para el contrato de mantenimiento preventivo, correctivo y reparaciones locativas de las sedes propias del ICETEX
+     Fecha de presentación de ofertas: 24/09/2026 6:00 PM (8 días hábiles)
+     Entidad Estatal: INSTITUTO COLOMBIANO DE CREDITO EDUCATIVO Y ESTUDIOS TÉCNICOS EN EL EXTERIOR MARIANO OSPINA PEREZ · Cuantía: Sin documento
+     matched on: Estudio
+     Nota: es una INTERVENTORÍA (supervisión) — categoría frontera para A2. Cuantía
+     "Sin documento" = dato ausente, NO importe cero.
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10879686&isFromPublicArea=True&isModal=False
+
+ 42. REVISIÓN Y ACTUALIZACIÓN DE LOS ESTUDIOS Y DISEÑOS PARA LA CONSTRUCCIÓN DE LA CASA DE LA CULTURA, MUNICIPIO DE TAURAMENA, CASANARE
+     Fecha de presentación de ofertas: 24/09/2026 8:00 AM (8 días hábiles)
+     Entidad Estatal: MUNICIPIO DE TAURAMENA · Cuantía: 184.559.811 COP
+     matched on: Estudio
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10862830&isFromPublicArea=True&isModal=False
+
+ 43. ELABORACIÓN DE ESTUDIOS, DISEÑOS Y CONSTRUCCIÓN
+     Fecha de presentación de ofertas: 24/09/2026 8:00 AM (8 días hábiles)
+     Entidad Estatal: GOBERNACION DEL AMAZONAS · Cuantía: 1.935.668.190 COP
+     matched on: Estudio
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10853697&isFromPublicArea=True&isModal=False
+
+ 44. ESTUDIOS Y DISEÑOS A NIVEL DE DETALLE PARA VÍAS DEL BARRIO JULIO RINCÓN, COMUNA 4 DEL MUNICIPIO DE SOACHA, CUNDINAMARCA
+     Fecha de presentación de ofertas: 24/09/2026 10:00 AM (8 días hábiles)
+     Entidad Estatal: MUNICIPIO DE SOACHA · Cuantía: 115.000.000 COP
+     matched on: Estudio
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10834964&isFromPublicArea=True&isModal=False
+
+ 45. Adquirir y actualizar el sistema de energía regulada UPS
+     Fecha de presentación de ofertas: 24/09/2026 9:00 AM (8 días hábiles)
+     Entidad Estatal: DISTRITO ESPECIAL DE CIENCIA TECNOLOGIA E INNOVACION DE MEDELLIN · Cuantía: 881.480.084 COP
+     matched on: Energía
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10819030&isFromPublicArea=True&isModal=False
+
+ 46. ADQUISICIÓN DE VEHÍCULOS MOTORIZADOS (MOTOCICLETAS) PARA EL FORTALECIMIENTO DE LA CAPACIDAD OPERATIVA Y DE MOVILIDAD DE LA POLICÍA NACIONAL EN EL MUNICIPIO DE PALMIRA
+     Fecha de presentación de ofertas: 24/09/2026 8:00 AM (8 días hábiles)
+     Entidad Estatal: ALCALDÍA MUNICIPIO DE PALMIRA · Cuantía: 799.941.106 COP
+     matched on: Movilidad
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10859099&isFromPublicArea=True&isModal=False
+
+ 47. SUMINISTRO DE BIENES Y SERVICIOS DE CONDICIONES TÉCNICAS UNIFORMES ORIENTADOS A LA IMPLEMENTACIÓN DE ACCIONES PARA LA PLANEACIÓN Y COORDINACIÓN
+     Fecha de presentación de ofertas: 25/09/2026 8:05 AM (9 días hábiles)
+     Entidad Estatal: MUNICIPIO DE SOMONDOCO · Cuantía: 189.091.167,4 COP
+     matched on: Plan
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10882184&isFromPublicArea=True&isModal=False
+
+ 48. REALIZAR LA CONSULTORÍA ESPECIALIZADA PARA EL FORTALECIMIENTO DE CRITERIOS TÉCNICOS, INSTRUMENTOS METODOLÓGICOS, HERRAMIENTAS E INDICADORES PARA EL APOYO Y APLICACIÓN EN LOS PROCESOS DE PLANEACIÓN
+     Fecha de presentación de ofertas: 25/09/2026 5:00 PM (9 días hábiles)
+     Entidad Estatal: CONTRALORIA DE CUNDINAMARCA · Cuantía: 490.000.000 COP
+     matched on: Plan; Consultoría
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10873810&isFromPublicArea=True&isModal=False
+
+ 49. SUMINISTRO DE DOTACION DE VESTIDO Y CALZADO A LOS FUNCIONARIOS QUE LABORAN EN LA PLANTA DE PERSONAL DE LA ALCALDIA MUNICIPAL DE SINCELEJO
+     Fecha de presentación de ofertas: 25/09/2026 9:00 AM (9 días hábiles)
+     Entidad Estatal: MUNICIPIO DE SINCELEJO · Cuantía: 446.050.638 COP
+     matched on: Plan
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10868315&isFromPublicArea=True&isModal=False
+
+ 50. CONTRATAR A PRECIOS UNITARIOS LA CONSTRUCCION DE LA PLANTA DE MANEJO INTEGRAL DE RESIDUOS SOLIDOS FASE II, MUNICIPIO DE TUTA, BOYACÁ
+     Fecha de presentación de ofertas: 25/09/2026 8:30 AM (9 días hábiles)
+     Entidad Estatal: MUNICIPIO DE TUTA · Cuantía: 159.334.224,17 COP
+     matched on: Plan
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10861298&isFromPublicArea=True&isModal=False
+
+ 51. CONTRATAR LAS OBRAS DE OPTIMIZACIÓN DE LAS PLANTAS DE TRATAMIENTO DE AGUA POTABLE A CARGO DE LA SECRETARÍA DE INFRAESTRUCTURA Y SERVICIOS PÚBLICOS DEL MUNICIPIO DE SUESCA
+     Fecha de presentación de ofertas: 25/09/2026 11:00 AM (9 días hábiles)
+     Entidad Estatal: ALCALDIA MUNICIPAL DE SUESCA · Cuantía: 184.099.750 COP
+     matched on: Plan
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10842732&isFromPublicArea=True&isModal=False
+
+ 52. SUMINISTRO, INSTALACION Y PUESTA EN MARCHA DE PLANTA ELECTRICA
+     Fecha de presentación de ofertas: 25/09/2026 3:00 PM (9 días hábiles)
+     Entidad Estatal: SENA REGIONAL BOLIVAR - Centro para la Industria Petroquímica · Cuantía: 250.000.000 COP
+     matched on: Plan
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10657704&isFromPublicArea=True&isModal=False
+
+ 53. REALIZAR LOS ESTUDIOS TÉCNICOS PRELIMINARES PARA LA INTERVENCIÓN DE TIPO CONSERVACIÓN RESTAURACIÓN DEL BIEN DE INTERÉS CULTURAL MUEBLE "VITRAL DE LA PAZ"
+     Fecha de presentación de ofertas: 25/09/2026 10:00 AM (9 días hábiles)
+     Entidad Estatal: CONGRESO DE LA REPÚBLICA - HONORABLE SENADO DE LA REPÚBLICA · Cuantía: 144.132.269 COP
+     matched on: Estudio
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10854250&isFromPublicArea=True&isModal=False
+
+ 54. CONTRATAR LOS ESTUDIOS, DISEÑOS TÉCNICOS Y LA CONSTRUCCIÓN DEL PARQUE DE PROXIMIDAD SAN CAYETANO, LOCALIDAD DE USME, BOGOTÁ D.C.
+     Fecha de presentación de ofertas: 25/09/2026 9:00 AM (9 días hábiles)
+     Entidad Estatal: IDRD · Cuantía: 3.000.000.000 COP
+     matched on: Estudio
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10836999&isFromPublicArea=True&isModal=False
+
+ 55. TRANSPORTE ESCOLAR
+     Fecha de presentación de ofertas: 25/09/2026 9:00 AM (9 días hábiles)
+     Entidad Estatal: MUNICIPIO DE FRONTINO · Cuantía: 195.601.018 COP
+     matched on: Transporte
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10877503&isFromPublicArea=True&isModal=False
+
+ 56. SERVICIO DE TRANSPORTE
+     Fecha de presentación de ofertas: 25/09/2026 10:00 AM (9 días hábiles)
+     Entidad Estatal: SECRETARIA DISTRITAL DE SEGURIDAD, CONVIVENCIA Y JUSTICIA · Cuantía: 2.329.106.692 COP
+     matched on: Transporte
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10842490&isFromPublicArea=True&isModal=False
+
+ 57. CONTRATAR A MONTO AGOTABLE LOS SERVICIOS DE MANTENIMIENTO PREVENTIVO Y CORRECTIVO, SUMINISTRO DE INSUMOS Y REPUESTOS, EL SERVICIO DE PARQUEADERO OCASIONAL Y EL ALQUILER DE VEHÍCULOS
+     Fecha de presentación de ofertas: 25/09/2026 9:00 AM (9 días hábiles)
+     Entidad Estatal: ALCALDIA LOCAL DE SUMAPAZ · Cuantía: 3.000.000.000 COP
+     matched on: Parqueadero
+     Nota: ÚNICO registro de los tres términos de aparcamiento. El "parqueadero" es un
+     servicio accesorio dentro de un contrato de mantenimiento de flota, no un activo
+     de aparcamiento.
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10870561&isFromPublicArea=True&isModal=False
+
+ 58. CONTRATAR LA ADQUISICIÓN, INSTALACIÓN Y PUESTA EN FUNCIONAMIENTO DE PLANTAS ELÉCTRICAS Y GENERADORES PARA LA ARMADA
+     Fecha de presentación de ofertas: 28/09/2026 1:00 PM (10 días hábiles)
+     Entidad Estatal: ARMADA NACIONAL BASE NAVAL No. 6 ARC BOGOTA · Cuantía: 1.682.163.333 COP
+     matched on: Plan
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10851254&isFromPublicArea=True&isModal=False
+
+ 59. REALIZAR LA INTERVENTORÍA TÉCNICA, ADMINISTRATIVA, CONTABLE, FINANCIERA, SOCIAL, AMBIENTAL, SST Y JURÍDICA A LOS ESTUDIOS, DISEÑOS TÉCNICOS Y CONSTRUCCIÓN DEL PARQUE DE PROXIMIDAD SAN CAYETANO
+     Fecha de presentación de ofertas: 28/09/2026 8:00 AM (10 días hábiles)
+     Entidad Estatal: IDRD · Cuantía: 520.000.000 COP
+     matched on: Estudio
+     Nota: es una INTERVENTORÍA (supervisión) — categoría frontera para A2.
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10828649&isFromPublicArea=True&isModal=False
+
+ 60. Prestar los servicios de custodia, consulta, consulta en sala, préstamo y transporte de documentos de archivo de la Secretaría Distrital de Hacienda
+     Fecha de presentación de ofertas: 28/09/2026 11:00 AM (10 días hábiles)
+     Entidad Estatal: SECRETARIA DISTRITAL DE HACIENDA · Cuantía: 1.136.644.533 COP
+     matched on: Transporte
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10840785&isFromPublicArea=True&isModal=False
+
+ 61. CONSTRUCCION DE ANDENES PARA MEJORAMIENTO DE LA MOVILIDAD PEATONAL, LA ACCESIBILIDAD UNIVERSAL Y LA REDUCCION DE LAS CONDICIONES DE RIESGO PARA LOS PEATONES
+     Fecha de presentación de ofertas: 28/09/2026 8:00 AM (10 días hábiles)
+     Entidad Estatal: ALCALDIA MUNICIPIO DE ARCABUCO · Cuantía: 453.904.405 COP
+     matched on: Movilidad
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10875584&isFromPublicArea=True&isModal=False
+
+ 62. ADECUACION, REHABILITACION Y MEJORAMIENTO DE LA CASA DE LA CULTURA, MUNICIPIO DE PLANETA RICA, CÓRDOBA
+     Fecha de presentación de ofertas: 29/09/2026 8:00 AM (11 días hábiles)
+     Entidad Estatal: MUNICIPIO DE PLANETA RICA CORDOBA · Cuantía: 379.147.571 COP
+     matched on: Plan
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10858096&isFromPublicArea=True&isModal=False
+
+ 63. ADQUISICIÓN DE EQUIPOS PARA LAS PLANTAS DE LA DIRECCION DE PRODUCCIÓN EN LA PANADERÍA DE LA AGENCIA LOGISTICA DE LAS FUERZAS MILITARES
+     Fecha de presentación de ofertas: 29/09/2026 8:00 AM (11 días hábiles)
+     Entidad Estatal: AGENCIA LOGISTICA DE LAS FUERZAS MILITARES · Cuantía: 249.989.256 COP
+     matched on: Plan
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10841952&isFromPublicArea=True&isModal=False
+
+ 64. PRESTACIÓN DEL SERVICIO DE VIGILANCIA NO ARMADA PARA LAS PLANTAS FISICAS DONDE FUNCIONAN LAS INSTITUCIONES EDUCATIVAS OFICIALES DE DOSQUEBRADAS, RISARALDA
+     Fecha de presentación de ofertas: 29/09/2026 11:00 AM (11 días hábiles)
+     Entidad Estatal: ALCALDIA MUNICIPIO DE DOSQUEBRADAS · Cuantía: 2.018.692.012 COP
+     matched on: Plan
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10834747&isFromPublicArea=True&isModal=False
+
+ 65. REALIZAR LA INTERVENTORÍA TÉCNICA, ADMINISTRATIVA, FINANCIERA, CONTABLE, JURÍDICA Y AMBIENTAL A LOS ESTUDIOS Y DISEÑOS PARA LA CONSTRUCCIÓN Y MEJORAMIENTO DE PARQUES URBANOS FUNDADORES Y CENTENARIO
+     Fecha de presentación de ofertas: 29/09/2026 8:00 AM (11 días hábiles)
+     Entidad Estatal: MUNICIPIO DE TAURAMENA · Cuantía: 92.519.972 COP
+     matched on: Estudio
+     Nota: es una INTERVENTORÍA (supervisión) — categoría frontera para A2.
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10883960&isFromPublicArea=True&isModal=False
+
+ 66. ESTUDIOS Y DISEÑOS PARA LA CONSTRUCCIÓN Y MEJORAMIENTO DE PARQUES URBANOS FUNDADORES Y CENTENARIO EN EL MUNICIPIO DE TAURAMENA, CASANARE
+     Fecha de presentación de ofertas: 29/09/2026 8:00 AM (11 días hábiles)
+     Entidad Estatal: MUNICIPIO DE TAURAMENA · Cuantía: 215.772.185 COP
+     matched on: Estudio
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10883919&isFromPublicArea=True&isModal=False
+
+ 67. REALIZAR LOS ESTUDIOS Y DISEÑOS PARA LA CONSTRUCCIÓN Y REHABILITACIÓN DE LA RED VIAL DEL MUNICIPIO DE GUADUAS, DEPARTAMENTO DE CUNDINAMARCA
+     Fecha de presentación de ofertas: 29/09/2026 10:00 AM (11 días hábiles)
+     Entidad Estatal: ALCALDIA MUNICIPAL DE GUADUAS · Cuantía: 150.000.000 COP
+     matched on: Estudio
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10877456&isFromPublicArea=True&isModal=False
+
+ 68. ADQUISICIÓN MUNICIÓN NAVAL CALIBRE 76MML62 HE PD
+     Fecha de presentación de ofertas: 29/09/2026 3:00 PM (11 días hábiles)
+     Entidad Estatal: ARMADA NACIONAL BASE NAVAL No. 6 ARC BOGOTA · Cuantía: 7.514.500.200 COP
+     matched on: Estudio
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10398442&isFromPublicArea=True&isModal=False
+
+ 69. CONTRATAR LA FABRICACIÓN, SUMINISTRO, TRANSPORTE E INSTALACIÓN DE MOBILIARIO INSTITUCIONAL Y PUESTOS DE TRABAJO
+     Fecha de presentación de ofertas: 29/09/2026 10:00 AM (11 días hábiles)
+     Entidad Estatal: FISCALÍA GENERAL DE LA NACIÓN REGIONAL NOROCCIDENTAL · Cuantía: 454.111.555,9 COP
+     matched on: Transporte
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10881186&isFromPublicArea=True&isModal=False
+
+ 70. Adquirir la infraestructura tecnológica para garantizar la disponibilidad, seguridad y continuidad de los servicios tecnológicos de la Agencia Regional de Movilidad
+     Fecha de presentación de ofertas: 29/09/2026 11:59 PM (11 días hábiles)
+     Entidad Estatal: AGENCIA REGIONAL DE MOVILIDAD · Cuantía: 1.495.212.498 COP
+     matched on: Movilidad
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10884937&isFromPublicArea=True&isModal=False
+
+ 71. FORTALECIMIENTO DE LA CAPACIDAD EMPRENDEDORA DE PERSONAS EN SITUACIÓN DE VULNERABILIDAD EN LA ZONA RURAL Y URBANA DEL MUNICIPIO DE PLANETA RICA, CÓRDOBA
+     Fecha de presentación de ofertas: 30/09/2026 8:00 AM (12 días hábiles)
+     Entidad Estatal: MUNICIPIO DE PLANETA RICA CORDOBA · Cuantía: 99.565.912 COP
+     matched on: Plan
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10859978&isFromPublicArea=True&isModal=False
+
+ 72. CONSTRUCCIÓN FASE 1 DE LA PLANTA DE TRATAMIENTO DE AGUA POTABLE
+     Fecha de presentación de ofertas: 2/10/2026 12:00 PM (14 días hábiles)
+     Entidad Estatal: SERVICIO NACIONAL DE APRENDIZAJE SENA REGIONAL CORDOBA · Cuantía: 640.488.370 COP
+     matched on: Plan
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10884727&isFromPublicArea=True&isModal=False
+
+ 73. ESTUDIOS Y DISEÑOS PARA LA CONSTRUCCIÓN DEL COMANDO Y/O CENTRO OPERATIVO DE ESPECIALIDADES DE LA POLICIA EN EL MUNICIPIO DE GRANADA, META
+     Fecha de presentación de ofertas: 2/10/2026 9:00 AM (14 días hábiles)
+     Entidad Estatal: AGENCIA PARA LA INFRAESTRUCTURA DEL META · Cuantía: 666.160.000 COP
+     matched on: Estudio
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10884912&isFromPublicArea=True&isModal=False
+
+ 74. Implementar acciones definidas en el plan estratégico de la industria del entretenimiento en la Ciudad
+     Fecha de presentación de ofertas: 5/10/2026 10:00 AM (15 días hábiles)
+     Entidad Estatal: DISTRITO ESPECIAL DE CIENCIA TECNOLOGIA E INNOVACION DE MEDELLIN · Cuantía: 900.000.000 COP
+     matched on: Plan
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10883460&isFromPublicArea=True&isModal=False
+
+ 75. APOYO LOGÍSTICO Y SUMINISTRO DE BIENES NECESARIOS PARA DESARROLLAR LAS ACTIVIDADES INSTITUCIONALES ORIENTADAS AL CUMPLIMIENTO DE LAS METAS DEL PLAN DE DESARROLLO MUNICIPAL DE VILLETA
+     Fecha de presentación de ofertas: 5/10/2026 9:00 AM (15 días hábiles)
+     Entidad Estatal: ALCALDIA MUNICIPAL DE VILLETA · Cuantía: 924.910.146,9 COP
+     matched on: Plan
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10870363&isFromPublicArea=True&isModal=False
+
+ 76. CONTRATAR LA PRESTACIÓN DEL SERVICIO PARA LOS CURSOS DEL PLAN INSTITUCIONAL DE CAPACITACIÓN (PIC)
+     Fecha de presentación de ofertas: 5/10/2026 10:00 AM (15 días hábiles)
+     Entidad Estatal: INSTITUTO NACIONAL DE MEDICINA LEGAL Y CIENCIAS FORENSES · Cuantía: 769.632.971 COP
+     matched on: Plan
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10862128&isFromPublicArea=True&isModal=False
+
+ 77. MANTENIMIENTO PREVENTIVO Y CORRECTIVO, INCLUYENDO BOLSA DE REPUESTOS, PARA LA PARTIDA FIJA DE TRANSPORTES Y LOS EQUIPOS DE INGENIEROS DE COMBATE
+     Fecha de presentación de ofertas: 5/10/2026 11:00 AM (15 días hábiles)
+     Entidad Estatal: CENTRAL ADMINISTRATIVA ESPECIALIZADA INGENIEROS CENAC INGENIEROS · Cuantía: 308.435.104 COP
+     matched on: Transporte
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10876069&isFromPublicArea=True&isModal=False
+
+ 78. CARACTERIZAR LA MOVILIDAD DE LOS HOGARES Y PERSONAS PARA BOGOTÁ Y LOS MUNICIPIOS PRIORIZADOS POR LA SECRETARÍA DISTRITAL DE MOVILIDAD Y LA AGENCIA REGIONAL DE MOVILIDAD
+     Fecha de presentación de ofertas: 5/10/2026 10:00 AM (15 días hábiles)
+     Entidad Estatal: SECRETARÍA DISTRITAL DE MOVILIDAD · Cuantía: 5.821.637.860 COP
+     matched on: Movilidad
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10798361&isFromPublicArea=True&isModal=False
+
+ 79. MANTENIMIENTO PREVENTIVO Y CORRECTIVO DE LA INFRAESTRUCTURA Y PUESTA EN FUNCIONAMIENTO DE LOS EQUIPOS QUE CONFORMAN LA PLANTA DE TRATAMIENTO DE AGUA RESIDUAL (PTAR)
+     Fecha de presentación de ofertas: 6/10/2026 5:00 PM (16 días hábiles)
+     Entidad Estatal: ESCUELA DE CARABINEROS PROVINCIA DE VELEZ · Cuantía: 673.736.980 COP
+     matched on: Plan
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10876750&isFromPublicArea=True&isModal=False
+
+ 80. FORTALECIMIENTO DE LAS PLANTAS PROCESADORAS DE PANELA EN VILLETA, CUNDINAMARCA
+     Fecha de presentación de ofertas: 6/10/2026 9:00 AM (16 días hábiles)
+     Entidad Estatal: ALCALDIA MUNICIPAL DE VILLETA · Cuantía: 999.695.200 COP
+     matched on: Plan
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10870004&isFromPublicArea=True&isModal=False
+
+ 81. REALIZAR LA INTERVENTORÍA TÉCNICA, ADMINISTRATIVA, LEGAL Y FINANCIERA AL CONTRATO DE CONSULTORÍA QUE TIENE POR OBJETO CARACTERIZAR LA MOVILIDAD DE LOS HOGARES Y PERSONAS PARA BOGOTÁ
+     Fecha de presentación de ofertas: 7/10/2026 10:00 AM (17 días hábiles)
+     Entidad Estatal: SECRETARÍA DISTRITAL DE MOVILIDAD · Cuantía: 873.245.679 COP
+     matched on: Consultoría; Movilidad
+     Nota: es la INTERVENTORÍA del contrato nº 78 — categoría frontera para A2.
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10844059&isFromPublicArea=True&isModal=False
+
+ 82. PRESTACIÓN DE SERVICIOS CONSULTORÍA - CANASTA DE COSTOS
+     Fecha de presentación de ofertas: 7/10/2026 10:00 AM (17 días hábiles)
+     Entidad Estatal: TRANSMILENIO S.A. · Cuantía: 615.000.000 COP
+     matched on: Consultoría
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10834578&isFromPublicArea=True&isModal=False
+
+ 83. CONTRATAR EL PROVEEDOR PARA LA OPERACIÓN DEL SISTEMA DE CONTROL Y VIGILANCIA ESTABLECIDO POR LA SUPERINTENDENCIA DE TRANSPORTE PARA DICTAR CURSOS PEDAGÓGICOS POR INFRACCIONES DE TRÁNSITO
+     Fecha de presentación de ofertas: 7/10/2026 10:00 AM (17 días hábiles)
+     Entidad Estatal: SECRETARÍA DISTRITAL DE MOVILIDAD · Cuantía: 1.041.383.391 COP
+     matched on: Transporte
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10869554&isFromPublicArea=True&isModal=False
+
+ 84. ADQUIRIR, IMPLEMENTAR, ACTUALIZAR Y SOPORTAR SOLUCIONES DE TECNOLOGÍA Y SERVICIOS PARA CONTINUAR EL PROCESO DE RENOVACIÓN DE LA PLATAFORMA TECNOLÓGICA DE LA SECRETARÍA DISTRITAL DE MOVILIDAD
+     Fecha de presentación de ofertas: 7/10/2026 10:00 AM (17 días hábiles)
+     Entidad Estatal: SECRETARÍA DISTRITAL DE MOVILIDAD · Cuantía: 13.183.738.878 COP
+     matched on: Movilidad
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10874920&isFromPublicArea=True&isModal=False
+
+ 85. REALIZAR LOS ESTUDIOS Y DISEÑOS PARA LA CONSTRUCCIÓN Y/O ADECUACIÓN DE LOS ANDENES SOBRE LA AVENIDA CALLE 170, ENTRE LA AVENIDA BOYACÁ (CARRERA 72) Y LA CARRERA 54
+     Fecha de presentación de ofertas: 8/10/2026 10:00 AM (18 días hábiles)
+     Entidad Estatal: INSTITUTO DE DESARROLLO URBANO (IDU) · Cuantía: 4.528.504.453 COP
+     matched on: Estudio
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10790755&isFromPublicArea=True&isModal=False
+
+ 86. Realizar los estudios, diseños, suministro, instalación, legalización y puesta en funcionamiento de sistemas solares fotovoltaicos conectados a la red para los Palacios de Justicia de Armenia y Calarcá
+     Fecha de presentación de ofertas: 9/10/2026 5:00 PM (19 días hábiles)
+     Entidad Estatal: Rama Judicial – Dirección Seccional de Administración Judicial de Armenia · Cuantía: 925.393.891 COP
+     matched on: Estudio
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10650622&isFromPublicArea=True&isModal=False
+
+ 87. PRESTAR SERVICIOS TECNICOS, PROFESIONALES, ADMINISTRATIVOS Y LOGISTICOS PARA LA ADQUISICIÓN Y ENTREGA DE DISPOSITIVOS DE ASISTENCIA PERSONAL (DAP)
+     Fecha de presentación de ofertas: 13/10/2026 10:00 AM (21 días hábiles)
+     Entidad Estatal: ALCALDIA LOCAL DE SAN CRISTOBAL · Cuantía: 4.494.132.718 COP
+     matched on: Plan
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10844400&isFromPublicArea=True&isModal=False
+
+ 88. TRANSPORTE ESCOLAR 2026-II
+     Fecha de presentación de ofertas: 13/10/2026 6:00 PM (21 días hábiles)
+     Entidad Estatal: MUNICIPIO DE LA PLATA · Cuantía: 2.334.006.147,8 COP
+     matched on: Transporte
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10884626&isFromPublicArea=True&isModal=False
+
+ 89. Suministro de equipos y elementos audiovisuales para la Biblioteca Pública Piloto de Medellín y los proyectos a su cargo
+     Fecha de presentación de ofertas: 14/10/2026 4:00 PM (22 días hábiles)
+     Entidad Estatal: BIBLIOTECA PUBLICA PILOTO DE MEDELLIN PARA AMERICA LATINA · Cuantía: 191.145.000 COP
+     matched on: Proyectos
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10875373&isFromPublicArea=True&isModal=False
+
+ 90. Estudios, diseños, permisos, licencias y construcción de cubiertas en infraestructura educativa
+     Fecha de presentación de ofertas: 16/10/2026 9:00 AM (24 días hábiles)
+     Entidad Estatal: DISTRITO ESPECIAL DE CIENCIA TECNOLOGIA E INNOVACION DE MEDELLIN · Cuantía: 4.525.590.856 COP
+     matched on: Estudio
+     https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10881184&isFromPublicArea=True&isModal=False
+
+================================================================
+PARA REVISAR (6)
+
+A. SUMINISTRO DE ELEMENTOS PARA LA IMPLEMENTACIÓN DEL PLAN DE MANEJO SOCIAL, AMBIENTAL Y DE SEGURIDAD Y SALUD EN EL TRABAJO DEL PROYECTO DE CONSTRUCCIÓN DE VIVIENDA NUEVA RURAL
+   Fecha de presentación de ofertas: 23/09/2026 6:00 PM (7 días hábiles)
+   Entidad Estatal: Alcaldía municipio de Buriticá · Cuantía: 53.451.974 COP
+   matched on: Plan
+   Motivo: exclusión ambigua — "Salud" salta por "SEGURIDAD Y SALUD EN EL TRABAJO"
+   (prevención laboral), que no es el sector sanitario. Es el falso positivo documentado
+   en todos los portales españoles y también aquí: no se descarta.
+   https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10873527&isFromPublicArea=True&isModal=False
+
+B. CONSULTORIA PARA ACTUALIZACIÓN DEL PLAN MUNICIPAL DE GESTIÓN DEL RIESGO DE DESASTRES DEL MUNICIPIO DE COROZAL, DEPARTAMENTO DE SUCRE
+   Fecha de presentación de ofertas: 24/09/2026 11:00 AM (8 días hábiles)
+   Entidad Estatal: ALCALDIA MUNICIPAL DE COROZAL · Cuantía: 92.088.114,3 COP
+   matched on: Plan
+   Motivo: exclusión ambigua — "Gestión" forma parte del NOMBRE del plan ("Plan Municipal
+   de Gestión del Riesgo"). Es un estudio de planificación SOBRE gestión, que la propia
+   lista de exclusiones marca como la excepción que va a PARA REVISAR, no a descarte.
+   https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10874276&isFromPublicArea=True&isModal=False
+
+C. CONSULTORIA PARA REALIZAR LA ACTUALIZACIÓN DEL PLAN DE GESTIÓN INTEGRAL DE RESIDUOS SÓLIDOS (PGIRS) DEL MUNICIPIO DE GACHALÁ, CUNDINAMARCA
+   Fecha de presentación de ofertas: 24/09/2026 8:10 AM (8 días hábiles)
+   Entidad Estatal: Alcaldía Municipal de Gachalá · Cuantía: 150.000.000 COP
+   matched on: Plan
+   Motivo: exclusión ambigua — idéntico al anterior: "Gestión" está en el nombre del
+   instrumento de planificación (PGIRS), no describe un contrato de operación.
+   https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10861755&isFromPublicArea=True&isModal=False
+
+D. INTERVENTORIA TECNICA, ADMINISTRATIVA Y FINANCIERA AL CONTRATO DE ELABORACIÓN DE ESTUDIOS Y DISEÑOS COMPLEMENTARIOS Y EJECUCIÓN DE OBRAS DE OPTIMIZACIÓN DEL SISTEMA DE ACUEDUCTO DE LA PEDRERA
+   Fecha de presentación de ofertas: 24/09/2026 12:00 PM (8 días hábiles)
+   Entidad Estatal: GOBERNACION DEL AMAZONAS · Cuantía: 179.160.210 COP
+   matched on: Estudio
+   Motivo: exclusión ambigua — "Ejecución" describe el CONTRATO SUPERVISADO, no el objeto
+   de este contrato, que es una interventoría (supervisión). Categoría frontera que A2
+   debe enrutar a REVISAR, no un descarte automático.
+   https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10853349&isFromPublicArea=True&isModal=False
+
+E. REALIZAR LA INTERVENTORÍA ADMINISTRATIVA, TÉCNICA, FINANCIERA Y JURÍDICA DEL CONTRATO DE CONSULTORÍA CUYO OBJETO ES: REALIZAR LOS ESTUDIOS BÁSICOS DE GESTIÓN DEL RIESGO DE DESASTRES POR FENÓMENOS DE MOVIMIENTO
+   Fecha de presentación de ofertas: 25/09/2026 10:00 AM (9 días hábiles)
+   Entidad Estatal: GOBERNACION DEL QUINDIO ARMENIA · Cuantía: 233.568.743 COP
+   matched on: Estudio; Consultoría
+   Motivo: exclusión ambigua — "Gestión" pertenece a "gestión del riesgo de desastres",
+   que es el TEMA del estudio supervisado, no un contrato de operación. Además es
+   interventoría: categoría frontera.
+   https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10860938&isFromPublicArea=True&isModal=False
+
+F. OTORGAMIENTO DE UNA CONCESIÓN PARA QUE EL CONCESIONARIO, POR SU CUENTA Y RIESGO, LLEVE A CABO TODAS LAS ACTIVIDADES NECESARIAS PARA LA FINANCIACIÓN, ESTUDIOS Y DISEÑOS, GESTIÓN SOCIAL Y AMBIENTAL, TRÁMITES...
+   Fecha de presentación de ofertas: 15/04/2027 11:59 PM (153 días hábiles)
+   Entidad Estatal: EFR SAS · Cuantía: 10.998.014.000.000 COP
+   matched on: Estudio
+   Motivo: exclusión ambigua — "Gestión" aparece dentro de la ENUMERACIÓN de actividades
+   del concesionario ("Gestión Social y Ambiental"), no como objeto operativo del
+   contrato. No se descarta.
+   ATENCIÓN PARA A2: por lo que se lee en el listado, esto es una licitación para SER EL
+   CONCESIONARIO (financiar, diseñar y explotar por cuenta y riesgo propios), no para
+   asesorar a nadie. Es exactamente el caso que la regla "asesor, no principal" declara
+   no licitable a ningún precio. Se pasa completo para que A2 aplique esa regla y lo
+   documente; A1 no lo juzga. Cuantía enorme (≈10,998 billones COP) y plazo muy largo.
+   https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10619113&isFromPublicArea=True&isModal=False
+
+================================================================
+DESCARTADAS POR LA LISTA DE EXCLUSIÓN (17)
+
+Se listan para que el descarte sea visible y auditable, nunca silencioso.
+
+ 1. [22/09/2026] Sin documento — FONDO FINANCIERO DISTRITAL DE SALUD — Cotización servicio
+    de Mantenimiento Plantas Eléctricas — exclusión: Salud (entidad). ("Plan" por PLANTAS.)
+ 2. [22/09/2026] 860.809.768 COP — HOSPITAL CENTRAL DE LA POLICIA — Suministro de ayudas
+    protésicas auditivas — exclusión: Hospital (entidad). ("Plan" por IMPLANTES.)
+ 3. [22/09/2026] 0,01 COP — MUNICIPIO EL DONCELLO — Intermediario de seguros para asesoría
+    integral en gestión de riesgos — exclusión: Gestión.
+ 4. [22/09/2026] Sin documento — REGIONAL DE ASEGURAMIENTO EN SALUD No.7 — Transporte a
+    usuarios con movilidad reducida para asistencia a citas médicas — exclusión: Salud.
+ 5. [24/09/2026] 256.572.388 COP — ALCALDÍA MUNICIPAL COTA — Planeación, organización y
+    ejecución del plan de bienestar social e incentivos — exclusión: Ejecución.
+ 6. [24/09/2026] 136.704.024,12 COP — MUNICIPIO DE LA SALINA — Ejecución e implementación
+    del plan de intervenciones colectivas en salud pública — exclusión: Ejecución; Salud.
+ 7. [24/09/2026] 101.000.000 COP — ASOCIACION CABLE AEREO MANIZALES — Logística para la
+    ejecución del plan de bienestar de personal — exclusión: Ejecución.
+ 8. [24/09/2026] 410.000.000 COP — SECRETARIA DISTRITAL DEL HABITAT — Operación logística
+    para planeación, organización y ejecución de actividades — exclusión: Ejecución.
+ 9. [24/09/2026] 1.620.839.790 COP — GOBERNACION DEL AMAZONAS — Elaboración de estudios y
+    diseños complementarios Y EJECUCIÓN DE OBRAS del acueducto de La Pedrera — exclusión:
+    Ejecución (genuina: la ejecución de obra forma parte del objeto).
+10. [25/09/2026] 1.500.000.000 COP — DISTRITO DE BARRANQUILLA — Suministro de material de
+    obras civiles y eléctricas para la ejecución del plan de mantenimiento — exclusión:
+    Ejecución.
+11. [25/09/2026] 784.015.282 COP — GOBERNACION DEL CASANARE — Mantenimiento y mejoramiento
+    de la planta física de la Secretaría de Salud — exclusión: Salud.
+12. [25/09/2026] 150.000.000 COP — HOSPITAL MILITAR CENTRAL — Consultoría de verificación
+    diagnóstica de equipos de ventilación y extracción — exclusión: Hospital (entidad).
+13. [28/09/2026] 2.805.239.553 COP — ALCALDIA LOCAL DE USAQUEN — Operador logístico para
+    planeación, producción y ejecución de eventos — exclusión: Ejecución.
+14. [28/09/2026] 70.000.000 COP — MUNICIPIO DE LA CALERA — Operador logístico para la
+    ejecución de actividades del Plan Básico de Ordenamiento Territorial — exclusión:
+    Ejecución.
+15. [29/09/2026] 1.080.004.258 COP — GOBERNACION DEL AMAZONAS — Elaboración de estudios,
+    diseños Y EJECUCIÓN DE OBRAS — exclusión: Ejecución (genuina).
+16. [01/10/2026] 2.870.558.933 COP — ALCALDIA LOCAL DE SUMAPAZ — Operador logístico
+    integral para planeación y producción de eventos — exclusión: Ejecución.
+17. [01/10/2026] 489.884.190 COP — MUNICIPIO DE ABEJORRAL — Servicios logísticos para la
+    ejecución de actividades — exclusión: Ejecución.

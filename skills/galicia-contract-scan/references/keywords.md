@@ -26,7 +26,26 @@ projects). A tender only has to match one of them to be captured.
 - Energía
 - Transporte
 - Movilidad
-- Proyectos
+- Proyecto
+
+**Parking — added 2026-09-09.** Car-park concessions are revenue-generating
+transport infrastructure and squarely IIM's kind of work: demand and revenue
+modelling on a charged asset.
+
+- Aparcamiento
+- Estacionamiento
+- Parking
+
+Galician spellings for these are in the table below — `Aparcamento` and
+`Estacionamento` (no `i`), which the Spanish forms above would **not** catch,
+since matching is substring-based and `aparcamiento` is not a substring of
+`aparcamento`. Both spellings are needed.
+
+Expect noise, and let `PARA REVISAR` absorb it: most public-sector car-park
+notices are **operation, maintenance, cleaning or security** of an existing
+car park — out of scope — rather than a **concession, feasibility study or
+demand/revenue study**, which is in scope. The distinction is the object of the
+contract, not the presence of the word.
 
 **Galician spellings — match these too.** The portal's results are in
 Galician, not Spanish, so matching only the forms above will miss most real
@@ -42,14 +61,21 @@ hits:
 | Energía | Enerxía |
 | Transporte | Transporte |
 | Movilidad | Mobilidade |
-| Proyectos | Proxectos |
+| Proyecto | Proxecto |
+| Aparcamiento | Aparcamento |
+| Estacionamiento | Estacionamento |
+| Parking | Parking |
 
 Notes on behaviour worth knowing:
 
 - Matching is substring-based, so `Estudio`/`Estudo` also catches
-  `Estudios`/`Estudos`. Note the asymmetry: `Proyectos`/`Proxectos` will not
-  catch a description that only says `Proyecto`/`Proxecto`. If that starts
-  costing you tenders, shorten the entry to the singular form.
+  `Estudios`/`Estudos`, and — since 2026-08-19 — `Proyecto`/`Proxecto` (singular)
+  catches the plural `Proyectos`/`Proxectos` too, for free. This entry used to
+  be the plural form only, which missed any description using the singular
+  (confirmed live on 2026-08-19: expediente AXI-2026-0029, a road-design
+  contract, used "proxecto" and was silently missed for at least one prior
+  scan before this fix). Singular strictly dominates plural under
+  substring matching, so there's no coverage lost by making this change.
 - `Plan` is deliberately broad. It catches `Plan Director`, `Planificación`
   and `Plan de Movilidade`, and also noise like `Planta` and
   `imPLANtación`/`imPLANtación`. The exclusions and the `PARA REVISAR` section
@@ -75,6 +101,7 @@ keywords above.
 | Gestión | Xestión |
 | Hospital | Hospital |
 | Salud | Saúde |
+| Sanidad | Sanidade |
 
 Why each one is here — this matters, because the reasoning is what tells you
 when an exclusion is firing for the wrong reason:
@@ -88,3 +115,9 @@ when an exclusion is firing for the wrong reason:
 - **Hospital** / **Salud / Saúde** — the healthcare sector is outside the
   practice area. These frequently appear in the hiring entity rather than the
   description, which is why exclusions are checked against both fields.
+- **Sanidad / Sanidade** — added 2026-08-19. The institutional/adjectival form
+  used by health-service entities themselves (`Consellería de Sanidade`,
+  `SERGAS`) — distinct from `Salud`/`Saúde` and not caught by it. Confirmed
+  live: a SERGAS staff-transport contract matched on `Transporte` and slipped
+  past every existing exclusion because none of them literally match
+  "Sanidade" or "SERGAS".

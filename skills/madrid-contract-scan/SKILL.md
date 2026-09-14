@@ -151,6 +151,28 @@ instead of a silent drop:
 Put both kinds in a `PARA REVISAR` section at the end of the output rather than
 discarding them. Ten seconds of the user's eyes is cheap; a lost tender isn't.
 
+## Deadline floor — applies to this scan's output
+
+Per `agents/A1-tender-scout/CLAUDE.md` (rule set 2026-09-08), anything closing
+in **fewer than 5 working days** — counted Monday–Friday from the day after
+the run — and anything already expired is **excluded from the output**. A
+tender closing inside a working week cannot be turned into an offer in time.
+
+**Apply it upstream.** This portal takes the submission-date floor as a query
+parameter, so set `fin_presentacion` to **today + 5 working days** instead of
+harvesting everything and discarding afterwards — fewer rows fetched, same
+result. Confirm the resulting URL carries the shifted date before trusting the
+result set.
+
+Rules that apply in every case:
+
+- An entry with a **blank or missing closing date** is kept and flagged
+  (`sin fecha de cierre`). A missing date is not a short deadline — never drop
+  on missing data.
+- **Report the excluded count**, splitting under-floor from already-expired,
+  and state `matched` (what the keywords found) separately from `reported`
+  (what survived the floor). The gap must always be visible, never silent.
+
 ## Output
 
 Write a plain-text file named `licitaciones-madrid-YYYY-MM-DD.txt`. If no file

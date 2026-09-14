@@ -1,0 +1,132 @@
+LICITACIONES COMUNIDAD DE MADRID — 09/09/2026
+Tipo de contrato: Servicios | Fecha límite desde: 15/09/2026 (aplicado en la consulta: fin_presentacion=15-09-2026, tipo_contrato=5 — verificado en la URL de resultados)
+Palabras clave: Plan, Estudio, Consultoría, Asesoría, Asistencia Técnica, Apoyo Técnico, Energía, Transporte, Movilidad, Proyectos, Aparcamiento, Estacionamiento, Parking
+Exclusiones: Ejecución, Gestión, Hospital, Salud
+Escaneadas: 73 (total declarado por el portal: 73 — reconciliado) | Coincidencias por palabra clave: 20
+Suelo de plazo (5 días hábiles, fecha suelo 16/09/2026): 3 excluidas (3 por debajo del suelo, 0 vencidas)
+Tras el suelo: 17 | Descartadas por lista de exclusión: 5
+Resultados: 7 en alcance | 5 para revisar
+Aparcamiento/Estacionamiento/Parking: 0 coincidencias en este territorio
+================================================================
+
+EN ALCANCE (7) — ordenadas por fecha límite, la más próxima primero
+
+1. Servicios de asistencia técnica, sustitución de relés, y suministro de relés y equipos de protección, control y medida, en las subestaciones transformadoras adscritas al área de líneas eléctricas de Canal de Isabel II, S.A., M.P.
+   Fecha límite: 21/09/2026 (8 días hábiles)
+   Entidad Adjudicadora: Canal de Isabel II, S.A.
+   matched on: Asistencia Técnica
+   https://contratos-publicos.comunidad.madrid/contrato-publico/servicios-asistencia-tecnica-sustitucion-reles-suministro-reles-equipos-proteccion
+
+2. Transporte de las obras de la exposición "CIEN AÑOS DESPUÉS. Diálogos en la GENERACIÓN DEL 27", en la sala Alcalá 31
+   Fecha límite: 25/09/2026 (12 días hábiles)
+   Entidad Adjudicadora: Consejería de Cultura, Turismo y Deporte
+   matched on: Transporte
+   https://contratos-publicos.comunidad.madrid/contrato-publico/transporte-obras-exposicion-cien-anos-despues-dialogos-generacion-27-sala-alcala
+
+3. Servicios de arrendamiento de camiones cisterna de agua potable para consumo humano con conductor y servicios de arrendamiento de transporte discrecional de pasajeros en autocar con conductor
+   Fecha límite: 25/09/2026 (12 días hábiles)
+   Entidad Adjudicadora: Canal de Isabel II, S.A.
+   matched on: Transporte
+   https://contratos-publicos.comunidad.madrid/contrato-publico/servicios-arrendamiento-camiones-cisterna-agua-potable-consumo-humano-conductor
+
+4. Servicios de Asistencia Técnica para la elaboración del Plan de Transformación de la red de distribución de energía de Canal de Isabel II, S.A., M.P.
+   Fecha límite: 25/09/2026 (12 días hábiles)
+   Entidad Adjudicadora: Canal de Isabel II, S.A.
+   matched on: Plan, Asistencia Técnica, Energía
+   https://contratos-publicos.comunidad.madrid/contrato-publico/servicios-asistencia-tecnica-elaboracion-plan-transformacion-red-distribucion
+
+5. Servicios de asistencia técnica de fomento y apoyo a la innovación de Canal de Isabel II S.A. M.P.
+   Fecha límite: 25/09/2026 (12 días hábiles)
+   Entidad Adjudicadora: Canal de Isabel II, S.A.
+   matched on: Asistencia Técnica
+   https://contratos-publicos.comunidad.madrid/contrato-publico/servicios-asistencia-tecnica-fomento-apoyo-innovacion-canal-isabel-ii-sa-mp
+
+6. Servicio de transporte en autobús para los viajeros afectados por las suspensiones de servicio no programadas en las líneas 7B, 9B y 12 de Metro de Madrid
+   Fecha límite: 30/09/2026 (15 días hábiles)
+   Entidad Adjudicadora: Metro de Madrid, S.A.
+   matched on: Transporte
+   https://contratos-publicos.comunidad.madrid/contrato-publico/servicio-transporte-autobus-viajeros-afectados-suspensiones-servicio-no-6
+
+7. Contratación de servicios de urbanismo mediante concurso de proyectos con intervención de jurado para la obtención de propuestas urbanísticas de ordenación sostenible e innovadora de unos terrenos a incluir en el ámbito de actuación del Consorcio Urbanístico Leganés Norte, «Puerta de Madrid»
+   Fecha límite: 06/11/2026 (42 días hábiles)
+   Entidad Adjudicadora: Consorcio Urbanístico Leganés Norte
+   matched on: Proyectos
+   https://contratos-publicos.comunidad.madrid/contrato-publico/contratacion-servicios-urbanismo-concurso-proyectos-intervencion-jurado-obtencion
+
+================================================================
+PARA REVISAR (5)
+
+A. Servicios de asistencia técnica y coordinación de seguridad y salud para la supervisión y control del desarrollo de las obras del "proyecto de construcción para la adecuación al PNCA de la EDAR de la Poveda y redacción del proyecto y ejecución de las obras del tratamiento cuaternario de la EDAR la Poveda (T.M. Arganda del Rey)"
+   Fecha límite: 18/09/2026 (7 días hábiles)
+   Entidad Adjudicadora: Canal de Isabel II, S.A.
+   matched on: Asistencia Técnica
+   Motivo: exclusiones ambiguas — "Salud" aparece dentro de "seguridad y salud" (no es sector sanitario) y "Ejecución" aparece dentro del título del proyecto de obra al que se presta asistencia, no como objeto del contrato
+   https://contratos-publicos.comunidad.madrid/contrato-publico/servicios-asistencia-tecnica-coordinacion-seguridad-salud-supervision-control-27
+
+B. Servicios de dirección de obras y coordinación de seguridad y salud de las obras a ejecutar en cada uno de los 5 lotes incluidos en el contrato 89/2026 "Obras de mejora de redes de saneamiento gestionadas por Canal de Isabel II, S.A., M.P.- Plan Sanea 2"
+   Fecha límite: 09/10/2026 (22 días hábiles)
+   Entidad Adjudicadora: Canal de Isabel II, S.A.
+   matched on: Plan
+   Motivo: exclusiones ambiguas — "Salud" dentro de "seguridad y salud"; "Gestión" dentro de "gestionadas por", que describe quién gestiona la red, no el objeto del contrato
+   https://contratos-publicos.comunidad.madrid/contrato-publico/servicios-direccion-obras-coordinacion-seguridad-salud-obras-ejecutar-cada-5-lotes
+
+C. Contrato de dirección de obra, coordinación de seguridad y salud y asistencia técnica de las obras de construcción de la ampliación de la red de metro de madrid al barrio de Valdebebas. Tramos 1 y 2 (cuatro lotes)
+   Fecha límite: 15/10/2026 (26 días hábiles)
+   Entidad Adjudicadora: Consejería de Vivienda, Transportes e Infraestructuras
+   matched on: Asistencia Técnica
+   Motivo: exclusión ambigua — "Salud" dentro de "seguridad y salud", no sector sanitario
+   https://contratos-publicos.comunidad.madrid/contrato-publico/contrato-direccion-obra-coordinacion-seguridad-salud-asistencia-tecnica-obras
+
+D. Servicios de mantenimiento y verificación de equipos de medida en las instalaciones del ciclo integral del agua adscritas a las áreas de las subdirecciones de planificación recursos hídricos y abastecimiento y de depuración y medio ambiente de Canal de Isabel II, S.A., M.P.
+   Fecha límite: 05/10/2026 (18 días hábiles)
+   Entidad Adjudicadora: Canal de Isabel II, S.A.
+   matched on: Plan
+   Motivo: coincidencia espuria — "Plan" solo aparece como subcadena de "planificación", que forma parte del nombre de una subdirección, no del objeto del contrato
+   https://contratos-publicos.comunidad.madrid/contrato-publico/servicios-mantenimiento-verificacion-equipos-medida-instalaciones-ciclo-integral
+
+E. A/SER-020423-2026 Diseño gráfico y producción de elementos de comunicación del Consorcio Regional de Transportes Públicos Regulares de Madrid (2026-2028)
+   Fecha límite: 08/10/2026 (21 días hábiles)
+   Entidad Adjudicadora: Organismo Autónomo Consorcio Regional de Transportes Regulares de Madrid.
+   matched on: Transporte
+   Motivo: coincidencia espuria — "Transporte" aparece solo en el nombre del organismo contratante dentro del título; el objeto es diseño gráfico y comunicación
+   https://contratos-publicos.comunidad.madrid/contrato-publico/aser-020423-2026-diseno-grafico-produccion-elementos-comunicacion-consorcio
+
+================================================================
+EXCLUIDAS POR SUELO DE PLAZO (3) — 3 por debajo del suelo, 0 vencidas
+Suelo: 5 días hábiles contados de lunes a viernes desde el día siguiente al run (jueves 10/09/2026 = día 1); fecha suelo 16/09/2026.
+
+  · Servicio de soporte técnico para el desarrollo de recopilación y tratamiento de datos en la plantilla de Metro de Madrid
+    Metro de Madrid, S.A. · fecha límite 15/09/2026 (4 días hábiles) · matched on: Plan
+
+  · Desarrollo, implantación y mantenimiento de una plataforma digital de traspaso y relevo de negocios en la Comunidad de Madrid
+    Consejería de Economía, Hacienda y Empleo · fecha límite 15/09/2026 (4 días hábiles) · matched on: Plan
+
+  · SG-5/2026 Apoyo técnico para la supervisión de la viabilidad de los itinerarios y las paradas de la red de autobuses del Consorcio Regional de Transportes de Madrid
+    Organismo Autónomo Consorcio Regional de Transportes Regulares de Madrid. · fecha límite 15/09/2026 (4 días hábiles) · matched on: Apoyo Técnico, Transporte
+
+================================================================
+DESCARTADAS POR LISTA DE EXCLUSIÓN (5)
+Se listan para que ninguna retirada sea silenciosa. El término que disparó la exclusión describe la naturaleza del contrato o de la entidad.
+
+  · Contrato de servicios para la redacción del proyecto de ejecución para la integración del Bloque Quirúrgico en la planta 1ª del Hospital Universitario Ramón y Cajal
+    Hospital Universitario Ramón y Cajal · 21/09/2026 · exclusión: Ejecución, Hospital
+
+  · Servicios de transporte y gestión de residuos peligrosos producidos en las instalaciones de Canal de Isabel II, S.A., M.P.
+    Canal de Isabel II, S.A. · 21/09/2026 · exclusión: Gestión
+
+  · Servicio de conductores con vehículo para traslado de personal, correo y transporte de muestras del Hospital Central de la Cruz Roja.
+    Hospital Central de la Cruz Roja San José y Santa Adela · 17/09/2026 · exclusión: Hospital
+
+  · Servicios de gestión indirecta de la planta de secado térmico con cogeneración sur
+    Canal de Isabel II, S.A. · 18/09/2026 · exclusión: Gestión
+
+  · Servicio integral de transporte y distribución de material fungible de almacén, enseres, paquetería, muestras biológicas, metadona hidrocloruro y bupernorfina, para el Hospital Universitario Infanta Leonor
+    Hospital Universitario Infanta Leonor · 21/09/2026 · exclusión: Hospital
+
+================================================================
+NOTAS DE ESTE RUN
+· Suelo de plazo aplicado aguas arriba mediante el parámetro fin_presentacion=15-09-2026; verificado en la URL de resultados junto con tipo_contrato=5.
+· Las 73 filas recolectadas coinciden exactamente con el total declarado por el portal (73). Todas las filas traen Tipo de contrato = Servicios y ninguna carece de fecha límite, así que no hay entradas "sin fecha de cierre" en Madrid este run.
+· Madrid no expone importe en el listado, por lo que no se reporta valor estimado.
+· Las tres palabras clave de aparcamiento añadidas el 09/09/2026 no produjeron ninguna coincidencia en Madrid.
+· Cinco enlaces verificados con HTTP 200 antes de escribir el archivo.

@@ -1,0 +1,517 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bid / No-Bid · 09/09/2026 · IIM</title>
+<style>
+  :root{
+    --ink:#1a1a1a; --mut:#5c5c5c; --line:#d8d8d8; --bg:#ffffff; --panel:#f6f7f8;
+    --prio:#0b6b3a; --rev:#8a5a00; --baja:#4a5b73; --desc:#6b6b6b;
+    --drop:#8a1c1c; --link:#1a3c6e;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;padding:0;background:var(--bg);color:var(--ink);
+       font:15px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;}
+  .wrap{max-width:960px;margin:0 auto;padding:24px 18px 64px;}
+  h1{font-size:22px;margin:0 0 4px;letter-spacing:-.01em}
+  .sub{color:var(--mut);font-size:13px;margin:0 0 26px}
+  h2{font-size:17px;margin:34px 0 10px;padding-bottom:6px;border-bottom:2px solid var(--line)}
+  h3{font-size:14px;margin:22px 0 8px;color:var(--mut);text-transform:uppercase;letter-spacing:.06em}
+  p{margin:8px 0}
+  .note{background:var(--panel);border-left:3px solid var(--line);padding:12px 14px;font-size:13.5px;margin:14px 0}
+  .tablewrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:12px 0}
+  table{border-collapse:collapse;width:100%;font-size:13.5px;min-width:460px}
+  th,td{text-align:left;padding:7px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+  th{background:var(--panel);font-weight:600;white-space:nowrap}
+  td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+  .card{border:1px solid var(--line);border-left-width:5px;border-radius:3px;
+        padding:12px 14px;margin:12px 0;background:var(--bg)}
+  .card.prio{border-left-color:var(--prio)}
+  .card.rev{border-left-color:var(--rev)}
+  .card.baja{border-left-color:var(--baja)}
+  .card.desc{border-left-color:var(--desc)}
+  .card.dropc{border-left-color:var(--drop)}
+  .score{font-weight:700;font-variant-numeric:tabular-nums}
+  .band{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.08em;
+        text-transform:uppercase;padding:2px 7px;border:1px solid currentColor;border-radius:2px;margin-left:8px}
+  .band.prio{color:var(--prio)} .band.rev{color:var(--rev)}
+  .band.baja{color:var(--baja)} .band.desc{color:var(--desc)}
+  .ttl{font-weight:600;margin:6px 0 4px;font-size:14.5px}
+  .ttl a{color:var(--link);text-decoration:underline}
+  .meta{color:var(--mut);font-size:12.5px;margin:2px 0}
+  .subs{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+        font-size:12px;background:var(--panel);padding:6px 8px;border-radius:2px;margin:7px 0;
+        overflow-x:auto;white-space:nowrap}
+  .renorm{color:var(--rev);font-size:12px;font-style:italic;margin:3px 0}
+  .why{margin:6px 0 2px;font-size:13.5px}
+  .chg{margin:2px 0;font-size:13px;color:var(--mut)}
+  ul.tight{margin:6px 0 6px 18px;padding:0}
+  ul.tight li{margin:4px 0;font-size:13.5px}
+  .warn{border-left-color:var(--drop);background:#fdf3f3}
+  footer{margin-top:44px;padding-top:14px;border-top:1px solid var(--line);
+         color:var(--mut);font-size:12.5px}
+  code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12.5px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<h1>Bid / No-Bid — Infrastructure in Motion</h1>
+<p class="sub">Ejecución del 09/09/2026 · A2 · Router</p>
+
+<h2>Resumen</h2>
+
+<div class="tablewrap">
+<table>
+  <thead><tr><th>Bucket</th><th class="n">N</th><th>Nota</th></tr></thead>
+  <tbody>
+    <tr><td>Leídas (reportadas por A1)</td><td class="n">185</td><td>Madrid 12 · Galicia 10 · Andalucía 11 · Chile 32 · Colombia 120</td></tr>
+    <tr><td>Puntuadas</td><td class="n">20</td><td>Todas se reportan, cualquiera sea su banda</td></tr>
+    <tr><td>REVISAR — supervisión de obra</td><td class="n">17</td><td>Categoría sin resolver por el propietario</td></tr>
+    <tr><td>REVISAR — concesión de operación</td><td class="n">13</td><td>IIM sería el concesionario, no el asesor</td></tr>
+    <tr><td>No evaluables desde el listado</td><td class="n">2</td><td>Objeto indeterminable sin abrir el expediente</td></tr>
+    <tr><td>Descartadas — no-bid automático</td><td class="n">133</td><td>Mantenimiento/operación, obra, o sector no infraestructura</td></tr>
+    <tr><td><strong>20 + 17 + 13 + 2 + 133</strong></td><td class="n"><strong>185</strong></td><td>Cuadra con las 185 leídas</td></tr>
+  </tbody>
+</table>
+</div>
+
+<h3>Puntuadas por banda</h3>
+<div class="tablewrap">
+<table>
+  <thead><tr><th>Banda</th><th>Umbral</th><th class="n">N</th></tr></thead>
+  <tbody>
+    <tr><td>Prioritaria</td><td>75 +</td><td class="n">6</td></tr>
+    <tr><td>Revisar</td><td>60 – 74</td><td class="n">7</td></tr>
+    <tr><td>Baja</td><td>40 – 59</td><td class="n">6</td></tr>
+    <tr><td>Descartable</td><td>&lt; 40</td><td class="n">1</td></tr>
+    <tr><td><strong>Total puntuadas</strong></td><td></td><td class="n"><strong>20</strong></td></tr>
+  </tbody>
+</table>
+</div>
+
+<h2>Nota de método</h2>
+<p>Cada oportunidad se puntúa de 0 a 3 en los siete criterios ponderados (ver
+<em>Ponderaciones usadas</em>, al final). <strong>Cuando el listado de A1 no permite
+conocer un criterio se marca <code>U</code>, se retira su peso del denominador y la
+puntuación se renormaliza a 100</strong> — nunca se puntúa 0 por falta de dato, porque eso
+penalizaría a la oportunidad por un hueco de la fuente y no por una debilidad real.
+Solvencia y riesgo de incumbente son <code>U</code> en <strong>todas</strong> las
+oportunidades: viven en los pliegos, no en el listado. Madrid no publica importe, así que
+también renormaliza en Valor; Galicia no publica plazo (excepción documentada de A1), así
+que renormaliza en Plazo.</p>
+<p><strong>A2 ordena y preselecciona; la decisión de licitar es de una persona.</strong> Nada
+se ha suprimido en silencio: los cuatro buckets de abajo están completos y cuadran.</p>
+
+<div class="note"><strong>Regla asesor-no-principal.</strong> IIM vende asesoría
+<em>sobre</em> activos; no los opera, construye ni posee. Una licitación para <em>ser</em>
+el concesionario u operador <strong>no es licitable a ninguna puntuación</strong> — no
+puntúa mal, simplemente IIM no puede presentarse. Esas 13 van a REVISAR con su motivo, no
+puntuadas. La palabra <code>concesión</code> aparece en ambos lados de la línea:
+<em>«Asesoría para la licitación de la concesión…»</em> es trabajo núcleo;
+<em>«Concesión Servicio de Estacionamientos Regulados…»</em> es una licitación para
+convertirse en el operador.</div>
+
+<h2>Puntuadas (20)</h2>
+
+<h3>Prioritaria — 75 y más (6)</h3>
+
+<div class="card prio">
+  <span class="score">82/100</span><span class="band prio">Prioritaria</span>
+  <div class="ttl"><a href="https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2216-21-O126" target="_blank" rel="noopener">Estudio integral concesión conexión Puente Industrial – Ruta Interportuaria</a></div>
+  <p class="meta">MOP — Dirección General de Concesiones · Chile · cierre 19/11/2026 (51 días hábiles) · importe no público</p>
+  <div class="subs">Fit 3/3 · Geo 1/3 · Valor U · Solvencia U · Incumbente U · Plazo 3/3 · Estratégico 3/3</div>
+  <p class="renorm">(renorm: Valor, Solvencia, Incumbente — puntuación sobre 4 criterios, 55 de peso)</p>
+  <p class="why"><strong>Why:</strong> Fit 3/3 — define la factibilidad de licitar una ruta en concesión y sus estudios base incluyen explícitamente Demanda y Costos de Operación, que es exactamente el núcleo de IIM; el cliente es la propia Dirección General de Concesiones.</p>
+  <p class="chg"><strong>Would change if:</strong> se conociera el importe — es el único criterio con dato disponible en pliegos que hoy renormaliza.</p>
+</div>
+
+<div class="card prio">
+  <span class="score">82/100</span><span class="band prio">Prioritaria</span>
+  <div class="ttl"><a href="https://contratos-publicos.comunidad.madrid/contrato-publico/servicios-asistencia-tecnica-elaboracion-plan-transformacion-red-distribucion" target="_blank" rel="noopener">Servicios de Asistencia Técnica para la elaboración del Plan de Transformación de la red de distribución de energía de Canal de Isabel II</a></div>
+  <p class="meta">Canal de Isabel II, S.A. · Madrid · cierre 25/09/2026 (12 días hábiles) · el portal no publica importe</p>
+  <div class="subs">Fit 3/3 · Geo 2/3 · Valor U · Solvencia U · Incumbente U · Plazo 2/3 · Estratégico 2/3</div>
+  <p class="renorm">(renorm: Valor, Solvencia, Incumbente — puntuación sobre 4 criterios, 55 de peso)</p>
+  <p class="why"><strong>Why:</strong> Fit 3/3 — asesoría sobre la planificación de un activo de energía, en España; el 3 se apoya en la clase de activo y en que el entregable es un plan, no una obra ni un mantenimiento.</p>
+  <p class="chg"><strong>Would change if:</strong> Madrid publicase importe — hoy es estructuralmente <code>U</code> en todo el territorio.</p>
+</div>
+
+<div class="card prio">
+  <span class="score">81/100</span><span class="band prio">Prioritaria</span>
+  <div class="ttl"><a href="https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10798361&amp;isFromPublicArea=True&amp;isModal=False" target="_blank" rel="noopener">Caracterizar la movilidad de los hogares y personas para Bogotá y los municipios priorizados</a></div>
+  <p class="meta">Secretaría Distrital de Movilidad · Colombia · cierre 05/10/2026 (18 días hábiles) · 5.821.637.860 COP ≈ 1,35 M€</p>
+  <div class="subs">Fit 3/3 · Geo 1/3 · Valor 3/3 · Solvencia U · Incumbente U · Plazo 2/3 · Estratégico 3/3</div>
+  <p class="renorm">(renorm: Solvencia, Incumbente — puntuación sobre 5 criterios, 70 de peso)</p>
+  <p class="why"><strong>Why:</strong> Fit 3/3 — una encuesta de movilidad domiciliaria es modelización de demanda en el sentido literal, el mayor importe del escaneo y un cliente de peso que IIM no tiene.</p>
+  <p class="chg"><strong>Would change if:</strong> IIM tuviera referencia previa en Colombia — Geo 1/3 es lo único que lo separa de una puntuación muy alta.</p>
+</div>
+
+<div class="card prio">
+  <span class="score">81/100</span><span class="band prio">Prioritaria</span>
+  <div class="ttl"><a href="https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10798356&amp;isFromPublicArea=True&amp;isModal=False" target="_blank" rel="noopener">Prefactibilidad del sistema de transporte masivo entre el Valle de Aburrá y el Valle de San Nicolás</a></div>
+  <p class="meta">Departamento de Antioquia · Colombia · cierre 23/09/2026 (10 días hábiles) · 2.788.162.471 COP ≈ 648 k€</p>
+  <div class="subs">Fit 3/3 · Geo 1/3 · Valor 3/3 · Solvencia U · Incumbente U · Plazo 2/3 · Estratégico 3/3</div>
+  <p class="renorm">(renorm: Solvencia, Incumbente — puntuación sobre 5 criterios, 70 de peso)</p>
+  <p class="why"><strong>Why:</strong> Fit 3/3 — prefactibilidad de un sistema de transporte masivo: estudio de viabilidad sobre activo de transporte, con demanda implícita en el alcance.</p>
+  <p class="chg"><strong>Would change if:</strong> el plazo fuera más holgado — 10 días hábiles deja poco margen de preparación.</p>
+</div>
+
+<div class="card prio">
+  <span class="score">81/100</span><span class="band prio">Prioritaria</span>
+  <div class="ttl"><a href="https://www.contratosdegalicia.gal/licitacion?OP=50&amp;N=829048&amp;lang=es" target="_blank" rel="noopener">Asistencia técnica para la redacción de proyectos de mejora de la eficiencia energética en las estaciones de autobuses de la Xunta de Galicia</a></div>
+  <p class="meta">Consellería de Presidencia, Xustiza e Deportes · Galicia · <strong>el listado no publica plazo</strong> (publicada 02-09-2026) · 187.720,86 €</p>
+  <div class="subs">Fit 3/3 · Geo 2/3 · Valor 2/3 · Solvencia U · Incumbente U · Plazo U · Estratégico 2/3</div>
+  <p class="renorm">(renorm: Solvencia, Incumbente, Plazo — puntuación sobre 4 criterios, 60 de peso)</p>
+  <p class="why"><strong>Why:</strong> Fit 3/3 — asesoría sobre eficiencia energética en infraestructura de transporte, en España. <strong>Cautela:</strong> el 81 se apoya en solo cuatro criterios; al retirar Plazo desaparece un criterio en el que probablemente no habría sacado 3, así que esta cifra no es comparable sin más con las de Madrid o Colombia.</p>
+  <p class="chg"><strong>Would change if:</strong> se consultara el plazo real en el enlace — el listado de Galicia no lo expone y es el único territorio así.</p>
+</div>
+
+<div class="card prio">
+  <span class="score">79/100</span><span class="band prio">Prioritaria</span>
+  <div class="ttl"><a href="https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10834578&amp;isFromPublicArea=True&amp;isModal=False" target="_blank" rel="noopener">Prestación de servicios consultoría — canasta de costos</a></div>
+  <p class="meta">TRANSMILENIO S.A. · Colombia · cierre 07/10/2026 (20 días hábiles) · 615.000.000 COP ≈ 143 k€</p>
+  <div class="subs">Fit 3/3 · Geo 1/3 · Valor 2/3 · Solvencia U · Incumbente U · Plazo 3/3 · Estratégico 3/3</div>
+  <p class="renorm">(renorm: Solvencia, Incumbente — puntuación sobre 5 criterios, 70 de peso)</p>
+  <p class="why"><strong>Why:</strong> Fit 3/3 — una canasta de costos es la estructura de costes que sostiene la tarifa de un BRT: estimación de ingresos aplicada, con el operador de transporte masivo de Bogotá como cliente.</p>
+  <p class="chg"><strong>Would change if:</strong> el importe subiera de banda — es lo único que lo mantiene por debajo de los 82.</p>
+</div>
+
+<h3>Revisar — 60 a 74 (7)</h3>
+
+<div class="card rev">
+  <span class="score">74/100</span><span class="band rev">Revisar</span>
+  <div class="ttl"><a href="https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc-front-publico/perfiles-licitaciones/detalle-licitacion?idExpediente=981810" target="_blank" rel="noopener">Actuación A05. Piloto de transporte eléctrico autónomo o sistema de movilidad inteligente de Sevilla TechPark</a></div>
+  <p class="meta">Parque Científico y Tecnológico Cartuja, S.A. · Andalucía · cierre 28/09/2026 (13 días hábiles) · 3.024.793,39 €</p>
+  <div class="subs">Fit 2/3 · Geo 2/3 · Valor 3/3 · Solvencia U · Incumbente U · Plazo 2/3 · Estratégico 2/3</div>
+  <p class="renorm">(renorm: Solvencia, Incumbente — puntuación sobre 5 criterios, 70 de peso)</p>
+  <p class="why"><strong>Why:</strong> techo en Fit 2/3 — es movilidad y el importe es alto, pero el objeto parece el despliegue de un piloto (sistema) más que un estudio o un modelo, y eso es implantación, no asesoría.</p>
+  <p class="chg"><strong>Would change if:</strong> los pliegos mostraran que el alcance es el diseño y la evaluación del piloto y no su suministro — pasaría a Fit 3.</p>
+</div>
+
+<div class="card rev">
+  <span class="score">73/100</span><span class="band rev">Revisar</span>
+  <div class="ttl"><a href="https://contratos-publicos.comunidad.madrid/contrato-publico/contratacion-servicios-urbanismo-concurso-proyectos-intervencion-jurado-obtencion" target="_blank" rel="noopener">Servicios de urbanismo mediante concurso de proyectos para propuestas de ordenación del Consorcio Urbanístico Leganés Norte, «Puerta de Madrid»</a></div>
+  <p class="meta">Consorcio Urbanístico Leganés Norte · Madrid · cierre 06/11/2026 (42 días hábiles) · el portal no publica importe</p>
+  <div class="subs">Fit 2/3 · Geo 2/3 · Valor U · Solvencia U · Incumbente U · Plazo 3/3 · Estratégico 2/3</div>
+  <p class="renorm">(renorm: Valor, Solvencia, Incumbente — puntuación sobre 4 criterios, 55 de peso)</p>
+  <p class="why"><strong>Why:</strong> Plazo 3/3 y 42 días hábiles de margen, pero Fit 2/3: es planeamiento urbanístico por concurso, un entregable de estudio sobre otra clase de infraestructura, no autopista ni energía.</p>
+  <p class="chg"><strong>Would change if:</strong> el alcance incluyera movilidad o demanda del ámbito — sería Fit 3.</p>
+</div>
+
+<div class="card rev">
+  <span class="score">71/100</span><span class="band rev">Revisar</span>
+  <div class="ttl"><a href="https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10790755&amp;isFromPublicArea=True&amp;isModal=False" target="_blank" rel="noopener">Estudios y diseños para la construcción y/o adecuación de los andenes sobre la Avenida Calle 170</a></div>
+  <p class="meta">Instituto de Desarrollo Urbano (IDU) · Colombia · cierre 08/10/2026 (21 días hábiles) · 4.528.504.453 COP ≈ 1,05 M€</p>
+  <div class="subs">Fit 2/3 · Geo 1/3 · Valor 3/3 · Solvencia U · Incumbente U · Plazo 3/3 · Estratégico 2/3</div>
+  <p class="renorm">(renorm: Solvencia, Incumbente — puntuación sobre 5 criterios, 70 de peso)</p>
+  <p class="why"><strong>Why:</strong> Valor 3/3 y Plazo 3/3, pero Fit 2/3 — estudio y diseño de infraestructura vial urbana: entregable de estudio, sin componente de tráfico ni de ingresos.</p>
+  <p class="chg"><strong>Would change if:</strong> el alcance incluyera aforos o modelización de tráfico del corredor.</p>
+</div>
+
+<div class="card rev">
+  <span class="score">69/100</span><span class="band rev">Revisar</span>
+  <div class="ttl"><a href="https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10670552&amp;isFromPublicArea=True&amp;isModal=False" target="_blank" rel="noopener">Consultoría para evaluar el potencial del recurso geotérmico de baja temperatura para uso directo</a></div>
+  <p class="meta">Agencia Nacional de Hidrocarburos · Colombia · cierre 28/09/2026 (13 días hábiles) · 7.554.515.565 COP ≈ 1,76 M€</p>
+  <div class="subs">Fit 2/3 · Geo 1/3 · Valor 3/3 · Solvencia U · Incumbente U · Plazo 2/3 · Estratégico 3/3</div>
+  <p class="renorm">(renorm: Solvencia, Incumbente — puntuación sobre 5 criterios, 70 de peso)</p>
+  <p class="why"><strong>Why:</strong> el mayor importe del escaneo y una agencia nacional de energía, pero Fit 2/3: es evaluación de recurso geotérmico, asesoría energética de carácter geológico-técnico más que de ingresos o equity.</p>
+  <p class="chg"><strong>Would change if:</strong> el alcance pidiera evaluación económica o de ingresos del recurso, no solo su potencial físico.</p>
+</div>
+
+<div class="card rev">
+  <span class="score">69/100</span><span class="band rev">Revisar</span>
+  <div class="ttl"><a href="https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10666875&amp;isFromPublicArea=True&amp;isModal=False" target="_blank" rel="noopener">Consultoría especializada para la hoja de ruta nacional de los usos directos del calor geotérmico</a></div>
+  <p class="meta">Agencia Nacional de Hidrocarburos · Colombia · cierre 28/09/2026 (13 días hábiles) · 7.554.515.565 COP ≈ 1,76 M€</p>
+  <div class="subs">Fit 2/3 · Geo 1/3 · Valor 3/3 · Solvencia U · Incumbente U · Plazo 2/3 · Estratégico 3/3</div>
+  <p class="renorm">(renorm: Solvencia, Incumbente — puntuación sobre 5 criterios, 70 de peso)</p>
+  <p class="why"><strong>Why:</strong> idéntico encaje y ponderación que el anterior — hoja de ruta sectorial de energía: asesoría estratégica sobre un activo energético, pero sin componente de demanda ni de ingresos.</p>
+  <p class="chg"><strong>Would change if:</strong> se presentara conjuntamente con el anterior — mismo cliente, mismo importe y mismo cierre, así que una sola movilización cubriría ambos.</p>
+</div>
+
+<div class="card rev">
+  <span class="score">67/100</span><span class="band rev">Revisar</span>
+  <div class="ttl"><a href="https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10857146&amp;isFromPublicArea=True&amp;isModal=False" target="_blank" rel="noopener">Consultoría para el estudio de viabilidad de las Zonas de Estacionamiento Regulado Transitorio (ZERT) en Bucaramanga</a></div>
+  <p class="meta">Dirección de Tránsito de Bucaramanga · Colombia · cierre 18/09/2026 (7 días hábiles) · 791.016.013 COP ≈ 184 k€</p>
+  <div class="subs">Fit 3/3 · Geo 1/3 · Valor 2/3 · Solvencia U · Incumbente U · Plazo 1/3 · Estratégico 2/3</div>
+  <p class="renorm">(renorm: Solvencia, Incumbente — puntuación sobre 5 criterios, 70 de peso)</p>
+  <p class="why"><strong>Why:</strong> Fit 3/3 — estudio de viabilidad de aparcamiento regulado: es el <strong>único mandato de asesoría sobre aparcamiento de los cinco territorios</strong>, frente a las doce concesiones de operación que las mismas palabras clave trajeron. Lo frena Plazo 1/3: solo 7 días hábiles.</p>
+  <p class="chg"><strong>Would change if:</strong> hubiera más plazo — con 20 días hábiles pasaría de 67 a cerca de 79.</p>
+</div>
+
+<div class="card rev">
+  <span class="score">67/100</span><span class="band rev">Revisar</span>
+  <div class="ttl"><a href="https://contratos-publicos.comunidad.madrid/contrato-publico/servicios-asistencia-tecnica-fomento-apoyo-innovacion-canal-isabel-ii-sa-mp" target="_blank" rel="noopener">Servicios de asistencia técnica de fomento y apoyo a la innovación de Canal de Isabel II</a></div>
+  <p class="meta">Canal de Isabel II, S.A. · Madrid · cierre 25/09/2026 (12 días hábiles) · el portal no publica importe</p>
+  <div class="subs">Fit 2/3 · Geo 2/3 · Valor U · Solvencia U · Incumbente U · Plazo 2/3 · Estratégico 2/3</div>
+  <p class="renorm">(renorm: Valor, Solvencia, Incumbente — puntuación sobre 4 criterios, 55 de peso)</p>
+  <p class="why"><strong>Why:</strong> techo en Fit 2/3 — asesoría real y en España, pero sobre innovación en una utility de agua: ni autopista ni energía, ni tráfico ni ingresos.</p>
+  <p class="chg"><strong>Would change if:</strong> el alcance tocara la red de energía de la propia entidad, como sí hace el Plan de Transformación puntuado arriba con 82.</p>
+</div>
+
+<h3>Baja — 40 a 59 (6)</h3>
+
+<div class="card baja">
+  <span class="score">55/100</span><span class="band baja">Baja</span>
+  <div class="ttl"><a href="https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10756218&amp;isFromPublicArea=True&amp;isModal=False" target="_blank" rel="noopener">Solicitud de información a proveedores para los estudios del corredor geotécnico en la vía Sogamoso – El Crucero – Aguazul</a></div>
+  <p class="meta">INVIAS · Colombia · cierre 16/09/2026 (5 días hábiles) · importe no publicado</p>
+  <div class="subs">Fit 2/3 · Geo 1/3 · Valor U · Solvencia U · Incumbente U · Plazo 1/3 · Estratégico 3/3</div>
+  <p class="renorm">(renorm: Valor, Solvencia, Incumbente — puntuación sobre 4 criterios, 55 de peso)</p>
+  <p class="why"><strong>Why:</strong> Estratégico 3/3 — INVIAS es la agencia nacional de vías, cliente que IIM no tiene; pero es una solicitud de información a proveedores, no un contrato, y el plazo es de 5 días hábiles.</p>
+  <p class="chg"><strong>Would change if:</strong> se tratara como puerta de entrada a INVIAS y no como oportunidad de facturación — el valor está en el acceso al cliente.</p>
+</div>
+
+<div class="card baja">
+  <span class="score">45/100</span><span class="band baja">Baja</span>
+  <div class="ttl"><a href="https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10843686&amp;isFromPublicArea=True&amp;isModal=False" target="_blank" rel="noopener">Consultoría para la elaboración de estudios y diseños hidrológicos, hidráulicos y estructurales del río Magdalena</a></div>
+  <p class="meta">Alcaldía Municipal de Guaduas · Colombia · cierre 16/09/2026 (5 días hábiles) · 319.999.746 COP ≈ 74 k€</p>
+  <div class="subs">Fit 2/3 · Geo 1/3 · Valor 1/3 · Solvencia U · Incumbente U · Plazo 1/3 · Estratégico 1/3</div>
+  <p class="renorm">(renorm: Solvencia, Incumbente — puntuación sobre 5 criterios, 70 de peso)</p>
+  <p class="why"><strong>Why:</strong> es consultoría de estudios, pero hidrológica y municipal: Fit 2/3, importe bajo y 5 días hábiles de plazo.</p>
+  <p class="chg"><strong>Would change if:</strong> nada realista en este ciclo — el plazo lo hace inviable de facto.</p>
+</div>
+
+<div class="card baja">
+  <span class="score">45/100</span><span class="band baja">Baja</span>
+  <div class="ttl"><a href="https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10809759&amp;isFromPublicArea=True&amp;isModal=False" target="_blank" rel="noopener">Estudio de factibilidad técnica asociado a la mitigación de riesgos para la construcción de línea de conducción de agua en La Cadica</a></div>
+  <p class="meta">Santiago de Cali — UAE Servicios Públicos · Colombia · cierre 21/09/2026 (8 días hábiles) · 275.221.835 COP ≈ 64 k€</p>
+  <div class="subs">Fit 2/3 · Geo 1/3 · Valor 1/3 · Solvencia U · Incumbente U · Plazo 1/3 · Estratégico 1/3</div>
+  <p class="renorm">(renorm: Solvencia, Incumbente — puntuación sobre 5 criterios, 70 de peso)</p>
+  <p class="why"><strong>Why:</strong> estudio de factibilidad genuino — el tipo de entregable correcto — pero sobre conducción de agua y con importe pequeño: Fit 2/3, Valor 1/3.</p>
+  <p class="chg"><strong>Would change if:</strong> el activo fuera vial o energético.</p>
+</div>
+
+<div class="card baja">
+  <span class="score">45/100</span><span class="band baja">Baja</span>
+  <div class="ttl"><a href="https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc-front-publico/perfiles-licitaciones/detalle-licitacion?idExpediente=1005375" target="_blank" rel="noopener">Contrato servicios de asistencia técnica para la evaluación de embarcaciones</a></div>
+  <p class="meta">Consorcio de Transportes de la Bahía de Cádiz · Andalucía · cierre 16/09/2026 (5 días hábiles) · 14.900,00 €</p>
+  <div class="subs">Fit 2/3 · Geo 2/3 · Valor 0/3 · Solvencia U · Incumbente U · Plazo 1/3 · Estratégico 1/3</div>
+  <p class="renorm">(renorm: Solvencia, Incumbente — puntuación sobre 5 criterios, 70 de peso)</p>
+  <p class="why"><strong>Why:</strong> Valor 0/3 lo hunde — 14.900 € está muy por debajo de la banda mínima, aunque sea asistencia técnica real para un consorcio de transportes.</p>
+  <p class="chg"><strong>Would change if:</strong> fuera un acuerdo marco con volumen recurrente y no un encargo puntual de 14.900 €.</p>
+</div>
+
+<div class="card baja">
+  <span class="score">43/100</span><span class="band baja">Baja</span>
+  <div class="ttl"><a href="https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1148-16-LP26" target="_blank" rel="noopener">Servicio participación ciudadana — Las Vertientes</a></div>
+  <p class="meta">MOP — Dirección General de Obras Públicas · Chile · cierre 21/09/2026 (8 días hábiles) · 126.187.800 CLP ≈ 126 k€</p>
+  <div class="subs">Fit 1/3 · Geo 1/3 · Valor 2/3 · Solvencia U · Incumbente U · Plazo 1/3 · Estratégico 2/3</div>
+  <p class="renorm">(renorm: Solvencia, Incumbente — puntuación sobre 5 criterios, 70 de peso)</p>
+  <p class="why"><strong>Why:</strong> Fit 1/3 — cliente correcto (MOP) y contexto de estudio de factibilidad, pero el objeto contratado es participación ciudadana: un componente social del estudio, no el estudio ni el modelo.</p>
+  <p class="chg"><strong>Would change if:</strong> se licitara el estudio de factibilidad completo en lugar de este componente.</p>
+</div>
+
+<div class="card baja">
+  <span class="score">43/100</span><span class="band baja">Baja</span>
+  <div class="ttl"><a href="https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10834964&amp;isFromPublicArea=True&amp;isModal=False" target="_blank" rel="noopener">Estudios y diseños a nivel de detalle para vías del barrio Julio Rincón, comuna 4, Soacha</a></div>
+  <p class="meta">Municipio de Soacha · Colombia · cierre 24/09/2026 (11 días hábiles) · 115.000.000 COP ≈ 27 k€</p>
+  <div class="subs">Fit 2/3 · Geo 1/3 · Valor 0/3 · Solvencia U · Incumbente U · Plazo 2/3 · Estratégico 1/3</div>
+  <p class="renorm">(renorm: Solvencia, Incumbente — puntuación sobre 5 criterios, 70 de peso)</p>
+  <p class="why"><strong>Why:</strong> estudios y diseños viales — clase de activo correcta — pero Valor 0/3: 27 k€ para diseño de detalle de un barrio es un encargo local pequeño.</p>
+  <p class="chg"><strong>Would change if:</strong> el ámbito fuera una red o un corredor y no las vías de un barrio.</p>
+</div>
+
+<h3>Descartable — menos de 40 (1)</h3>
+
+<div class="card desc">
+  <span class="score">33/100</span><span class="band desc">Descartable</span>
+  <div class="ttl"><a href="https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10845245&amp;isFromPublicArea=True&amp;isModal=False" target="_blank" rel="noopener">Consultoría especializada para la reglamentación del uso de las aguas de la quebrada Los Huevos</a></div>
+  <p class="meta">Corporación Autónoma Regional del Cauca · Colombia · cierre 17/09/2026 (6 días hábiles) · 150.000.000 COP ≈ 35 k€</p>
+  <div class="subs">Fit 1/3 · Geo 1/3 · Valor 1/3 · Solvencia U · Incumbente U · Plazo 1/3 · Estratégico 1/3</div>
+  <p class="renorm">(renorm: Solvencia, Incumbente — puntuación sobre 5 criterios, 70 de peso)</p>
+  <p class="why"><strong>Why:</strong> Fit 1/3 — consultoría regulatoria ambiental sobre una quebrada; no es infraestructura de transporte ni de energía, ni estudio de demanda. Se reporta por transparencia, no como candidata.</p>
+  <p class="chg"><strong>Would change if:</strong> nada — está fuera del área de práctica.</p>
+</div>
+
+<h2>Revisar — supervisión de obra (17)</h2>
+<div class="note"><strong>El propietario no ha resuelto esta categoría.</strong> Dirección de
+obra, ITO, inspección técnica, asesoría a la inspección fiscal e interventoría son asesoría
+y gestión por naturaleza — lo que encaja con «nos interesa más la parte de gestión y
+asesoría» — pero se sitúan en la fase de construcción y no en el lado
+equity/asesoría. Ninguna se descarta ni se puntúa hasta que haya criterio.
+<strong>Nota de escala: este bucket (17) casi iguala a todo lo puntuado (20)</strong>, así
+que la decisión mueve una parte grande del pipeline.</div>
+
+<h3>Madrid (3)</h3>
+<ul class="tight">
+  <li><a href="https://contratos-publicos.comunidad.madrid/contrato-publico/servicios-asistencia-tecnica-coordinacion-seguridad-salud-supervision-control-27" target="_blank" rel="noopener">Asistencia técnica y coordinación de seguridad y salud para la supervisión de las obras de la EDAR de la Poveda</a> — Canal de Isabel II · 18/09/2026 (7 d.h.) — supervisión de obra</li>
+  <li><a href="https://contratos-publicos.comunidad.madrid/contrato-publico/servicios-direccion-obras-coordinacion-seguridad-salud-obras-ejecutar-cada-5-lotes" target="_blank" rel="noopener">Dirección de obras y coordinación de seguridad y salud, 5 lotes, «Plan Sanea 2»</a> — Canal de Isabel II · 09/10/2026 (22 d.h.) — dirección de obra</li>
+  <li><a href="https://contratos-publicos.comunidad.madrid/contrato-publico/contrato-direccion-obra-coordinacion-seguridad-salud-asistencia-tecnica-obras" target="_blank" rel="noopener">Dirección de obra y asistencia técnica de la ampliación de la red de Metro de Madrid a Valdebebas</a> — Consejería de Vivienda, Transportes e Infraestructuras · 15/10/2026 (26 d.h.) — dirección de obra <strong>sobre activo de transporte</strong>: el caso más relevante del bucket si el criterio se abre</li>
+</ul>
+
+<h3>Galicia (3)</h3>
+<ul class="tight">
+  <li><a href="https://www.contratosdegalicia.gal/licitacion?OP=50&amp;N=829006&amp;lang=es" target="_blank" rel="noopener">Asistencia técnica a la dirección facultativa de la obra de saneamiento de A Illa de Arousa</a> — Augas de Galicia · 27.020,15 € — dirección facultativa</li>
+  <li><a href="https://www.contratosdegalicia.gal/licitacion?OP=50&amp;N=828527&amp;lang=es" target="_blank" rel="noopener">Redacción del proyecto de urbanización y dirección de obras, viviendas protegidas (por lotes)</a> — IGVS · 6.366.604,24 € — objeto mixto: redacción de proyecto (en alcance) + dirección de obras (frontera)</li>
+  <li><a href="https://www.contratosdegalicia.gal/licitacion?OP=50&amp;N=829003&amp;lang=es" target="_blank" rel="noopener">Asistencia técnica a la dirección facultativa, puerto de Combarro</a> — Portos de Galicia · 124.100,95 € — dirección facultativa</li>
+</ul>
+
+<h3>Andalucía (2)</h3>
+<ul class="tight">
+  <li><a href="https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc-front-publico/perfiles-licitaciones/detalle-licitacion?idExpediente=981854" target="_blank" rel="noopener">Redacción de proyecto de urbanización, estudio de seguridad y salud y dirección de obras, sector SUSCA-23 «Extensión PTA»</a> — Parque Tecnológico de Andalucía · 30/09/2026 (15 d.h.) · 900.000,00 € — objeto mixto</li>
+  <li><a href="https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc-front-publico/perfiles-licitaciones/detalle-licitacion?idExpediente=517176" target="_blank" rel="noopener">Homologación de proveedores para asistencia técnica y medioambiental</a> — Cetursa Sierra Nevada · 390.000,00 € — <strong>anomalía</strong>: plazo publicado a 14/11/2028, es un sistema de homologación permanentemente abierto, no una licitación con ciclo; no puntuable como oportunidad</li>
+</ul>
+
+<h3>Chile (2)</h3>
+<ul class="tight">
+  <li><a href="https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1096-14-O126" target="_blank" rel="noopener">AIF ampliación rodaje y plataforma, aeródromo de Puerto Williams</a> — MOP · 06/10/2026 (19 d.h.) — asesoría a la inspección fiscal</li>
+  <li><a href="https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2345-81-LE26" target="_blank" rel="noopener">Consultoría especializada peritaje constructivo, edificio principal «Rotonda Atenas»</a> — I. Municipalidad de Las Condes · 21/09/2026 (8 d.h.) · ≈ 55 k€ — peritaje e inspección constructiva</li>
+</ul>
+
+<h3>Colombia (7) — todas «interventoría»</h3>
+<div class="note"><code>Interventoría</code> es el equivalente colombiano de la dirección de
+obra / ITO. <strong>No está en la lista de exclusión de la skill de Colombia</strong>, así
+que estas siete pasaron el filtro de A1 y llegan aquí: si el propietario decide que la
+supervisión de obra queda fuera, conviene añadir el término a
+<code>references/keywords.md</code> de Colombia.</div>
+<ul class="tight">
+  <li><a href="https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10844059&amp;isFromPublicArea=True&amp;isModal=False" target="_blank" rel="noopener">Interventoría al contrato de consultoría «Caracterizar la movilidad de los hogares… Bogotá»</a> — Secretaría Distrital de Movilidad · 07/10/2026 (20 d.h.) · ≈ 203 k€ — <strong>es la interventoría del contrato puntuado con 81 arriba</strong>: presentarse a ambos sería incompatible</li>
+  <li><a href="https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10845043&amp;isFromPublicArea=True&amp;isModal=False" target="_blank" rel="noopener">Interventoría a los estudios y diseños para adecuación de infraestructura física en Sucre</a> — Gobernación de Sucre · 22/09/2026 (9 d.h.) · ≈ 138 k€</li>
+  <li><a href="https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10810382&amp;isFromPublicArea=True&amp;isModal=False" target="_blank" rel="noopener">Interventoría al estudio de factibilidad técnica, línea de conducción de agua La Cadica</a> — Santiago de Cali · 21/09/2026 (8 d.h.) · ≈ 16 k€</li>
+  <li><a href="https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10774633&amp;isFromPublicArea=True&amp;isModal=False" target="_blank" rel="noopener">Interventoría a los estudios y diseños técnicos de la fábrica de confecciones de la Policía Nacional</a> — Fondo Rotatorio de la Policía · 17/09/2026 (6 d.h.) · ≈ 70 k€</li>
+  <li><a href="https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10844834&amp;isFromPublicArea=True&amp;isModal=False" target="_blank" rel="noopener">Interventoría estudios y diseños</a> — Secretaría de Educación del Distrito · 18/09/2026 (7 d.h.) · ≈ 45 k€</li>
+  <li><a href="https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10828649&amp;isFromPublicArea=True&amp;isModal=False" target="_blank" rel="noopener">Interventoría a los estudios, diseños y construcción del parque de proximidad San Cayetano</a> — IDRD · 28/09/2026 (13 d.h.) · ≈ 121 k€</li>
+  <li><a href="https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10826047&amp;isFromPublicArea=True&amp;isModal=False" target="_blank" rel="noopener">Interventoría al proyecto de construcción y reposición de redes de alcantarillado, Planeta Rica</a> — Municipio de Planeta Rica · 17/09/2026 (6 d.h.) · ≈ 51 k€</li>
+</ul>
+
+<h2>Revisar — concesión de operación (13)</h2>
+<div class="note">Todas son licitaciones para <strong>ser</strong> el concesionario u
+operador: quien gana explota el activo y cobra la tarifa. <strong>IIM no puede
+presentarse</strong> — no es una puntuación baja, es una imposibilidad estructural. Se
+listan porque las palabras clave las trajeron y porque el patrón importa: de las 18
+coincidencias de aparcamiento del escaneo, las de Chile fueron <em>todas</em> concesiones
+de operación y solo la de Bucaramanga (puntuada con 67) es un mandato de asesoría.</div>
+
+<h3>Chile (12)</h3>
+<ul class="tight">
+  <li><a href="https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2600-26-LR26" target="_blank" rel="noopener">Concesión servicio de estacionamientos regulados en la vía pública de Parral</a> — 22/09/2026 — aparcamiento, operador</li>
+  <li><a href="https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2723-61-LR26" target="_blank" rel="noopener">Concesión estacionamientos calles comuna de Buin</a> — 08/10/2026 — aparcamiento, operador</li>
+  <li><a href="https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3997-51-LP26" target="_blank" rel="noopener">Concesión aparcadero municipal comuna de Coltauco</a> — 24/09/2026 — aparcamiento, operador</li>
+  <li>Concesión del servicio de aparcadero de vehículos retirados de circulación, San Antonio — 24/09/2026 — aparcamiento, operador</li>
+  <li>Concesión del servicio de aparcadero de vehículos retirados de circulación 2026-2027, El Tabo — 01/10/2026 — aparcamiento, operador</li>
+  <li>Concesión para explotación de baños públicos, Plaza Bordemar, Algarrobo — 21/09/2026</li>
+  <li>Concesión espacios venta de SOAP 2027-2029, Santiago — 21/09/2026</li>
+  <li>Concesión de quioscos saludables en establecimientos de salud, Renca — 25/09/2026</li>
+  <li>Concesión casinos para servicio de alimentación (HBLT) — 02/10/2026</li>
+  <li>Concesión de la cafetería del Museo Palacio Rioja, Viña del Mar — 06/10/2026</li>
+  <li><a href="https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2434-15-LR26" target="_blank" rel="noopener">Concesión Plaza Argentina, Estación Central</a> — 06/10/2026</li>
+  <li><a href="https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2324-110-LE26" target="_blank" rel="noopener">Concesión de cafetería ambiental, Parque Urbano Luis Ebel, Puerto Montt</a> — 05/10/2026</li>
+</ul>
+
+<h3>Colombia (1)</h3>
+<ul class="tight">
+  <li><a href="https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10619113&amp;isFromPublicArea=True&amp;isModal=False" target="_blank" rel="noopener">Otorgamiento de una concesión para que el concesionario, por su cuenta y riesgo, lleve a cabo…</a> — EFR SAS · 15/04/2027 (156 d.h.) — el texto lo dice explícitamente: «por su cuenta y riesgo». Plazo anómalo, muy por encima de lo habitual</li>
+</ul>
+
+<h2>No evaluables desde el listado (2)</h2>
+<div class="note">El objeto no puede establecerse desde el listado de A1. <strong>No se
+puntúan sobre una conjetura</strong>: se cuentan y se nombran para que un humano decida si
+merece abrir el expediente.</div>
+<ul class="tight">
+  <li><a href="https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc-front-publico/perfiles-licitaciones/detalle-licitacion?idExpediente=1005829" target="_blank" rel="noopener">Servicio de asistencia técnica y asesoramiento en diversas materias al CPV</a> — Consorcio Puntos Vuela de Andalucía · 25/09/2026 (12 d.h.) · 72.462,81 € — «diversas materias» no permite determinar el área; el consorcio es de acceso digital, lo que apunta fuera de alcance, pero el título no lo confirma</li>
+  <li><a href="https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10853794&amp;isFromPublicArea=True&amp;isModal=False" target="_blank" rel="noopener">Estudios Guanabanal</a> — Vallecaucana de Aguas S.A. E.S.P. · 21/09/2026 (8 d.h.) · 531.450.000 COP ≈ 124 k€ — el título son dos palabras; es una empresa de aguas y el importe es relevante, pero no hay objeto que puntuar</li>
+</ul>
+
+<h2>Descartadas — no-bid automático (133)</h2>
+<p>Ninguna retirada es silenciosa: cada una entra en el recuento y en un motivo. Agrupadas
+por la regla que se activó.</p>
+
+<div class="tablewrap">
+<table>
+  <thead><tr><th>Regla</th><th class="n">N</th><th>Patrones dominantes</th></tr></thead>
+  <tbody>
+    <tr><td>Sector no infraestructura</td><td class="n">58</td><td>Educación (transporte escolar), cultura, sanidad, publicidad y planes de medios, TI y software, suministros y consumibles, seguros, formación, emprendimiento, munición</td></tr>
+    <tr><td>Mantenimiento y servicios operativos de largo plazo</td><td class="n">39</td><td>Mantenimiento de plantas y parque automotor, aseo y limpieza, vigilancia, recolección de residuos, alimentación, operación de transporte</td></tr>
+    <tr><td>Ejecución de obra</td><td class="n">36</td><td>Construcción, reposición y mejoramiento de PTAP/PTAR, obra vial, espacios públicos, edificación; llave en mano con suministro e instalación</td></tr>
+  </tbody>
+</table>
+</div>
+
+<div class="note"><strong>Dónde está la pérdida: el ruido es de palabra clave, no de
+criterio.</strong> Tres patrones sistemáticos explican la mayor parte de las 133, y los
+tres son corregibles en A1:
+<ul class="tight">
+  <li><code>Plan</code> en Colombia coincide con <strong>PLANTA</strong> — planta de
+  tratamiento, planta eléctrica, plantas ornamentales, planta física — además de
+  <code>PLANEACIÓN</code> y <code>PLAN DE MEDIOS</code>. Aporta 40 de las 97 colombianas
+  y casi ninguna es relevante.</li>
+  <li><code>Transporte</code> coincide de forma masiva con <strong>transporte
+  escolar</strong> en Colombia y Andalucía: operación de rutas, fuera de alcance por
+  definición.</li>
+  <li><code>concesión</code> a secas en Chile trae concesiones de operación, que la regla
+  asesor-no-principal hace inlicitables. 12 de las 32 fichas chilenas.</li>
+</ul>
+Ninguna de estas tres es un fallo de A2: son términos demasiado amplios en A1. Podarlos
+subiría la densidad del pipeline sin perder nada puntuable.</div>
+
+<h2>Escalaciones</h2>
+<ul class="tight">
+  <li><strong>Se ha activado el umbral de no-bid automático.</strong> 133 de 185 = <strong>71,9%</strong>, más del doble del umbral de un tercio que fija la directiva. Causa identificada, no difusa: los tres patrones de palabra clave del cuadro anterior. La recomendación es podar <code>Plan</code> en Colombia y <code>concesión</code> a secas en Chile.</li>
+  <li><strong>Territorios con <code>verified: false</code>:</strong> Chile sigue sin verificar y sus cifras son provisionales. Colombia pasó a <code>verified: true</code> hoy tras completar su primera cosecha íntegra.</li>
+  <li><strong>El bucket de supervisión de obra (17) casi iguala a todo lo puntuado (20).</strong> La directiva pide escalar cuando es el grupo más grande; no lo es (las descartadas lo son), pero está tan cerca de lo puntuado que la decisión del propietario mueve una parte grande del pipeline. En Colombia además <code>interventoría</code> no está en la lista de exclusión, por lo que el bucket seguirá creciendo hasta que se decida.</li>
+  <li><strong>Ninguna oportunidad llegó por debajo del suelo de plazo de A1</strong> — el filtro de A1 no ha fallado. Andalucía sí trae un registro sin fecha de cierre (id de marcador de posición <code>000000000011</code>), conservado y marcado como corresponde.</li>
+  <li><strong>Ninguna puntuación de 75+ entra en conflicto con un mandato vivo de IIM</strong> — no hay registro de mandatos vivos en <code>knowledge/</code> contra el que comprobarlo, así que esto es una ausencia de dato, no una comprobación superada.</li>
+</ul>
+
+<h2>Datos del run</h2>
+<div class="tablewrap">
+<table>
+  <tbody>
+    <tr><th>Fecha de ejecución de A2</th><td>09/09/2026</td></tr>
+    <tr><th>Fecha del escaneo de A1</th><td>09/09/2026</td></tr>
+    <tr><th>Territorios leídos</th><td>5 — Madrid, Galicia, Andalucía, Chile, Colombia</td></tr>
+    <tr><th>Ficheros fuente</th><td>
+      <code>knowledge/licitaciones-madrid-2026-09-09.txt</code><br>
+      <code>knowledge/licitaciones-galicia-2026-09-09.txt</code><br>
+      <code>knowledge/licitaciones-andalucia-2026-09-09.txt</code><br>
+      <code>knowledge/licitaciones-chile-2026-09-09.txt</code><br>
+      <code>knowledge/licitaciones-colombia-2026-09-09.txt</code>
+    </td></tr>
+    <tr><th>Conversión de divisa</th><td>Aproximación solo para situar importes en las bandas del rúbrico: 1 € ≈ 4.300 COP ≈ 1.000 CLP. <strong>No es una tasa de IIM</strong> y no debe usarse para nada más. Los importes en UTM/UF de Chile no se han convertido: se reportan como los publica el portal.</td></tr>
+  </tbody>
+</table>
+</div>
+<p class="meta">Nota sobre el fichero combinado: <code>tender-scan-2026-09-09.txt</code>
+describe Colombia como territorio fallido. Eso quedó obsoleto — Colombia se volvió a
+ejecutar con éxito más tarde el mismo día. Se ha usado el fichero de territorio, que es el
+dato bueno.</p>
+
+<h2>Ponderaciones usadas</h2>
+<p class="meta">Leídas de <code>config/iim-agent-config.json</code> → <code>weights[]</code>
+y verificadas antes de puntuar.</p>
+<div class="tablewrap">
+<table>
+  <thead><tr><th>Criterio</th><th class="n">Peso</th></tr></thead>
+  <tbody>
+    <tr><td>Service-line fit</td><td class="n">25</td></tr>
+    <tr><td>Geography</td><td class="n">15</td></tr>
+    <tr><td>Contract value</td><td class="n">15</td></tr>
+    <tr><td>Evidenceable solvencia</td><td class="n">20</td></tr>
+    <tr><td>Incumbent / competitive risk</td><td class="n">10</td></tr>
+    <tr><td>Deadline feasibility</td><td class="n">10</td></tr>
+    <tr><td>Strategic value beyond fee</td><td class="n">5</td></tr>
+    <tr><td><strong>Total</strong></td><td class="n"><strong>100</strong> ✓</td></tr>
+  </tbody>
+</table>
+</div>
+<p class="meta">Solvencia (20) e Incumbente (10) se han marcado <code>U</code> en las 20
+oportunidades puntuadas, así que ninguna puntuación de este documento descansa en más de
+70 puntos de peso, y las de Madrid y Galicia en 55 y 60 respectivamente. Las cifras son
+comparables dentro de un mismo territorio y sólo con cautela entre territorios.</p>
+
+<footer>
+  Generado por <strong>A2 · Bid / No-Bid Analyst</strong> según
+  <code>agents/A2-bid-no-bid/CLAUDE.md</code>, versión del 09/09/2026 (incluye la regla
+  asesor-no-principal y el reordenado que sitúa <em>Datos del run</em> y
+  <em>Ponderaciones usadas</em> al final).<br><br>
+  <strong>Salvedades de toda la ejecución:</strong> Chile figura como
+  <code>verified: false</code> en config y sus cifras son provisionales. Ningún territorio
+  falló al cargar en este escaneo. Las bandas de importe (300 k€ / 100 k€ / 30 k€) y el
+  orden geográfico (España sobre LatAm) son valores por defecto pendientes de confirmación
+  por el propietario, no cifras aportadas por IIM. A2 ordena y explica;
+  <strong>la decisión de licitar es de una persona.</strong>
+</footer>
+
+</div>
+</body>
+</html>

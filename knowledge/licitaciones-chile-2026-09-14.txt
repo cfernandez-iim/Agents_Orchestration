@@ -1,0 +1,407 @@
+LICITACIONES MERCADO PÚBLICO (CHILE) — 14/09/2026
+
+*** DATOS PROVISIONALES — LEER ANTES DE USAR ***
+Chile figura como `verified: false` en config/iim-agent-config.json y está `on: true`.
+Eso dispara la regla de escalado de A1 ("A territory marked verified:false in config is
+enabled — confirm the endpoint before trusting output"). Las cifras de este fichero son
+PROVISIONALES y el endpoint debe confirmarlo un humano antes de fiarse de ellas.
+Dicho esto, y como hecho observado hoy: la cosecha COMPLETA se ejecutó de principio a fin
+por la ruta documentada del skill (6 de 6 páginas, 0 fallos de paginación, 59 de 59
+registros). Las Notas de A1 dicen que, si eso ocurre, "Chile's `verified: false` should be
+revisited". Se reporta para que un humano decida; NO se ha tocado config.
+
+Búsqueda (cadena exacta enviada al portal):
+"estudio de tráfico" or "tráfico y demanda" or "estudio de demanda" or "modelación de tráfico" or "peaje" or "aforo" or "autopista" or "concesión vial" or "concesiones viales" or "generación eléctrica" or "transmisión eléctrica" or "estacionamiento" or "estacionamientos" or "concesión de estacionamientos" or "estudio de factibilidad" or "estudio de viabilidad" or "modelo de demanda" or "estimación de demanda" or "asociación público privada" or "concesión"
+
+Exclusiones: Ejecución, Gestión  (lista de dos términos, más corta que la de Madrid/Galicia
+a propósito — no incluye Hospital/Salud)
+Escaneadas (devueltas por el portal): 59 | Reportadas: 47 | Descartadas por exclusión: 1
+Resultados: 41 en alcance | 5 para revisar
+
+PRIMERA MEDICIÓN REAL DE LA LISTA ESTRECHADA (20 términos, fijada 2026-09-08/09-09):
+  59 resultados. La proyección documentada era "low tens to low hundreds" y NUNCA se había
+  medido. 59 cae dentro de lo proyectado, muy lejos de los ~920 de la lista anterior.
+  Recuento verificado de forma cruzada: se esperó a que la cabecera del portal nombrara
+  LA PROPIA cadena de 459 caracteres antes de fiarse del número, para no leer el conteo de
+  la consulta anterior (trampa documentada del contador obsoleto).
+  El `or` sin comillas hace de bisagra: no se "simplificó" la consulta en ningún momento.
+
+SUELO DE PLAZO (5 días hábiles, suelo = 21/09/2026): aplicado DESPUÉS de cosechar
+  (la caja de búsqueda de este portal no tiene filtro de fecha)
+  Excluidas por el suelo: 12 (11 bajo el suelo, 1 vencida)
+  Sin fecha de cierre: 0 — las 59 fichas traían fecha de cierre legible.
+  NOTA DE MÉTODO, por honestidad: una primera pasada de parseo marcó 8 registros como "sin
+  fecha". Era un fallo MÍO (truncaba el texto de la ficha a 900 caracteres y las
+  descripciones largas se comían los campos de fecha), no un dato ausente del portal. Se
+  recosechó con el texto completo y quedaron 0. Se documenta para que nadie lo lea como
+  un problema de calidad del portal.
+
+VOLUMEN: no se interrumpió la cosecha en ningún momento. Regla vigente desde 2026-09-07:
+  el volumen nunca es motivo para parar.
+
+ATRIBUCIÓN DE COINCIDENCIAS: este portal empareja texto que NO se ve en la ficha (partidas
+  y descripciones completas). 11 de 59 registros no muestran ningún término visible: van
+  como `matched on: (no visible en el listado)`. Nunca se inventa una atribución.
+  Con la lista estrechada ese problema baja mucho: 19% de no atribuibles frente al ~79%
+  documentado con la lista genérica anterior.
+
+Se incluyen "Cantidad de reclamos por pago no oportuno" tal cual los publica el portal,
+como dato en bruto para A2. No son motivo de descarte ni de marca por parte de A1.
+================================================================
+
+ 1. ESTUDIO Y ELABORACIÓN DE GUIA
+    ID: 584105-15-LE26 | Entidad: SUBSECRETARIA DE ENERGIA
+    Fecha de cierre: 21/09/2026 (5 días hábiles) | Monto: Entre 100 y 1000 UTM | Reclamos: 6
+    Objeto: estudio y elaboración de la guía de recomendaciones de participación en el
+    desarrollo de proyectos de TRANSMISIÓN ELÉCTRICA, de la Subsecretaría de Energía.
+    matched on: transmisión eléctrica
+    https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=584105-15-LE26
+
+ 2. CONSERVACIÓN ESTACIONES FLUVIOMÉTRICAS 2026
+    ID: 1045-7-LE26 | Entidad: MINISTERIO DE OBRAS PUBLICAS — DIRECCIÓN GRAL DE OO PP DCYF
+    Fecha de cierre: 21/09/2026 (5 días hábiles) | Monto: Entre 100 y 1000 UTM | Reclamos: 7
+    matched on: aforo
+    https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1045-7-LE26
+
+ 3. CONCESION PARA EXPLOTACIÓN BAÑOS PUBLICOS PLAZA BORDEMAR, COMUNA DE ALGARROBO
+    ID: 2693-35-L126 | Entidad: I MUNICIPALIDAD DE ALGARROBO
+    Fecha de cierre: 21/09/2026 (5 días hábiles) | Monto: Menor a 100 UTM | Reclamos: 19
+    matched on: concesión
+    https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2693-35-L126
+
+ 4. CONCESION RSD COMUNA SAN RAFAEL (barrido de calles, recolección, transporte y
+    disposición final de residuos sólidos domiciliarios)
+    ID: 552578-41-LR26 | Entidad: I MUNICIPALIDAD DE SAN RAFAEL
+    Fecha de cierre: 21/09/2026 (5 días hábiles) | Monto: ≥ 5.000 UTM | Reclamos: 2
+    matched on: concesión
+    https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=552578-41-LR26
+
+ 5. CONTRATACIÓN DEL SERVICIO INTEGRAL DE TICKETERA
+    ID: 1500781-8-LP26 | Entidad: CORPORACION MUNICIPAL DE DEPORTES, CULTURA, RECREACION Y FOMENTO DE HUECHURABA
+    Fecha de cierre: 21/09/2026 (5 días hábiles) | Monto: no publicado | Reclamos: 1
+    matched on: aforo
+    https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1500781-8-LP26
+
+ 6. SERVICIO DE CATERING INDAP MAULE
+    ID: 740-15-LE26 | Entidad: INSTITUTO DE DESARROLLO AGROPECUARIO
+    Fecha de cierre: 21/09/2026 (5 días hábiles) | Monto: no publicado | Reclamos: 8
+    matched on: (no visible en el listado)
+    https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=740-15-LE26
+
+ 7. Consultoría Especializada Peritaje Constructivo — inspección y peritaje técnico
+    constructivo del Edificio Principal del proyecto "Rotonda Atenas"
+    ID: 2345-81-LE26 | Entidad: I MUNICIPALIDAD DE LAS CONDES
+    Fecha de cierre: 21/09/2026 (5 días hábiles) | Monto: no publicado | Reclamos: 66
+    matched on: estacionamiento, estacionamientos
+    https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2345-81-LE26
+
+ 8. CONCESIÓN ESPACIOS VENTA DE SOAP 2027-2029
+    ID: 2582-53-LR26 | Entidad: I MUNICIPALIDAD DE SANTIAGO
+    Fecha de cierre: 21/09/2026 (5 días hábiles) | Monto: ≥ 5.000 UTM | Reclamos: 218
+    matched on: concesión
+    https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2582-53-LR26
+
+ 9. Concesión Servicio de Estacionamientos Regulados en la vía Pública de Parral
+    (nuevo llamado)
+    ID: 2600-26-LR26 | Entidad: I MUNICIPALIDAD DE PARRAL
+    Fecha de cierre: 22/09/2026 (6 días hábiles) | Monto: ≥ 5.000 UTM | Reclamos: 21
+    matched on: estacionamiento, concesión
+    https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2600-26-LR26
+
+10. ADQUISICIÓN DE INSUMOS PARA ELABORACIÓN DE SEÑALETICAS Y DEMARCACIÓN VIAL
+    ID: 966131-57-LE26 | Entidad: I MUNICIPALIDAD DE CASTRO
+    Fecha de cierre: 22/09/2026 (6 días hábiles) | Monto: no publicado | Reclamos: 19
+    matched on: (no visible en el listado)
+    https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=966131-57-LE26
+
+11. GARANTÍAS QUE RESGUARDEN EL CUMPLIMIENTO DEL PLAN DE DESARROLLO Y CONDICIONES DE
+    SERVICIO DEL SMAPA 2027-2028
+    ID: 2770-132-LE26 | Entidad: I MUNICIPALIDAD DE MAIPU
+    Fecha de cierre: 22/09/2026 (6 días hábiles) | Monto: no publicado | Reclamos: 273
+    matched on: concesión
+    https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2770-132-LE26
+
+12. CONCESION DEL SERVICIO DE APARCADERO DE VEHICULOS retirados de circulación
+    ID: 2755-33-LR26 | Entidad: I MUNICIPALIDAD DE SAN ANTONIO
+    Fecha de cierre: 24/09/2026 (8 días hábiles) | Monto: ≥ 5.000 UTM | Reclamos: 23
+    matched on: concesión
+    https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2755-33-LR26
+
+13. CONCESION APARCADERO MUNICIPAL COMUNA DE COLTAUCO
+    ID: 3997-51-LP26 | Entidad: I MUNICIPALIDAD DE COLTAUCO
+    Fecha de cierre: 24/09/2026 (8 días hábiles) | Monto: ≥ 1.000 y < 2.000 UTM | Reclamos: 3
+    matched on: concesión
+    https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3997-51-LP26
+
+14. SERVICIO DE CONCESIÓN DE ALMACÉN DE BIENESTAR DE FUERTE AGUAYO
+    ID: 576181-11-LE26 | Entidad: DIRECCION DE ABASTECIMIENTO DE LA ARMADA
+    Fecha de cierre: 24/09/2026 (8 días hábiles) | Monto: Entre 100 y 1000 UTM | Reclamos: 116
+    matched on: concesión
+    https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=576181-11-LE26
+
+15. SERVICIO DE ASEO GENERAL DE INTERIOR DE OFICINAS ... DELEGACION PROVINCIAL JUNAEB CHILOE
+    ID: 1803-8-LE26 | Entidad: JUNTA NACIONAL DE AUXILIO ESCOLAR Y BECAS
+    Fecha de cierre: 24/09/2026 (8 días hábiles) | Monto: no publicado | Reclamos: 7
+    matched on: estacionamiento
+    https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1803-8-LE26
+
+16. CONCESIÓN DEL SERVICIO DE RETIRO, TRASLADO, BODEGAJE Y APARCADERO DE VEHÍCULOS ...
+    COMUNA DE PAINE
+    ID: 2788-48-LE26 | Entidad: I MUNICIPALIDAD DE PAINE
+    Fecha de cierre: 25/09/2026 (9 días hábiles) | Monto: Entre 100 y 1000 UTM | Reclamos: 167
+    matched on: concesión
+    https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2788-48-LE26
+
+17. CONCESIÓN DE QUIOSCOS SALUDABLES UBICADOS EN ESTABLECIMIENTOS DE SALUD (CESFAM)
+    ID: 1233600-54-L126 | Entidad: CORP MUNICIPAL DE RENCA
+    Fecha de cierre: 25/09/2026 (9 días hábiles) | Monto: no publicado | Reclamos: 4
+    matched on: concesión
+    https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1233600-54-L126
+
+18. CONCESION TERMINAL DE BUSES PUNTA DELGADA (administración, operación y mantención)
+    ID: 3637-38-LE26 | Entidad: ILUSTRE MUNICIPALIDAD DE SAN GREGORIO
+    Fecha de cierre: 25/09/2026 (9 días hábiles) | Monto: Entre 100 y 1000 UTM | Reclamos: 0
+    matched on: concesión
+    https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3637-38-LE26
+
+19. ASEO LIMPIEZA Y MANTENIMIENTO DE ESPACIOS PUBLICOS
+    ID: 2275-27-LR26 | Entidad: I MUNICIPALIDAD DE LA PINTANA
+    Fecha de cierre: 25/09/2026 (9 días hábiles) | Monto: ≥ 5.000 UTM | Reclamos: 67
+    matched on: (no visible en el listado)
+    https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2275-27-LR26
+
+20. CONV.SUMINISTRO REACTIVOS E INSUMOS LABORATORIO
+    ID: 1063538-186-LP26 | Entidad: HOSPITAL BASE OSORNO
+    Fecha de cierre: 29/09/2026 (11 días hábiles) | Monto: ≥ 1.000 y < 2.000 UTM | Reclamos: 145
+    matched on: (no visible en el listado)
+    Nota: patrón documentado — "aforo" en español de laboratorio significa calibración
+    volumétrica (matraz de aforo). Palabra correcta, dominio equivocado.
+    https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1063538-186-LP26
+
+21. CONCESIÓN DEL SERVICIO DE RECOLECCIÓN DE RESIDUOS SÓLIDOS DOMICILIARIOS Y OTROS
+    ID: 2277-55-LR26 | Entidad: MUNICIPALIDAD DE PUDAHUEL
+    Fecha de cierre: 29/09/2026 (11 días hábiles) | Monto: ≥ 5.000 UTM | Reclamos: 39
+    matched on: concesión
+    https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2277-55-LR26
+
+22. Seguridad Vial Ruta 255-CH — obras de mejoramiento de la seguridad vial (señalización,
+    demarcación, reducción de velocidad, canalización de flujos)
+    ID: 589713-11-O126 | Entidad: MINISTERIO DE OBRAS PUBLICAS — DIRECCIÓN GRAL DE OO PP DCYF
+    Fecha de cierre: 29/09/2026 (11 días hábiles) | Monto: No público | Reclamos: 30
+    matched on: estacionamiento
+    https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=589713-11-O126
+
+23. CONTRATACIÓN SERVICIO DE VIGILANCIA PARA INCA
+    ID: 1057490-66-LR26 | Entidad: Instituto de Neurocirugía
+    Fecha de cierre: 30/09/2026 (12 días hábiles) | Monto: ≥ 5.000 UTM | Reclamos: 5
+    matched on: estacionamiento, estacionamientos
+    https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1057490-66-LR26
+
+24. CONCESIÓN SERVICIO DE PARQUIMETROS PARA VICTORIA
+    ID: 3711-25-LP26 | Entidad: I MUNICIPALIDAD DE VICTORIA
+    Fecha de cierre: 01/10/2026 (13 días hábiles) | Monto: ≥ 1.000 y < 2.000 UTM | Reclamos: 116
+    matched on: estacionamiento, estacionamientos, concesión
+    https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3711-25-LP26
+
+25. Concesión del servicio de aparcadero de vehículos retirados de circulación 2026-2027
+    ID: 1048-71-LP26 | Entidad: I MUNICIPALIDAD DE EL TABO
+    Fecha de cierre: 01/10/2026 (13 días hábiles) | Monto: ≥ 1.000 y < 2.000 UTM | Reclamos: 89
+    matched on: concesión
+    https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1048-71-LP26
+
+26. SERVICIO PARTICIPACION CIUDADANA-LAS VERTIENTES — proceso de participación ciudadana
+    para el ESTUDIO DE FACTIBILIDAD del sistema de regadío Las Vertientes Púa, Araucanía
+    ID: 1148-16-LP26 | Entidad: MINISTERIO DE OBRAS PUBLICAS — DIRECCIÓN GRAL DE OO PP DCYF
+    Fecha de cierre: 01/10/2026 (13 días hábiles) | Monto: no publicado | Reclamos: 7
+    matched on: estudio de factibilidad
+    https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1148-16-LP26
+
+27. SERVICIO DE CONCESIÓN DE MANTENCIÓN DE ÁREAS VERDES URBANO Y RURAL, COMUNA DE RENGO
+    ID: 2775-115-B226 | Entidad: I MUNICIPALIDAD DE RENGO
+    Fecha de cierre: 01/10/2026 (13 días hábiles) | Monto: ≥ 1000 y < 2000 UTM | Reclamos: 12
+    matched on: concesión
+    https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2775-115-B226
+
+28. CNG-CONCESIÓN CASINOS PARA SERVICIO ALIMENTACIÓN (Casino del HBLT)
+    ID: 2069-147-LR26 | Entidad: SERVICIO DE SALUD METROPOLITANO SUR
+    Fecha de cierre: 02/10/2026 (14 días hábiles) | Monto: no publicado | Reclamos: 38
+    matched on: concesión
+    https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2069-147-LR26
+
+29. REPOSICIÓN CENTRO DE MADRES ANGELA DE GUAGAMA TIRÚA
+    ID: 2591-167-B226 | Entidad: ILUSTRE MUNICIPALIDAD DE POZO ALMONTE
+    Fecha de cierre: 02/10/2026 (14 días hábiles) | Monto: ≥ 1000 y < 2000 UTM | Reclamos: 35
+    matched on: estacionamiento
+    https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2591-167-B226
+
+30. CONCESION DE CAFETERIA AMBIENTAL, PARQUE URBANO LUIS EBEL, PUERTO MONTT
+    ID: 2324-110-LE26 | Entidad: I MUNICIPALIDAD DE PUERTO MONTT
+    Fecha de cierre: 05/10/2026 (15 días hábiles) | Monto: no publicado | Reclamos: 152
+    matched on: concesión
+    (Ver PARA REVISAR A — la exclusión "Ejecución" saltó aquí por "ejecución de la
+    concesión", no por obra. Se mantiene y se marca.)
+    https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2324-110-LE26
+
+31. Concesión de la cafetería del Museo Palacio Rioja, comuna de Viña del Mar
+    ID: 3929-60-LR26 | Entidad: I MUNICIPALIDAD DE VINA DEL MAR
+    Fecha de cierre: 06/10/2026 (16 días hábiles) | Monto: ≥ 5.000 UTM | Reclamos: 30
+    matched on: concesión
+    https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3929-60-LR26
+
+32. CONCESIÓN PLAZA ARGENTINA, ESTACIÓN CENTRAL — Plan de Mejoramiento Integral del
+    espacio público
+    ID: 2434-15-LR26 | Entidad: I MUNICIPALIDAD ESTACION CENTRAL
+    Fecha de cierre: 06/10/2026 (16 días hábiles) | Monto: ≥ 5.000 UTM | Reclamos: 349
+    matched on: concesión
+    Nota: 349 reclamos por pago no oportuno — la cifra más alta de esta cosecha. Dato en
+    bruto, no una recomendación.
+    https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2434-15-LR26
+
+33. AIF AMPLIACION RODAJE Y PLATAFORMA AERÓDROMO Y AERONAVAL DE PUERTO WILLIAMS —
+    Asesoría a la Inspección Fiscal
+    ID: 1096-14-O126 | Entidad: MINISTERIO DE OBRAS PUBLICAS — DIRECCIÓN GRAL DE OO PP DCYF
+    Fecha de cierre: 06/10/2026 (16 días hábiles) | Monto: No público | Reclamos: 10
+    matched on: estacionamiento
+    https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1096-14-O126
+
+34. CONCESIÓN DEL SERVICIO DE RECOLECCIÓN, TRANSPORTE Y DISPOSICIÓN FINAL DE RSD,
+    COMUNA DE VILLA ALEGRE
+    ID: 1738-22-LR26 | Entidad: I MUNICIPALIDAD DE VILLA ALEGRE
+    Fecha de cierre: 07/10/2026 (17 días hábiles) | Monto: no publicado | Reclamos: 26
+    matched on: concesión
+    https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1738-22-LR26
+
+35. RECUPERACIÓN DE ESPACIOS PÚBLICOS PLAZA PABLO DE ROCKA (BP23-REP-0011)
+    ID: 2494-82-CO26 | Entidad: I MUNICIPALIDAD DE COYHAIQUE
+    Fecha de cierre: 07/10/2026 (17 días hábiles) | Monto: ≥ 100 y < 1000 UTM | Reclamos: 15
+    matched on: estacionamiento, estacionamientos
+    https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2494-82-CO26
+
+36. ADQUISICIÓN MOTONIVELADORA Y CARGADOR FRONTAL
+    ID: 4993-70-LR26 | Entidad: MUNICIPALIDAD DE CHOLCHOL
+    Fecha de cierre: 07/10/2026 (17 días hábiles) | Monto: no publicado | Reclamos: 30
+    matched on: (no visible en el listado)
+    https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4993-70-LR26
+
+37. Concesión Estacionamientos Calles Comuna de Buin — concesión de estacionamientos en
+    calles con sistema de control de tiempo de uso
+    ID: 2723-61-LR26 | Entidad: I MUNICIPALIDAD DE BUIN
+    Fecha de cierre: 08/10/2026 (18 días hábiles) | Monto: ≥ 5.000 UTM | Reclamos: 38
+    matched on: estacionamiento, estacionamientos, concesión de estacionamientos, concesión
+    https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2723-61-LR26
+
+38. Convenio por servicios de aseo
+    ID: 5053-165-LR25 | Entidad: SERVICIO DE SALUD DEL MAULE — HOSPITAL DE TALCA
+    Fecha de cierre: 09/10/2026 (19 días hábiles) | Monto: ≥ 5.000 UTM | Reclamos: 83
+    matched on: estacionamiento, estacionamientos
+    https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=5053-165-LR25
+
+39. CONCESIÓN DE CASINO DE ALIMENTACIÓN PARA FUNCIONARIOS DEL COMPLEJO ASISTENCIAL
+    DR. VÍCTOR RÍOS RUIZ, LOS ÁNGELES
+    ID: 1057417-199-LR26 | Entidad: COMPLEJO ASISTENCIAL DR. VICTOR RIOS RUIZ
+    Fecha de cierre: 13/10/2026 (21 días hábiles) | Monto: no publicado | Reclamos: 183
+    matched on: concesión
+    https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1057417-199-LR26
+
+40. CONCESIÓN DEL SERVICIO DE CONSERVACIÓN Y MANTENCIÓN ÁREAS VERDES PUDAHUEL PONIENTE
+    ID: 2277-49-LR26 | Entidad: MUNICIPALIDAD DE PUDAHUEL
+    Fecha de cierre: 13/10/2026 (21 días hábiles) | Monto: ≥ 5.000 UTM | Reclamos: 39
+    matched on: concesión
+    https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2277-49-LR26
+
+41. MEJ. BORDE COSTERO PERALES, COMUNA COELEMU
+    ID: 1268-2-O126 | Entidad: MINISTERIO DE OBRAS PUBLICAS — DIRECCIÓN GRAL DE OO PP DCYF
+    Fecha de cierre: 13/10/2026 (21 días hábiles) | Monto: No público | Reclamos: 2
+    matched on: estacionamiento, estacionamientos
+    https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1268-2-O126
+
+42. CONSTRUCCION CENTRO INTEGRAL DEL ADULTO MAYOR, COMUNA DE SALAMANCA
+    ID: 3686-28-LR26 | Entidad: I MUNICIPALIDAD DE SALAMANCA
+    Fecha de cierre: 11/11/2026 (42 días hábiles) | Monto: no publicado | Reclamos: 111
+    matched on: estacionamiento, estacionamientos
+    https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3686-28-LR26
+
+================================================================
+PARA REVISAR (5)
+
+A. CONCESION DE CAFETERIA AMBIENTAL UBICADA EN EL PARQUE URBANO LUIS EBEL, PUERTO MONTT
+   ID: 2324-110-LE26 | Entidad: I MUNICIPALIDAD DE PUERTO MONTT
+   Fecha de cierre: 05/10/2026 (15 días hábiles) | Monto: no publicado | Reclamos: 152
+   matched on: concesión
+   Motivo: exclusión ambigua — "Ejecución" salta por "para la ejecución de la concesión",
+   que es poner en marcha una concesión de cafetería, no ejecución de obra. Falso positivo
+   de la exclusión, así que no se descarta.
+   https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2324-110-LE26
+
+B. CONCESIÓN DE LOS SERVICIOS DE RETIRO Y RECOLECCIÓN DE RSD Y ASEO DE FERIAS LIBRES,
+   COMUNA DE LO PRADO
+   ID: 2413-21-LR26 | Entidad: I MUNICIPALIDAD DE LO PRADO
+   Fecha de cierre: 13/10/2026 (21 días hábiles) | Monto: no publicado | Reclamos: 18
+   matched on: concesión
+   Motivo: exclusión ambigua — mismo patrón: "ejecución de la concesión del servicio",
+   no ejecución de obra.
+   https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2413-21-LR26
+
+C. AIF Corredores de Transporte Público Ruta 150 — Asesoría a la Inspección Fiscal:
+   apoyo al Inspector Fiscal en el seguimiento del cumplimiento del contrato de concesión
+   en Etapa de Construcción
+   ID: 2216-13-O126 | Entidad: MOP — DIRECCIÓN GENERAL DE CONCESIONES
+   Fecha de cierre: 14/10/2026 (22 días hábiles) | Monto: No público | Reclamos: 0
+   matched on: concesión
+   Motivo: exclusión ambigua — "Gestión" salta por "la labor de GESTIÓN y seguimiento"
+   que describe la tarea de asesoría, no un contrato de operación ni de facility
+   management. Falso positivo claro: descartarlo habría eliminado un encargo de asesoría
+   de la Dirección General de Concesiones del MOP. Además es "asesoría a la inspección
+   fiscal", categoría frontera que A2 debe enrutar a REVISAR.
+   https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2216-13-O126
+
+D. AIF Corredores de Transporte Público Ruta 160 — Asesoría a la Inspección Fiscal,
+   Etapa de Construcción y Explotación
+   ID: 2216-14-O126 | Entidad: MOP — DIRECCIÓN GENERAL DE CONCESIONES
+   Fecha de cierre: 14/10/2026 (22 días hábiles) | Monto: No público | Reclamos: 0
+   matched on: concesión
+   Motivo: idéntico al anterior — "Gestión" describe la labor de asesoría, no una
+   operación. Falso positivo de la exclusión.
+   https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2216-14-O126
+
+E. ESTUDIO INTEGRAL CONCESIÓN CONEXIÓN PUENTE INDUSTRIAL - RUTA INTERPORTUARIA —
+   definir la factibilidad de licitar la actual Ruta, desarrollando estudios base de
+   Ingeniería, DEMANDA y Evaluación Social
+   ID: 2216-21-O126 | Entidad: MOP — DIRECCIÓN GENERAL DE CONCESIONES
+   Fecha de cierre: 19/11/2026 (48 días hábiles) | Monto: No público | Reclamos: 0
+   matched on: concesión
+   Motivo: exclusión ambigua — "Ejecución" aparece dentro de la enumeración de estudios
+   y entregables, no como objeto del contrato. El objeto es un estudio de factibilidad de
+   concesión vial con modelización de demanda: descartarlo por esa coincidencia habría
+   eliminado la oportunidad más alineada de toda la cosecha chilena.
+   https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2216-21-O126
+
+================================================================
+DESCARTADAS POR LA LISTA DE EXCLUSIÓN (1)
+
+ i. HABILITACION Y AMPLIACION EDIFICIO GORE MAGALLANES — 2DO LLAMADO — ID 829-2-O126 —
+    MINISTERIO DE OBRAS PUBLICAS — cierre 28/09/2026 — exclusión: Ejecución (genuina:
+    "considera la ejecución de las obras civiles de construcción, demolición de
+    estructuras existentes..."). Ejecución de obra.
+
+================================================================
+EXCLUIDAS POR EL SUELO DE PLAZO (12) — 11 bajo el suelo, 1 vencida
+
+BAJO EL SUELO (11) — cierran antes del 21/09/2026
+  · 14/09/2026 — 1051425-39-LP26 — MOP — ADQ. DE SEÑALIZACIÓN VIAL DRV ÑUBLE
+  · 14/09/2026 — 1736-87-LE26 — I MUNIC. EL BOSQUE — TRASLADO CUSTODIA Y APARCADERO DE VEHICULOS
+  · 14/09/2026 — 2735-127-LP26 — I MUNIC. LO BARNECHEA — Concesión explotación comercial de módulos
+  · 14/09/2026 — 1266-1-O126 — MOP — CONSTRUCCION INFRAESTRUCTURA PORTUARIA CALETA OBISPITO, CALDERA
+  · 14/09/2026 — 3273-7-LE26 — POLICIA DE INVESTIGACIONES — CONCESION CASINO Y COLACIONES
+  · 15/09/2026 — 2287-23-LR26 — I MUNIC. MACUL — SERVICIO DE CONCESION MANTENCION DE AREAS VERDES
+  · 15/09/2026 — 2343-30-LE26 — I MUNIC. SANTIAGO — ADQUISICION DE PINTURAS PARA TRABAJOS
+  · 15/09/2026 — 618923-11-LE26 — SUBSEC. FUERZAS ARMADAS — Mantención Generadores Eléctricos
+  · 15/09/2026 — 1537592-16-LP26 — METRO S.A. — ADQUISICIÓN DE COMPONENTES ELECTRÓNICOS Y ELÉCTRICOS
+  · 16/09/2026 — 3637-37-LP26 — I MUNIC. SAN GREGORIO — CONCESIÓN MANTENCIÓN DE ÁREAS VERDES
+  · 17/09/2026 — 872-42-LE26 — COMISIÓN CHILENA DE ENERGÍA NUCLEAR — Consumibles para laboratorios
+
+VENCIDA (1) — figuraba en un listado de licitaciones abiertas pese a estar cerrada
+  · 10/09/2026 — 2490-77-LR26 — I MUNICIPALIDAD DE PROVIDENCIA — SERVICIO DE DIGITACIÓN
+    ESPECIALIZADA DE PERMISOS DE CIRCULACIÓN
+    Señal de calidad de dato del portal: 1 de 59 (1,7%), volumen bajo, no trivial pero
+    tampoco sistemático.

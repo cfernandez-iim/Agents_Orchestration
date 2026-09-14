@@ -25,6 +25,24 @@ A tender only has to match one of them to be captured.
 - Movilidad
 - Proyectos
 
+**Parking — added 2026-09-09.** Car-park concessions are revenue-generating
+transport infrastructure and squarely IIM's kind of work: demand and revenue
+modelling on a tolled/charged asset. Substring matching means the singular
+forms below also catch the plurals.
+
+- Aparcamiento
+- Estacionamiento
+- Parking
+
+Expect noise, and let `PARA REVISAR` absorb it: most public-sector car-park
+notices are **operation, maintenance, cleaning or security** of an existing
+car park, which is out of scope, rather than a **concession, feasibility study
+or demand/revenue study**, which is in scope. The distinction is in the object
+of the contract, not the presence of the word — so read the object before
+judging. `Estacionamiento` also appears in traffic-regulation and
+signage contexts (`prohibido el estacionamiento`, `zona de estacionamiento
+regulado`), which is a genuine false positive.
+
 Notes on behaviour worth knowing:
 
 - Matching is substring-based, so `Estudio` also catches `Estudios`. Note the
